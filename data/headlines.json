@@ -1,18 +1,25 @@
 {
-  "updated": "2026-11-28T18:55:33.586133+00:00",
+  "updated": "2026-11-29T00:36:15.431889+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-      "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "DEVELOPING",
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Marching bands scramble to cover NYC costs after parade rearranged",
-      "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
+      "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
+      "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -39,22 +46,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
-      "url": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Analysis: Why Trump's new tariffs are less of a threat",
-      "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "'Think twice': Banff officials issue warning over thin ice after skater's death",
-      "url": "https://www.bbc.co.uk/news/articles/c3wy01q8pjr8o?at_medium=RSS&at_campaign=rss",
+      "title": "Marching bands scramble to cover NYC costs after parade rearranged",
+      "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -62,13 +55,6 @@
       "priority": "GENERAL",
       "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
       "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Watch: Man and dog narrowly escape powerful king tide in Oregon",
-      "url": "https://www.bbc.co.uk/news/videos/cm4gnje836x2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -81,8 +67,64 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Housing costs are rising faster than incomes in Central Ohio - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWElHZDhVeE1wU2gxYnhEWXM5WGRrakNxTjlBYks1bHNDamVtbWU5cHdJWHYwZVF6Vm1JeHRQdUs1UkpoODdfNkhUc2JPTTdsUjVZWHBzQXY4eGZHaFdOVVdieDc2ODJWZHRXMTJ3LXVjRXBtd1FVUHNxU0FPMFUwQjBldk9aaXpTaHNMWTBBa1RzYjZxY01rbnpMS214VkxTNXZEYkJUcDZldw?oc=5",
+      "title": "10TV News at 7:30PM Saturday - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaW9tMzhfR2JTdDA5SVBLZEZudXNST29EOVRsV1M1a2FoWmtYUV81alIwS3lYZ0l1ZVc1OWUwMlBqQmpIVE5lbGg4X2gtMTM2TW9qRko2VzRhcmZXQVEzREViWWFXd1VXRldzVzlwWnlseGM2RnFBaTBSbWQ5TEd4TTIxNkxJejZBam5Ud25IR2tfRDBVY0VtSzV0RU9zQlpKNWdXcFNFRV9POEpDQmd2MjFR?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Jeremiah Smith HIT THE HEISMAN after breaking the Ohio State single-season REC TD record - FOX Sports",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iRE5wZkRjRmZtQTU1N0d2OWV2bUJjWmdkY3VTdkJubUxfRjJ0RDFNMFRIaHF4QVVvNm1kV1g3QllZLWlody00Yml5TnNlYVJlSjdSaHlCTUdUSWVhRnlIdHpiSUJ3anpNY0FfeDJB?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio State star WR Jeremiah Smith sets another new record during Michigan matchup - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVo2bkQ3NTZPZGN5SXVjY2dSdXhzNlFwd2tCQkdQX1dUVHVBQWVJU1RVbVQyOXl2XzRIbC1HcGhuWWNBZEhjLUJOakRGY1V5dnVZLW5WVHNWLWdscEd6TFpKSmMzYUtNd1dRU3pOOU9OZXVTcG1seWpmQl9HN2IyOHE0dGtMNEM0dWFjc3o2Q1poZGQ0NklhOA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Jeremiah Smith breaks Desmond Howard's Big Ten record for TD catches in Ohio State's blowout of Michigan - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQX250LUNlZENSR0ZxRW5LZ1g3S0ktUkszQUlQdG1JS25OcEtha3dCSkNiQ2plZ1NEb1dTcEd5Q3drWmx1Zkw5a0V0akdNOEJWQk1Ya3RVYjBVSHFuUi12UFUtMVhCYzJEd2IydG04S0NLbWtyTEdMeFFzM2lJNlZBcFBraG5mRTZDeUcxTVRFaVZueXdwNG9oaEJ5UkRxUzhOSElPNmt0RUpLV3JSUXFtWGpMU0ttWkczWHlrWWt0Q0ptdFBOOWpTSG9CbFBXUnBOSERTQXAwY09oM1NxU3dRaERpNldKaDhkUEtQWTZxQ0dtRUREZ3BjN3kxSHNJb0w1LWw2Wnd3Nlg2RGgxRUE?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Ohio State football's Jeremiah Smith gets real about breaking Big Ten TD record after Michigan stomping - ClutchPoints",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa0FucFZOWjFBME9Rc2JQREVYeU1Wb1BsTENPdTJYT0JFZmZoOUwtT1JEOUhwWkJEVXRvY3A0a3IzcGItdXlwRjVjOW4xU3RRZXp2QmRSNktVTUt2NmhFZ1RrLXlsVXZlYWxVUjc4ekJJMjUweXMzdnpUMXZ4eXZJQ0F1eWdTRWoyU2xnNzAxU3hPYUdtN19MNWNaMkNoVmVpR1I1TVdjc3ZiUGt6VENXMWpCemJFcDNaZlRsODFkLXItZlZIT2VWblUxQXA2bVNJWS1JOEVkdjczYkR0cUE?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Will Jeremiah Smith Return to Ohio State? Latest News on Buckeyes WR - Athlon Sports",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlRhZWxCVDhsR0Q1emVvU2NyMEpBbVFxTXVhb29Hal9aV3RRQmZoMnpETG1EdFE4ZTNNUDNTckhEbm40Y2VURkw1Q1Y2NW0zbm15c1h6M3ozZlVHTmdTaENySDQwc2h6SGU0eW9XbGg3OHhKU3JLdnNBU1AtN1hmbW5tRFc5ZFU2MzBCMlR6QmpWenVYOElZQzNkTkViQXU5R1gtV2ZmejBVVDV2N2c?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Ohio State\u2019s Jeremiah Smith Responds to Desmond Howard After Breaking His Record - Heavy.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdjFPU1ZfcmpiZ1NhUTZYdVpfSFl0b05DbDI0UEFCcklfbllQdzNVUVVFMkNtMEZSTEh0bjJNb2VlSGRab2ZyTlhELVdnZi1aMldKQVhuR21Sby0tcHZzZUx1djI2bjl3YjA3dG5SLTJMMkoxMmtwSWJNVjdMa0xoM0JaQWpmNWpfSTBEaVFfWVJ5aWI0b1Jad3FoWFZEVTBNd0Iwc1JPRUxsLU1pWGphLUdCeW1FeHZ4QlVN?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Julian Sayin Injury: What\u2019s the Latest on Ohio State\u2019s QB? - Athlon Sports",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPalpLdUJ6a2Z5dzRVbDlyZko4NmVRM3IzLXdLd0trMkpMdzZqZGRYQjNfNEZldE1QSEhfS0FvbGtobHpCRnpUdURwSXo2QWZpUl9nYkRVQmNmZ215M3dtZTNURG5fZlRMUF9XZXBZZjNPNDQwUGJGcHlZNlY2OTIyQlhaekhpQlJVM3lyNTVtWGxRc1V4ejAtanN6QzE?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Jeremiah Smith's record-breaking touchdown highlights dominant Ohio State win over Michigan - Yardbarker",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaE15VEsxQ3dUNzFpY2plNU1NOGFTN0NCY0lnTFBJcGdlNFcxOVo3cVFFcjdzOWoxRDhWS25raVFpZ2YtVTBpX3RrM3g2cnZjUjlVQjh6Y25XVDRwR2k0ZmFJbEdBS1owRGRvV0R3R0I3Z1ZNVEdMSnJOV1VrNTA5cG85b2tPeXJGX2pZMkhMeFdVOGhFQ2I2cGppdXhOYVE2Skc1bWl1NldVQXlOVzNCeEZTdHhvVzRJMnkxbkk5U0trMDl4ZVZPczVjbG45ZGpWNklhVm40eVN0eWlvRW1STnA5S05KT1plNF9rdUNHcmdRbkU?oc=5",
       "source": "Google News"
     },
     {
