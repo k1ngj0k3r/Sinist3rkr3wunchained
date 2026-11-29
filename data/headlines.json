@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:43:55.098978+00:00",
+  "updated": "2026-11-29T17:48:18.104192+00:00",
   "headlines": [
     {
       "category": "US",
@@ -11,7 +11,7 @@
     {
       "category": "US",
       "priority": "DEVELOPING",
-      "title": "'We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake",
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
       "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -20,13 +20,6 @@
       "priority": "DEVELOPING",
       "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
       "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -58,13 +51,6 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-      "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
       "category": "OHIO",
       "priority": "GENERAL",
       "title": "Michigan and Ohio State clash in Columbus - The Detroit News",
@@ -74,22 +60,15 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Housing costs are rising faster than incomes in Central Ohio - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWElHZDhVeE1wU2gxYnhEWXM5WGRrakNxTjlBYks1bHNDamVtbWU5cHdJWHYwZVF6Vm1JeHRQdUs1UkpoODdfNkhUc2JPTTdsUjVZWHBzQXY4eGZHaFdOVVdieDc2ODJWZHRXMTJ3LXVjRXBtd1FVUHNxU0FPMFUwQjBldk9aaXpTaHNMWTBBa1RzYjZxY01rbnpMS214VkxTNXZEYkJUcDZldw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Columbus-area high schooler misses out on performance after Macy\u2019s parade delay - WKBN.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONHhaaGdYdDB4Z2FMVThlZnNyR2piU25CYkY4b0d3RkpYNkxCX1FhUU1zNFI5dmdDXzN2bjdJQ295NkllTVhuYWRLZmdIZDgyOUxBVjhJWDlnMWEwdEdBT25MTE0tSEpubEdKN0xJS1hiZ2VwOVNIR1BIUXhfZGFvUkpHNXFvV3h4bnFGQzkyUnU0RUd4MjlUcThDTzM4MWlJZ2lqUURPa0Yyaml1SDN30gG0AUFVX3lxTE9GcG84V25kM1FQcFpKSnFWMFRZREdXbDV4WFZIRUptTkluNG5sOWtfNUVKWUVmd0t5RkdVRGJVdTZXc2ttemJxV3h4Nmh6T0JfekRQOVo2Q2szZkRnWm11Sm5aU3dzVXdTWDRSZkQ5Q1poQkpxVFNNeHVWbmZTc3pxRUpoY1JFeVdSNmpQZWpodkpUenlGcmllbWlvazRGZ01vU0ZUUWp5T2l6Y1RkVEZNZTlYLQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "10TV News at 11PM Saturday - 10TV",
+      "title": "10TV News at 11PM Saturday - 10tv.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMTROaHNvUk5aVlBsQVZEYnAySVdpWjg0bW0yRzRVc3R1NzRpM0RJeXJxU1hDdWYxeHRBeTNxcWh2SGRVSmNJNkJ4eU9LS0E5X0d6Si15dk1WX2h2Q0pKRFlVb1F1M2dOV2M3dEZZbVppMXlwU1UwSDdtcVd5WnZYYWxPZnZaaXZSbGxhZHp4elNsNVRabmZESG81eUh2Y0Jza2FiZ01CMzQ3dHh4WlVsVQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "BLADE EXCLUSIVE: Photos of Ohio State vs. Michigan - Toledo Blade",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORkFRdHJsSDg5cTMzQ1JJTmRmVkZfWkVVN1ZGVEp5V3FCYmMxeDZzR1Brc0RqdTc0YnJKOHFHMTZHUUVSRjFFdnNnQ25ETnNLdk12bWhHOE9kYUJXSUtrenZzdE5WdUN3RWl0R0FVWnJoQVdwaUN2RDJubjAtWXBaWlZGelJwcTIyMU5VS2IxalhURXVSeDdjTVI2aWhEd2x2UEpMajVDcUpzWmhTSTJ4R2d2QnBBc193WkdFTlZiS0w?oc=5",
       "source": "Google News"
     },
     {
@@ -102,8 +81,22 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
+      "title": "Multiple fights break out on field in 122nd meeting between Ohio State and Michigan - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTlhlUklZVl9weWZ1SFg1aG9vaS0ySXl5QnNaX2FmSTJMem5FZ18tb2c5T214bE0wZUhpbDJPYmFEUk1iTXVZZng2bGFrSWhmVEswTG9FV0o4TC03LWJ5b1dmNVBETXgyYk5OQjJySkhvbi1BZWo1ZldxQUV6eEdYbExuZlFMYzhQbDY3dEhxUzFVQlBHQzN6NEh3dGc5MWFCYm15SDRlbW1WTloteXUxQkpWSnc3aXpaMnlaM3FMd9IBxAFBVV95cUxQT2FvSkxFaEVLNy1FWFNtR1dDV2RVdzhudHl1N1psek1nNEdBTlYwOFFRUXJYYTJzNW9TMWNqdXJlQ0pBdXNmSWhNUUh3LThTY2FjcV9vMVQ1YUYtTzV6Sm12YTZWZURPeFltN0dsZ1Z5ZGoxaVNsVndTVTNGbXlvLVV6bXR2ZktfSlN0UlZDU01QdHktZFhTUUdlNDM1dzlFSm5yX0lGazBiVzJTakdfV19TazZTWEMzWXFQNU9tX212NjQ3?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
       "title": "Jeremiah Smith's Been Waiting To Finally Break Desmond Howard's Big Ten TD Record - FOX Sports",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbndWRVdDUUNOX2NpMDBqZWRSWmNjNWpSTGNrZHJCMHYwTmM0QlNOWmJYVTF4cHZLeTlKRUM0YXpWTG4tTG1kTkE2MGEwR1JNQjNfOG1sSGdoYU5oZ3BVUS1XQzFVbXZXR0NqNkdOZGlPTzJfSllyMEZRS1c4RFFFVllMN19acWRxdWNNQnZvc1NrUTFsMnBQYzVOaVU3ZHZzRGlGU0Jyd1V0TjZFQUVCa3JnS3AtbUhFLWfSAboBQVVfeXFMUGxaUS02ZjNTazZDYXhJRTAyaG8zMlQ5YVFhemNMUmVqWklfaHBNQ2xaOHJzOE50N2lSLW5ycXlEbGc1REhhY2RzY0o5VUZKVDhpbkJxRzQzdjktbkxIZTJCVTBmNXBCaUNTYm9ON3VyNTBPYWh1eXc4eV9QbVh3Wmtfdk4xVERKZEsxbGRxQnFSTHMyQU5zQ0Z2ZnNJV2I5YUtUbGxlNzJOMWRwcjJCMFpwZ1gySnRGVkpR?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Winning Powerball numbers for the $48 million jackpot on Nov. 28, 2026: See all the prizes hit in Ohio - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVlphMF91NG1KckVnVDMxYzE0TmVvUVZmN1hBV0lJblNfRVFyY1Fwc1hlS0xRczczQUdCMXE2WDVDYW8xc1B0b05NOEtIajlvVUkxT25BRVV6UFFWXzJPNW5NZEJYY0ctTmNmOGJKQW1ZVlhVSEdleks1MmR2QjBxVUhrajFHZlI1dUlsMWRoV1BYOTdHUFo2clhHWFpZOG5jWUh5RlNrOEtDcnNSMENIV3EwbG1ybmxXRC1yRWFxbnpaZlY5T25rLWdUY1V5SkVSalpMMW9VMU9oemUwUHVnMmY1U2dwSkJKdl9Od1BMLWxCc2EwZGJF?oc=5",
       "source": "Google News"
     },
     {
@@ -115,9 +108,9 @@
     },
     {
       "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "2 teens injured in Cleveland Public Square shooting; police say no threat to public - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdGo1MS1sRHJ3NW9waXdPYTVXTzYzNHVENlhkVEs3QXhYeFRGRjZiLWtzTzBUMTRpT0RudHUxTjUyUUYxUTRkWXBnQUVfQXg3QU5VSDNTY0xrNUVqVEc5bUxVd3ZHeDZka0VsQWtWazAzMmUzQzFWa1hXZU5NWWVEbTgzT0tUSTVvM3NrWmFZaDIwODdqSGZJcXJhUG1fTDZRREh3S1VBNWx4S3I5ckhwRERKRlEwRUN1eVY2Y1VxbldEVWFsMXJGb1V1VVZJQmExb2xucVhqMFFuSGpJU3V0UktkSEFjcVJBbDVvOENPQU5HU1pXN09lUzRscGQzTWtGYXllVkIxMA?oc=5",
+      "priority": "GENERAL",
+      "title": "Jeremiah Smith caps Ohio Stadium finale, Heisman campaign with 3 TDs and a record in Michigan rout - WKMG",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONmdMcXoxalJ2Z1N6OXhmWnZXZFc3TTFRN25YOG04SkdCclNiRFctM1hONjB1UGJ4MU1hRmJJSU5WalhVTi02M214Q3Z3c1dpY2RiMF96UTVtaW1vVG5mZGI1MGR2ZTZ5ZGxSZDhzaGFia0V5cUs2OXZkRlBhVzhRNHdOeUpZdGs2ZGJ5T0N1T1ZtV2oyak9JckpqalZ1RElJdi02OGN1ZkFqZENfY2FZZU0xQ0lRak9acVJOa1VTMUZRNEw5MWxvTzg4TE9RMGFmMmJ5Z05RYkw3VVhXZFE?oc=5",
       "source": "Google News"
     },
     {
@@ -130,22 +123,15 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Jeremiah Smith caps Ohio Stadium finale, Heisman campaign with 3 TDs and a record in Michigan rout - The Times Gazette",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa3NCNXAzd1EzQ1E4dWNMNGRBRXhJR1ZpSmZ1eTJSZ2xxRTQ2d1JOaGRvcGwtTUJSbXFaT2tNRzFrMl9GOHJpM3JFRjdDN3JMMU9MSTV4VkV0a3h0djJPaUZuakpaeXd5dXNTTnNvX0hTWldmb2FmcG1tY3oxLWNOUDNZNi1QcDdlQ09NLW9WUUdSOXBKaGw1UzRZZUgxX2hwLUhrMlF2cW1COG1aSUtLRXFGanNQVUM5bmZ6QjVsNjNyaXJqY0F4ZE0zREhmN3RSOFlBZQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Winning Mega Millions numbers for the $673 million jackpot on Friday, Nov. 27, 2026: See all the prizes hit in Ohio - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbjc5WHE2Z2o2blhQdmItN2w4VzNHQXd6V01OOTQwbzJUQzFUWjlId0l1endNbF9Hbm1FLWNrX0lycWxvQzFvZ2JBSk5IdWtFdTRYU291dGlDZm5OZUlBelc2MmZTWlMxak00U1JzTFgyMW5zMGwwbHZvQUxXdTl3NHZXZ2oxUlRlcWI2Q01SdVZkMGU1Z3JJVGlZZGlfaTc3OU1tblVOSXBDNFBUM2JndVNnb0lZMzJSc2IzYndjZWhwaEx6WVlUX0d5RU1jamEtQ0h5Y2ZzR0dkNkxPNG84c1lKUmFCUmhpOU1oNTN6VHVZbHRhbGlmaE53?oc=5",
+      "title": "CareSource, Molina insurance leaving Ohio marketplace: What members should know - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUNVQjI3QWcxXzlGQ05yYk9IcjR4YkxIX1RFMHVReFV4YkRFX0NPUjl5UlRIVTRJclFsRUw1eG93YWg3aERSNHB3OFlPUVh3NG1uamhRWm9vNEZjX1NpSVZiLTZJLUFOdy1VWU91cWIwdlJjdWNUNXRyb2VKdm1QYmJ5T3JBN1BKYWY4RGhFdnJ1YlBIODBqVWU3cTFBbm5ZQ0xiSVJzYzJLZDAtVHk0b2QtaXdDNmY2U2xOYWtDRjVLM03SAcgBQVVfeXFMUHRhUThPcVNuWmlodWVsWE54djVucFB3c05Od1poZWxBUHhDTVJMQlRoS2hqZ05lSERienlTQmJTQ0Y5c3VlSHdvUV9QbjVvaVFDUlBYUVduVEcwUkc4TVBWdGZkZEF0RncxQ3VReXAzT0xKZF9lSlpoSFJFSEo0V2JKTnJDZ1REdHVkcGFmbHhmd0VYUm9yWGR3eEsxWkdEak9Gd0duSk9KZmRmd1I5VGVCWW0ya29wMHJxY0JUNHNYS0hkYXV1V0s?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -158,13 +144,6 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
       "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
       "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
@@ -172,8 +151,15 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
