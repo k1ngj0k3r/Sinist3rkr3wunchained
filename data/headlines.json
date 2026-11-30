@@ -1,32 +1,74 @@
 {
-  "updated": "2026-11-30T08:16:57.068942+00:00",
+  "updated": "2026-11-30T21:29:51.039869+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Watch: Melania Trump unveils White House Christmas decorations",
+      "url": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "DEVELOPING",
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Canada 'disappointed' after losing global sports events over Russian athlete restrictions",
+      "url": "https://www.bbc.co.uk/news/articles/cvn0dg9yzedro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "DEVELOPING",
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+      "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Pedro Pascal speaks of grief about his mother's death",
+      "url": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "DEVELOPING",
+      "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "DEVELOPING",
+      "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
+      "url": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
       "title": "Flights delayed across US on one of busiest travel days of the year",
       "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "DEVELOPING",
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "DEVELOPING",
-      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -39,22 +81,50 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "800-Megawatt Data Center Gas Plant Moving Forward in Central Ohio - Columbus Underground",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdW9yU0h5RzNCRDB5c0tTVlBsbUhVaUVlNnN2TG5GbDJ0Z29ZWjA2bTRwUzMyX2U3cnVfNV9xNmNObWZscDdyU3pzLXZIYVIzYldDY181QU8wNDRpZEFWNVRYQjVSdEQtV2dKT2hEYVlnVl9VVUVHRGxmdm5fb01XVnAxejdHLXpSQXJRenhtV0R1ekgtaUkzUkdNdmlPNDd5X0lxUQ?oc=5",
+      "title": "2026 Ohio Midterm Election Results - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoRXFabEpDYThvalh6ektrQXRqYldZRzNvMzFBRTFrZDlablN2aTRvWkdoQi1QdUx2Z0ZMTUVxQ3BFUk1XUFA3LTNGOWtfS1l0N2Nhd25TZlZkZzRiZEE1a0JwV0lNN2M?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Michigan and Ohio State clash in Columbus - The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcnlVX3k4RU9iUW5SWFV5eXg2NXNwa3NBOU1PcmZTUzY1WUNKOE1Gak50Z05OeURlSFVabGdmc3cyRk9HbWU4TFBBXzY5Z1VpQ2VVV05GNWtsN3kyV1pLTkdIQk9sSU1Ea0E1QlFvaDhyajRZNkxxdzJiZXBVY0E3SWFDdzRyRy1jREctVFBicjFWODdib2toZ1pzSDZ0bmdpX2tGcF9CRVdpX212MlhrekphNlctenNlRmRJUGszRnloNUdKWUFBTjBvX0E1djNvcTBnMjgtZ0pfZVlJMEZlZlhxaUF2VmNNQ0VR?oc=5",
+      "title": "School crossing guard struck outside Northeast Ohio school - Cleveland 19 News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaVlxaWRyX0YxZ2xqdVhGMEdLUWtOX2hzb2NDTU44akEyTUdSLVlPa3VVMVE2R0RFbEw1UjdESkJaNF9RZ085dWdrbGVJTDhJMVZiZUtIRnJQTDJnSmNDdV9icTlvcTdVQTZDOGRaVTdkZHVPMnNIZmY5NW02QnBKR3pPM0o0bDhZQjEzVkVGLVZibU96T2R3U1ZGT2JVYjg?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "10TV News at 11PM Sunday - 10tv.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbTFycUhEUkpHeFB1dVdaaXczRVBkQXVtWFcweFhrUGdTV1ZESU0zMkRXVktKUUVDUVJ5VmxPdUwxdU5PT1hNdlFKbWMwTGZsbzJQRUJ5Smx5WWpJa0RBdGYtMGdpY1laZnM1Vjl3SFlrd25KalNMWmw2ZWFMRWRYNUR5QU9vLTFLVk9Cb2xOUUJiOTR5ZWNiU0NzSDdhQUdwbXJkU2p0akR6M19HU0E?oc=5",
+      "title": "Ohio mirrors the nation in countering gerrymandering efforts, say experts - Crain's Cleveland",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc2dPaUdnb1Bkd1VwOFlMakNYV0Q0R1QzNlR3WDdXeFZWaVJ2VWEteDFFS1M5NGNwWTliSDl2VlJJc2RFOVZleWFoeUszMUZnbndvYzRZQVFHOXF1aXc2UEhUYk5xSkJDMzZ6d3V5cU5CS2JBQ3otZWRmYWxVM00ySEdpaVMxa2RwcExGUTFWMWVkN1kw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio deer gun season begins today: See local county numbers - Dayton Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPazR2LUlhNVNmenQyRDB2d2dTY0djT2dRREhiVUFFWTNYZGgwNktRSmxTZWNFWXB0QWJ6Q2U0MzFzbjl3YUgtMlNmeFdFc0g2cS1VUzVBZ19YSnMwWU14RW1LSHRkZHhBaVJuRHBQSzNlbkxNMmJ6dEZVc1RIN3lBbkpOZ2pRT1ZPMGxCOERid2U0enFRS3JZdkdObTVON05OWndxZmR6QUVyamZtOWdwVTAtbVZJTDlvMUNRY21IZm9ybHlrR1dHWkdxMWluN1d0QUFlOXFOb1JnYVlLRm9v?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "State sees 400 measles cases this year as outbreaks in northeast Ohio continue to spread - Springfield News-Sun",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONGxFZzNnUGx5ekJ3WVBXa3FnaWp3TEJianZaNGd3ZzNVeGtpeXdoazdEaTE4dzJRcHRwcTA5OHIyZGtOQlZKOV9RSWxwQW4zZjJ3S2NreGMyTFN6UWJoRFVFeFBsak1vX0MxekpCVWlsdUNRTmdWcWxRaHZ3ZzA2Uk5EY0ZSa3U2TG9YVGdnSXlpdFRKU3JqZExrS3A1dWpoMTZXOUhOa0xRTGJ6NWV3UVoxOGFlWnVwWkc2Nmw0LXhlamVXellQWUp4Z1h0dVhfTW9jUlFXc3Mwc3dtU3Q5UXp6Q25DUHRTOUg2b3hoWnNmVDNybkUxd01sRWNkeXFYWV9xS3FQQy04aUE?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "What Ohio\u2019s federal education waiver changes for schools and funding - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUTFBZGtRWU1tWnJQdUhKQ2FOYkI3dzdESHJNdHVIZ200R3B6dm04eFNNWWVQNlRIVWYxT2NQQ0ROdTFVZFQwZWM5bHNmT2RvNG92STUwcVh6MktBWExmdXY3Yld0aFVHcDFVZWFzZGlvNzktRDVsd0hmTm5fdXR0RjVaVW9fU3NBOHpDeVRtdjVBUTlocjNBZkZ0MmxaV3RoXzIwMXRfVlc3M3pjM1dfVVN5VUdOQdIBuwFBVV95cUxQelBvWVl1YjVKWklidGNzNVRuNUQ2ZlAzNk8yRjc1QnU2TG1uTzhwVUJCVkptc21lNmpoNTRWNG9LUlptYTZnN0h1TDJBTkZEMURQRlIwc0Fra0xCWmhiZVRmV3BMN2ZFSkhjanp3WDFTZXpaVjBOMVFXQnN4eU9zYjVOR0RELW1Ca1J5STZQYW5BcWJZaGV2RjZpV1h6azkyMWFBMEcwMExydGZhd0IzNTFIY3hhVzhUVW9N?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Police issue \u2018warrants\u2019 for Ohio State after 45-0 Michigan win. Here\u2019s the joke - Cleveland.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjNuLW1tblpTdUFGM2pyY3dCLUJ1bTdBalNsWlV5emVMMVY3T04wUE1nMnIzT2k1enNOQ0U0eXoyaHFJWXcwTnN3X3NtZHZEdDZVSEpZOGNfMDAyT0FEdnNEaW1SMTBsczh0ekwwNzk1X2dldFZHZ3NZbnk2UENrRlZGQ1dYQm5WME95bDhBaWREQlZucG8zS2tNeHJpS1EtVmp3MVBDbTF6OHFtQUZDVmFoQnJPbWdndWtn0gHPAUFVX3lxTFA3ZWRWdlZURDhNb3MxYXEzS1ZENDNxX0MycGNtYnE1eTBsaHU0QVYzalZMb2ZPUTlaT01jM3BNS0lqX3ZxeV9wZmFRb0xSSUFraDRIa1NBNEtkakw1dC1lVjdSb3RUTWx0emNTTEY3Tm9TUHZRaW40NFFiNGppbW9tVW1NVFk1MjJteElDem1iQ1lUT1JjQ0xqQk4tekxIM0l1ZUV0TGF3OV8zbXVXRWFyVVExbU03MFl4VlZnX1hjR0lfYWk3cTJGRHEtN3VaNA?oc=5",
       "source": "Google News"
     },
     {
@@ -67,92 +137,50 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "The Blade - Toledo Blade",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORkFRdHJsSDg5cTMzQ1JJTmRmVkZfWkVVN1ZGVEp5V3FCYmMxeDZzR1Brc0RqdTc0YnJKOHFHMTZHUUVSRjFFdnNnQ25ETnNLdk12bWhHOE9kYUJXSUtrenZzdE5WdUN3RWl0R0FVWnJoQVdwaUN2RDJubjAtWXBaWlZGelJwcTIyMU5VS2IxalhURXVSeDdjTVI2aWhEd2x2UEpMajVDcUpzWmhTSTJ4R2d2QnBBc193WkdFTlZiS0w?oc=5",
+      "title": "Ohio Groups Challenge Fracking Project in Wayne National Forest - Bloomberg Law News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVzBJbnoxbFJRdUxvVGRpZkl5ZUVuX1dyUnNLTEJMdTlJSEZQMHc2a2xDblJXR0tPbndSUVBuelBHOGlNcmxjX20tY0U0bHdGRk03TG55YkN6RzZNOUNNZDhuX29ISlJBSWp1OFRONjIzZDZqOHFfQ0VfR1VhYllfc21TMVp2bGNWVHFKR1FoejZid3d5NkstcG9fZU93LTViM0lleFcwR0gtOWNaX0hhVkdCRW5KNzYy?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ten Northwest Ohio sheriffs urge Gov. DeWine to sign controversial gun legislation - wtol.com",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVldFclJTdEhzUWFndkpYQ0R1YXFUVDZUTFFKVkFSMkszWUlKQUkybzVTcWczTFJiMHdaTXlJaTZzR1JzVk1jTGZhZFI3VldjYVc5NXh3ZzY5M2YtSlhjMlFKTjBTTmRBRVR5SDg5bksyNVJPNThFSml3ckpGaHRtWDdhVGpfTXRLNERsVmFveDRoem04bjVRVk84UEtyVThMckRLZGtIbHBmSU93TmhlRGFwSFQ5UElhcFZMZHBuNFNZRlBTMzNXX21iZ2VvYWk3ZnJCRDJOY3N0dklSMDVSeXM1bldsRk44NWlINWZ2ZzUzNk9taDZGcg?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Multiple fights break out on field in 122nd meeting between Ohio State and Michigan - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTlhlUklZVl9weWZ1SFg1aG9vaS0ySXl5QnNaX2FmSTJMem5FZ18tb2c5T214bE0wZUhpbDJPYmFEUk1iTXVZZng2bGFrSWhmVEswTG9FV0o4TC03LWJ5b1dmNVBETXgyYk5OQjJySkhvbi1BZWo1ZldxQUV6eEdYbExuZlFMYzhQbDY3dEhxUzFVQlBHQzN6NEh3dGc5MWFCYm15SDRlbW1WTloteXUxQkpWSnc3aXpaMnlaM3FMd9IBxAFBVV95cUxQT2FvSkxFaEVLNy1FWFNtR1dDV2RVdzhudHl1N1psek1nNEdBTlYwOFFRUXJYYTJzNW9TMWNqdXJlQ0pBdXNmSWhNUUh3LThTY2FjcV9vMVQ1YUYtTzV6Sm12YTZWZURPeFltN0dsZ1Z5ZGoxaVNsVndTVTNGbXlvLVV6bXR2ZktfSlN0UlZDU01QdHktZFhTUUdlNDM1dzlFSm5yX0lGazBiVzJTakdfV19TazZTWEMzWXFQNU9tX212NjQ3?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Shooting overnight in Ohio leaves two minors hospitalized - KYMA",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQXBzV21NdEhmNmVYWWdLY0t4OHI5WHRFV2pBM1Nha3M4QUx2eVkzOEpVM2F0Q2Q5TzNRRTVudlpscTlhY190UDZLWDVla2xHOGZlcjFXZW44RVBfVW90UERudUZlaTJvbFF5cTZtUDU3MndjYjhHaU9IQ3RjbzNBT2xsTUdsS1V4QnZEVkhjckxLYV9oZU5CVThuNDh3Q3pDSU80SkV3?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio State star WR Jeremiah Smith sets another new record during Michigan matchup - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVo2bkQ3NTZPZGN5SXVjY2dSdXhzNlFwd2tCQkdQX1dUVHVBQWVJU1RVbVQyOXl2XzRIbC1HcGhuWWNBZEhjLUJOakRGY1V5dnVZLW5WVHNWLWdscEd6TFpKSmMzYUtNd1dRU3pOOU9OZXVTcG1seWpmQl9HN2IyOHE0dGtMNEM0dWFjc3o2Q1poZGQ0NklhOA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Winning Powerball numbers for the $48 million jackpot on Nov. 28, 2026: See all the prizes hit in Ohio - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVlphMF91NG1KckVnVDMxYzE0TmVvUVZmN1hBV0lJblNfRVFyY1Fwc1hlS0xRczczQUdCMXE2WDVDYW8xc1B0b05NOEtIajlvVUkxT25BRVV6UFFWXzJPNW5NZEJYY0ctTmNmOGJKQW1ZVlhVSEdleks1MmR2QjBxVUhrajFHZlI1dUlsMWRoV1BYOTdHUFo2clhHWFpZOG5jWUh5RlNrOEtDcnNSMENIV3EwbG1ybmxXRC1yRWFxbnpaZlY5T25rLWdUY1V5SkVSalpMMW9VMU9oemUwUHVnMmY1U2dwSkJKdl9Od1BMLWxCc2EwZGJF?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "2 teens wanted in connection with northern Ohio homicide - 10tv.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbHJsSUJQZklKYWdIWVIzbWJsNWt0UTl6bHc3WElJMUc0OEwtQmR1Vm01YWk2Wm1YQzJPSExSTEEtQ215YTB6RnVSeU0tNE51Z3BGQXE4TGZscmJpanBrZDBRMGIxYWFTblZlVjBkOHIyaWRFelVzX0JOXzRuUkdlNFFKUjVUUzN5RUVfMU8wWmJYRDFLYl9mY3RYNWJOcGg4MS1YR2cyQXdMOEZ1TldYRlZBVVQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "CareSource, Molina insurance leaving Ohio marketplace: What members should know - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUNVQjI3QWcxXzlGQ05yYk9IcjR4YkxIX1RFMHVReFV4YkRFX0NPUjl5UlRIVTRJclFsRUw1eG93YWg3aERSNHB3OFlPUVh3NG1uamhRWm9vNEZjX1NpSVZiLTZJLUFOdy1VWU91cWIwdlJjdWNUNXRyb2VKdm1QYmJ5T3JBN1BKYWY4RGhFdnJ1YlBIODBqVWU3cTFBbm5ZQ0xiSVJzYzJLZDAtVHk0b2QtaXdDNmY2U2xOYWtDRjVLM03SAcgBQVVfeXFMUHRhUThPcVNuWmlodWVsWE54djVucFB3c05Od1poZWxBUHhDTVJMQlRoS2hqZ05lSERienlTQmJTQ0Y5c3VlSHdvUV9QbjVvaVFDUlBYUVduVEcwUkc4TVBWdGZkZEF0RncxQ3VReXAzT0xKZF9lSlpoSFJFSEo0V2JKTnJDZ1REdHVkcGFmbHhmd0VYUm9yWGR3eEsxWkdEak9Gd0duSk9KZmRmd1I5VGVCWW0ya29wMHJxY0JUNHNYS0hkYXV1V0s?oc=5",
+      "title": "FILE PHOTO: Soybean and Corn harvest season in central Ohio. - The Lufkin Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMV9CNVdDUlZ1TC1ja2o2Q2lWMEZOWWE1OXZyLUR3MWM0QkJrTVlEMHlINEcyVEp6TGpCRDFleFB1NVE3UmJsSUNlanI2cnN2UHAtOWpQRGFydDE3eHV1ZGdlQ25qUWNMaVIwZkpnWHM5c2tPNVBzS0ZxMFlCWkZJNzNxV3JrTmhBOXhXVUZ3WXk1c2M3Nmtsamd0cmxDQ3lEd0M0LXNWUWlXb0Z0Yzl0eWEtS3NhbndxUjV0a1hIbzdpUTljQmRBeVdSNDkxM1pWaF95akQwTUNhYVNfT2VCQjg5X05EdW13alZlTg?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Spain's far right eyeing role in power for first time in 51 years",
-      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
-      "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+      "title": "What Spain's election means for Europe",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Kim Jong Un to visit China, says state media",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "What you need to know about Rodrigo Duterte\u2019s historic ICC trial",
-      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
