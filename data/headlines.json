@@ -1,75 +1,89 @@
 {
-  "updated": "2026-12-02T08:59:45.074902+00:00",
+  "updated": "2026-12-03T11:33:38.796009+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Watch: How Warren Buffett became a billionaire through investing",
-      "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "DEVELOPING",
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "title": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+      "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Democrats select Chuck Schumer as US Senate majority leader",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss",
+      "title": "Heavyweight great Louis given posthumous pardon by Trump",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "California officials vote to strip John Wayne's name from airport",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Quebec lawmakers refuse to take oath to King Charles after court allows it",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy4v9dgyddo?at_medium=RSS&at_campaign=rss",
+      "title": "Afghans face deportation from US despite fears for their safety",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "title": "US Senate passes bill to compel release of more Epstein documents",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Man accused of Washington crime spree claimed to be GTA character, police say",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1j0z8xplo?at_medium=RSS&at_campaign=rss",
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Tiger Woods on 'the good side' as he prepares to make comeback",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/ckz74nwdwjx9o?at_medium=RSS&at_campaign=rss",
+      "title": "US charges four British men in kidnapping-for-crypto case",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3n3jpxn7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Trump given \u2018magnificent\u2019 rug with his face on it",
-      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "category": "US",
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "How Nvidia became a money-making machine worth trillions",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
+      "title": "Westerville approves deal to bring $25M office building to in-demand area - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVlQT1ZEaGFyWGpINGVMeG9YZVRPckZHRTVKUDNtR2h0UXgzbHhnbkg1a285alZDbUdQdldyZ1pYZERaVlc5TUhKWmpQT1U0VExzWmtHT05zSmJzcFpNaklIRDNkV3N5UlJ1eUxMRXRiYVJxdGhjN1hzTHBWREVWTDR4QndJZElIdWpFUExQVzBTOTNHajBSa3FHY293MW0y?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio lawmakers approve Charlie Kirk Day, Ten Commandments in schools - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeU1Td0ZMVE16bGtQM1oyRFctNUlXbUwzQ0FfWnNfeUN0QWdLSlo4SE5mRTdlNFp6WEZpZG5QMFE4LXlLQVFwdUtNazJ4b0JyeDZ5WWVaRnBIcXVvWXBIY2dnYzNDNGtIUnp6Y19adVVVY2lwY0hRekFFbjVWVkt3eEpWdndWMkhjenREWWhPZGlSajhja2FJQ2NTUnlzcmFtMzcwbkNsRk10NVYzVHpXYktvM1hMM2pQNjd6N3M1dw?oc=5",
+      "source": "Google News"
     },
     {
       "category": "OHIO",
@@ -80,9 +94,44 @@
     },
     {
       "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Search for gunmen continues after 12 wounded at outdoor Ohio festival - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHZHRU1EN2pqSkFqTHV2SEdyc3BrYXBSOTg2SmwzZ05rWkRhU00yaUNySjlPQjFWSms3eEFHbXZ4aWxDOVZHTElaTDlNVzZCWjFpczNyQjRCUjZIYWF6UW9mbVBSdE5BUUNieWJyZGVtbVlHOWdJcE9BTjJHQ2x5ODhGR3VJOEN6YW1qalB0WU5lekM2ZGfSAZsBQVVfeXFMTmJUbEZ1Q2szeXBOTnFvYnJoS1ZrTXdVSHhjblcxSVZZdjRrYm1uVGlNR2pmcWtuUUxneWtlbkhDZ0ZudzNHR2ZpRDB5WW9TQlhRamJlaTJTV1JIZjUwcVVKM2pzLU80VXI1NkQzVmlkZ0pwYXdPLXBnSDFyNk55QWd4dURELWRPX2VWbktUa2JLQVBBSVdBOXdIYjA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "New Columbus-to-Germany flight expands Ohio\u2019s transatlantic access - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU09sd0FDMy10RjNNVENUTHBpY2JhTllYaERpNGFUb19wa1QxcHdSNmtmVmhoLXM0ODA2bzQ5MEtCeEF4UUxZTk56R1V5VUp3Y3FxX3JWamViTHc1ZUgtQmlHWjl6TU5EcXhZZ1I1UVlQdTJmU0lFN1pUVnJ2YmthekdGLU1LMV9sZElYSG1WdjdRUnNQbXpsMlNNWHpJOEtuc21rcTJuYzQzLW1sR0JNcmpMQTB0MDRrUUtn?oc=5",
+      "title": "Jaloni Cambridge leads No. 19 Ohio State women's 94-46 rout of Akron - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUXVYa3psQW1LYzlTVlE1NXRNb0RZdVVyOGtpYUs0SExKanJLSVl5enB1YWJ6a2RjT19zRjVfRDd5TG8tLVRjVkt5OFBlamZpTHhINGNiRGVKR1JLVi1Ob1hyaWVBZlFpaVpxSkxVajhvUExnTllFWlV5NHBiTVNsdl9Ddml1d3RFZkxEMC1xTHFkSFZIUVNES2U3U3dveHd1YzhYeXI3bkpwQ3BTdEYtLWdEb01rbFI1blFYTkhQSi1YOVRmV3ROa3pQTDlfTDc0dkc3RU1yUDZGTlNIclBoRG51Y3lTVUdjUWp1OA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio lawmakers pass bill on religious instruction in public schools, awaits governor\u2019s decision - WHIO TV",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYTNLZ0gzaTViN0M2UnhqTFVpSG1MLWd6ZnlRN19LM1EwRUw1VEh3ZXdZSjdta1V0cWtGc1hDTThkeGhGQU10U1dPZWU3alROMkpDdmljMXZoMVJYY3F1d0RmOUhzcTRIVTFDeDlvcHlFcThDZFctM3hQYjYyN29DMm5OVkpNRDRTVF9ETUszUUdTZWJPQWRRUExjYnY5XzVMZW9vMElVTm1XejcyTHJURTdxdi1jTU5sVlA2alFraGQyV2lIYzFNUUJkT1hIMUtwbENnbHhoS3RHR1dDLUN3UdIB9AFBVV95cUxOYjFSSWUzaC1HSl9jUXNHaEJ3WnNCR2daVkdzUUpielBBTVJaMVpnWTdPUTlJZnhSaUNESDE3RXZuN1BFT3BaTElGQnlOeUM3RTF1dFFMc3hGNXJWbFVudHE3Ulc4QlJ4bHR4X0F2ZGZ2WlJTSm5xeElKSWFUYVNRSFVNNU1YbWRPQ2lQcU1JSG5ZOGIzNEZmQ2toa0N2cTN1aWlNcWFUbUxvMXRDQnF1Z3VLZzVXTGhFUXloYnBLQ3hmeGxvcGZqU2N5VW5rcG16QmRibHpwODFId3hyNWItSmNBWDQ1Y0FzbER4ZHJvaHctRkhE?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Signing Day 2026: Relive the news and notes about the Ohio State Buckeyes and national college football teams - Cleveland.com",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYXZfVEJ4SFd3V2RuX3NzeXFYYTZvT1dKYmQ2SWl0OWdQQWtwS0lVZTdVQ0I2Y0F4RmlmWjg4T280Nl9DSkVucGtzVmFOQ0hTZlVNWGl6TUdyZ0NjeUVyc2FCVTRGLWJYVnV0cHJBV0E1NDdlTHM4OUNoeDdjckRENzE0ZnBHckVlNTdUZE5McVV2NzBQVHlILXdpSUF6TWdpZEo0VlI0U3NEZXROZ0tVMVFqdmZudlNaUTBRQjhEZUdyUXdGVWVCd0UwbFBtQkpMQnJua3hWZEI0NmpmM0J4ajhJX3RXak1P?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Proposed Ohio bills would allow Ten Commandments and more religion talk in classrooms - Martins Ferry Times Leader",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNelRUbHY4c0l5Z3huNUJtb1k2Z1ppUUtjZVhuNTJQR3loOVFabHRJWHk4RWVBWEJhcTFqNW1xRFEyajliVDQ1b3prU1BtQ24yV0d6VnpCQWhiU21pUXZSZHJBU0NYSThBZHNrT3NDNDdSMGE2aUxZN29hREhUSi1aYkcwWFhIQWU0QjVUOHFzMXR1RHgySU5VTzFMc2xOOXJKN3BlMHpEaUhJTVBLNFc1clNFY3N3ZXljVTdJMWM5WWtpVjhfUnBwUmxWanZkYWwtR2VVaWNYcWR1Z0tn?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Lucas County elections board finds thousands of uncounted ballots, changing outcome of Ohio House race - WTVG",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkNqYzJKV2R6NThHcnh4YU1qNHFkZ2JENHladzJwOHpVcXNkeWZjWm5JU292cXphSWg0V2tVd3hlbzU5UnQwWDFjblhoS3ZLTGZXVFkzYk54dmNVeDV4NkRReWRjaDFCdnFXTndJSjJQc1pab2JwaEprd0IwQ1ZJYzJQQjg2dzRQVTRzUFVkeDlBNDNZQjR2LTJVU0lmUktrLVA4N2FQR1YybHE3dEUzQ0RMY9IBxwFBVV95cUxNa0ZCNS1WY3YycjJoaFVCT09PWlloQ3pqZmRjbXJSVnpRTWRJb1B4dVdneE8zWEZscjNwNzNlNllQV3hNWjBMdUFLNi15aDVVbC04Sk1kMmRLVWZzcDZmYl9rNVFnTml0dDZXMDhSb3VlZEFYQi1ZSzNvNVhCTWtUbEtCY213Zkg5dlNFUWEtdU5LN2RaSnFEc3dzLW9rLTRBOFRBLVpFSE1BWXBMTTBLVGRueFhlWWtCeG5fbjJhcnlhZkd2MzY4?oc=5",
       "source": "Google News"
     },
     {
@@ -95,99 +144,57 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Lucas County elections board finds 2,567 uncounted ballots, changing outcome of Ohio House District 44 race - WTVG",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkNqYzJKV2R6NThHcnh4YU1qNHFkZ2JENHladzJwOHpVcXNkeWZjWm5JU292cXphSWg0V2tVd3hlbzU5UnQwWDFjblhoS3ZLTGZXVFkzYk54dmNVeDV4NkRReWRjaDFCdnFXTndJSjJQc1pab2JwaEprd0IwQ1ZJYzJQQjg2dzRQVTRzUFVkeDlBNDNZQjR2LTJVU0lmUktrLVA4N2FQR1YybHE3dEUzQ0RMY9IBxwFBVV95cUxNa0ZCNS1WY3YycjJoaFVCT09PWlloQ3pqZmRjbXJSVnpRTWRJb1B4dVdneE8zWEZscjNwNzNlNllQV3hNWjBMdUFLNi15aDVVbC04Sk1kMmRLVWZzcDZmYl9rNVFnTml0dDZXMDhSb3VlZEFYQi1ZSzNvNVhCTWtUbEtCY213Zkg5dlNFUWEtdU5LN2RaSnFEc3dzLW9rLTRBOFRBLVpFSE1BWXBMTTBLVGRueFhlWWtCeG5fbjJhcnlhZkd2MzY4?oc=5",
+      "title": "Ohio county discovers results from over 2,500 ballots that went uncounted, flipping legislative seat - WV News",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaVdwUFZXN3p4QUtpVXQzTlQyRTMxblh5YmEtZktaSENVRnh0NEE0c1psa01wRWNIVktyV2p3a291cHk1MTRRQUR6LVJrMFlNU3dUcXY2SW1pQnlKMmNjNXVYbGdZOWczQzBmOF9oZ0NqVzZXRmdQT0E1dTRFTkIxSVVLZElLU3FGUE81dmI3VXBFc0RnQlh2RnlnVVN0UURFUVZxajVHamt3OUhMVzAwWjhucFp6bmg1VVNqWngxRTFoMzV1LXdTbUc1QUV4bC13MDlLLS1xMGZlR21fTGVfRXBJVVhfdWtMLXJFbElKMDA0aTJRc0J3ZFc4d0thdmhiZUNqZzBKUk92X2RQbFd1MTR3?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Cimperman receives Leadership Ohio\u2019s Most Inspirational Leader award - Cleveland Jewish News",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZG5saXJwcFB1bjd3ckNya2VGVFM5UzFfU0l6LWthQ0JBbkZDWVZETFlYZVBpNlFTaXVNOXFlU0IxbV9uV2I4Zm1hWVFsWnBvcnNjWGQ3LUViNnJCMGVWLVJuNk9WWXlySG5GSHFMNkhnSXg1eTV2d1dGSFAwV25IT283QlVFdW1RZzVtbnNkWjVkWEtWMkJtMGxhcXZ5UkVpYkx1ekpoMGFRTHlrekRvZGRjd2ZTSmlkcThjTmpSLUZfckcxLWZKY3lWSHpMR1MtVVhtaEk4ellGNXFqbS01YWFrbC1vVFJLVFpSa0hvWDFCNU1RSlZNcUk5MTRSV2PSAYQCQVVfeXFMUGE2SUhrNDkyUlYwUnNtLUtiUkV2clRkNzJNelhZcnBwQUhKSzVOVmRBa0FacmlqSU1GRnZQMnZLLUpfVlh5M1hXZDdnb0JuSVo2cUhZNFV6ZDQ2bklqaFhRRUo0QzFiZDVkMWI3dHRFb3ZNMW5idmxocDRSTlZES1k4UExvS3l0c3BQcHk0Y0JWbDBuQlUxWlZFZmxrX2xPdjBER0JYNXRDcXFKOHpkUGtpRWJIR01sMHppdWt4eFh4bV9xQm0yYmkzVEo4Rlk0d3NWYWhYWG92YWhvRU4zazExRTNPdUszYklHZy1RZ2dtanFoZFdvdm5pelhRNzgzNmI1R04?oc=5",
+      "title": "Winning Powerball numbers for the $76 million jackpot on Dec. 2, 2026: See all the prizes hit in Ohio - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOFgxYk01cmxsOXA2QVlBV2wzUEZnNFhSZFdDN284THlkcmRQV2wxTjRSNWJpUGg0R0JGVkx2RHFjRWhrbnc2dmxwZXlvM2J5VDFxX3loM1pBc1loMVZBWXhKdzJEdHBhN2NMUUhwWDJPWXFZMVFudEk5enlqcDRGdTJ5eDJkNDBEMUtVVWh1TTJZMUlOSGx2V3hDV1VrYVVXTjlTQ3V4VWpBdHptNUJPMTFOdkxySE0wdV9zQ253TWxhb3Z3bF83Rk4zR0huOGRhczRPSmtPUWgtVEJzbDVPV1V3TTBra1VUZ2tjc0hZeVZBTVpOYk0wcW9SeEM?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "9 examples of 1980s HIV/AIDS coverage from Ohio LGBTQ+ publications - The Buckeye Flame",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN2ZMY0hfZ3JjaVNYT25tdkF5elBGanB4a1h5dUphaVUwU29zendIRXNXd05hSHZlN2FzSUw2bkdlWnRXZnFCdjJqR01wVzF0djFST05fc2tfNFk2QVNnUXBMMGJfUFRvRHZIM2RVMkxHUWk2OHk5b1JPWUJVYVkxUkFuSlE?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Lost plush snail inspires Northeast Ohio toy maker\u2019s Giving Tuesday donations - Cleveland 19 News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTHdjanZZQzhOOWZSX0VmWGNfZUN2WGtNTWI1ZmZvYlRKMnhpRVhIUFhmWk9wSjdpbXRNSldlZTF6Y3N4X3dEQTFNVzY2VndGNEtjUHBrU0tPSV96ek9GQTA4LXJqSHF2NV8ySmdObjduUldIMWF2WDhtS2pqYmFxSGRyYjFiYzA0WXRoRlc5b2E0ZzV2UExna2t0MjNLQjNyTEJTOU5LLUd2WThkelRMQm5fRk5MQm_SAcsBQVVfeXFMUFA4NDhsWkM5MFhZRkZObzNEei02cWRaTUNlY0FVU3ZxTGN6WWdLR3BMcVV3Mi1VNGhmcXFFNnI0MllGTGpQTzhpSlMwU3lQMFJOeC1CS3hkWTFOcDhzYlpWUDNlNzZZNUhSeGRUcmswVy1xR0p4M1YwOGVscWhMVE13a19KYWE3WjBNS2NhOTNxcS1zU3lxRkFZazFDLXcxbjhZczlxYnFraGhVOHFtZFFROHFpX0VwZDNvX1NXNVJtZGRraFk5T1p6TDg?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Former Kent State President Carol Cartwright, the first woman to lead a public college or university in Ohio, dies at 85 - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZU9CTDMyY3NpWVZfZk9VZ0ZBa0xpTW9GY05wR3gwd1FhcG82ZThkV1NNZTRmR1lUTG9odG94RmNWRnh2YXduQVBhUTQ2UEtHY3EzYmRNSER6YTNoRUdUcnJYM0tuUllZV1JhdXR2ZlFXdjlwbTFQdW5zM2FtYmNRSThlTjZpR1VYV191Q0g0azBNdzlfdTN5VTI3MWpXZGlsRlR5Zk56UnlIaWU0Z1A4dF9kcTRoTGt3OHdyYW52ZmZXQnd0eEtvOXpQeUxiTVRXMkpTcFY2T0MxNnZiNWNfY0xqV2g2Z1FQT3VxTzd3UUxsZnZ6N1ZGMjliOGJORTE0TEFVZzRhR3JYcVR5RlMtc3pB?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio Hills Health Centers awarded $499,456 grant to expand access at Bellaire High health center - Martins Ferry Times Leader",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdXJtLW1tWnJjVHkyWTRyNmFvN1l1VmhVb2tnSFFQal9kZEtOcEoybXVKaHlsX09mbFJkSHItSE92eXJYS3pqUGs3N1Z6bmZLc2lSRlI5RTlKMlcxSlNYRnJ2Q2c0aGVOZzZEZF85ZmtIbjk0WmtkZC1GZlZ2TWlSbnZXeUdVZmJrUUJPdzItNXhHN2UzN0VBREhSWlU3a09LT2RkSm11XzEtMW1yZ2I1Z1RYVERucHFBUHh3WDhyZ2UtWnB5Wl9MLXhWSU5OSVBBQ3poRE1kUXBKamtNQjhQYkNDbXpVbU5s?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Morning Briefing: \u2764\ufe0f Ohio is for lovers of Ohio - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUtiRVJIUW5sLUkxbDFtcFdMU1ZZWkphNzBfMTNoWk90bllTTnpyUlFSSUV4YVZQeEJoZEhMTHpwV0p3TUxrSUp4VTNkVVd4dl9CVGg2aG1CVHFKRUVUT0h0dkQxdXRWdmgyZEdTTE93SHRfSVFCYjNoWEF5dkxkclZkZjBVU18xVGRjOHZ4Tkp6aUM3?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "EXTENDED REPORT: Lucas Co. BOE finds uncounted votes that would change outcome in Ohio House race - WTVG",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRXpuVEtJbkh5VjJWcFN6bER3QjhiRWJQV1hCZDhiRVExa3FSMEo3WGNBdThfNDdSSXlMT1pOYVZoRlB5QUJsdVV4MmFlekk5ckZrNTRKQk1HZ1ZOVlBWMGw0Y0VoY1FPV1BOa2o0NllTSlNVOU1falozRDU3RGVLSFJCTXJ3UTBFclJjTVE0eTBMV2VwTXZXU1hYU19ZVHB4MTBEZ3c2U0JlVEJlM3hfM29JREl1c1UwMFl6OFo4Mm1BMExlNFBXYUNURnA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Enbridge Gas launches winter heating assistance program for Ohio customers - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeUpPUEE1N3lRWWFydDJLYVR3QkdGWkVJbmRqaDRGcmg3VlF1VWVIbkVoaVRUSHJtbmdfdTU5eVNnRTZMbFNrSXdaLWJxVE1DT2pKZF9mS1ctNU9YNDUxQzVTOWh0MkZkWjJOSXBDak9WLTNsZ29yMVp1NnhDMk0zenFFZ0pLSURRMVBSMThmODgxSzgxMHdFSUVmd1N1cmMtOWtzWjg0RUNEQklkZW9FZG02X1FXcURTaWptcDNyM1hmeC1zN3ZRQkFlb1VaSnc5UXZkMktZX2JGOTBUcmc?oc=5",
+      "title": "Nextdoor warns Ohio users after fraudulent verification posts trigger overnight alerts - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUkhrdG1SMm9JTnU0UVVCcUhGcWFQRGVJc3VrT3BGRHpLVFdUTnRKOGZzWDBRYXFBQ1JBOE1Da1hEakR4bmMtUHZmTnV1VFFVMTdtT09vR1hVN0NOWVlhNm1oWWNWMkxSdklzcW85M2J1eXg5a3pVMEZFaW1ScTh3Qm85dDFLZC02UlhwbkZPMEpVdmlwOVVhRmEyZDhRcUs5QkNnczBaWnBYLXhsT1U1b2NlWVR2NmluOHR2cTh3RlpQLXFvT1dQMHRtdGJXSTBqVEdiVFlIT1I3VXRELTFGMzF3bmZIdUI4TDBOQTE3VGhZemhu?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "DEVELOPING",
+      "title": "Record-breaking El Ni\u00f1o pushes global temperatures to new heights",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "India wants a bigger parliament \u2013 but who wins, who loses?",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Ugandan music legend Jose Chameleone dies aged 47",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
