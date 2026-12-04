@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-04T16:58:50.635090+00:00",
+  "updated": "2026-12-04T23:54:52.143755+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -25,50 +25,50 @@
     {
       "category": "US",
       "priority": "GENERAL",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
       "title": "What we learned from Jensen Huang's tense Senate hearing",
       "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Why are tech firms worried about our online security?",
-      "url": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Watch: World's largest wildlife crossing opens in California",
-      "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "DEVELOPING",
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -88,20 +88,6 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "$850 for a Buckeye ticket? Proposed football prices would generate millions - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM0U1U08xSklnNklzT0FHcjZXclVHeWpsRnVZTEYwSXM3X29uT0M3aE5nNHRxWlZZOHdVZ0pzTkxfX3U4ZHpfemZHOWJxT29SUU1BZU5JakV5eTRuTVowRHQwWXpEUmZQbjdHZU9fMWNud2VZR19QWkswZDJSTXZ4UkFvUy16cVlVOFJDY1dIOVJrRHZEdnJxVkdhdVJIM0dKMndYOWdxczJteWNZNnN6bU1NSmhWV3BsRnNQVzFUa0NiVTIxbkswblAwc0pXUDRQaHVjXw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio lawmakers approve Charlie Kirk Day, Ten Commandments in schools - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeU1Td0ZMVE16bGtQM1oyRFctNUlXbUwzQ0FfWnNfeUN0QWdLSlo4SE5mRTdlNFp6WEZpZG5QMFE4LXlLQVFwdUtNazJ4b0JyeDZ5WWVaRnBIcXVvWXBIY2dnYzNDNGtIUnp6Y19adVVVY2lwY0hRekFFbjVWVkt3eEpWdndWMkhjenREWWhPZGlSajhja2FJQ2NTUnlzcmFtMzcwbkNsRk10NVYzVHpXYktvM1hMM2pQNjd6N3M1dw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
       "title": "Police search on Ohio River in Western Pennsylvania - WTAE",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcUJfSDZ3YXY3Y0FmejFaTVRlaW4ybVRMOGhEVDI3MDR1VTBzLWwzWjFCZ1R3LVZmcnh0QlBTbllsZ0F3cmVab2xtSjhuUjBQb3Z0SHVMd0VIdER6Tm5ndXRPaW90VVQtX1lmd0VDeURJRmw1RFA3eUNNUk11UW9IdVQtVEdiajR2akE?oc=5",
       "source": "Google News"
@@ -109,15 +95,15 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "3News from 7-9A - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeW5pOTNpN2M3RFJla19KQ1N3YU45NHhmQzA0S1MzaHZheWk4VU1DaXVaM1NoS3pMUFFBeFZDV0VXYVBCZTNIb1NFa0trd2R4NXdNOUc2RWJ4NHEtR1l4RnRuc2wxeVNHOFY0SDhUTGxlNlM4LXN0NUZBTFVHQXBVOWJQS2REanR1VGN2M3EyYnZwSFVKcnNwZW8tMHRYMmZu?oc=5",
+      "title": "No. 20 Ohio State opts out of bowl, cites \u2018disproportionately low\u2019 availability at certain spots - WTVG",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdm41RnNUMjN2bFVLRkZGOTNyMlJFSXBhODdYUU5haXk2clVmeDA2UXd1WEZVS0VoeUZjZlRrQUp4aW5sU2xaeG1Bb3ZmdXZTUE1WbWhiU1FQVmxiemhpQlVodVV3OGJ5YXJlU2JwWG5LakJhZG5NVzd5SnIwZFM2VmNTNEI0Z1p6Xy1hWV81Um9xQlhhTUxscTBzdE1XUmV0Vk5JQ1I0NDQxME10UXJ5UXFockdtS2thcmVOUGRkT0VPbE80?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "US Democrat flips Ohio house seat after 2,567 missing ballots discovered - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVhneFg2SW91VjFiR1R3NDJQVjdYaGVncXR6U0hMYWF6dGZKTUtNc3JKdmdQRmVGTFhtTWt6SFpzbWl1MVpUWjZMdWt6VG5fellMM1hiT1N5Y1ItRVBzOWtidmRDS3NBLVJLREJhcEF3T1FENUNXQXI2OHZGdWhHYXRvdVM0VVZ5VmRUOG5iSG5Wdw?oc=5",
+      "title": "Recount nearing completion in Ohio county where results from over 2,500 ballots went uncounted - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYy05cHV1Y3FBMHZWTkZSLUFrTFhMbmNjR2JBdmIyZTF2TTM3UWlsOGtERWlnTHZ2YWI0bWFMc3F2RG5wVFZkX3N3TWFGYUFPMFdrdlVzNy0yVTNjY0NXN05vNU9xZ3BuLVc3SW5nSUwyWjFidUhzR2h5OEhfQkQ0eE56Yi1BRFhBNU9BS1ByMXdDaGQ2bllXM2RicmdLNXNuYmpFcVNJTEJNN2Jk0gGyAUFVX3lxTE1aa1FuNDhiSnotbEJORFFfWjBoTy1lQjQtMHlLQlVCTngxSXJoSEhWcFVsVDJOb0RNMWNJajh0VDZqQktKaHRpMFNtbWNJbFlPb2lOandyekV6b3o3anREX1ZZOEpYd2NGemIzWDc0bTBldjBWWF83UTNuZXNHWnBDWUhvcnJLUXE1Uy1wUG1IRVZVNks3YjcyM0J3MDJ1MFVnbk55V2JkX0lRRW5tcS1uY1E?oc=5",
       "source": "Google News"
     },
     {
@@ -129,44 +115,44 @@
     },
     {
       "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio proposal for Business Owners Month led by Mathile family and Aileron - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSXAwREVMTGJ0WWtTWTRrbXNodWwtYzRkZDRGRC02Z3hyVEs4U2dhZXBEeEQ4OUk3aURoanR5VkZidG9HeVh4bWh6U0MtX1B4cHZUNWhrRmVuQktmTVZIclprXzFRWFVnSDNzZ1Uwc21saFJVeUwwT3JBOFhRSTJhd3BwSHVnQjVlVlpxMUR2bHRfNHJO?oc=5",
+      "priority": "DEVELOPING",
+      "title": "US Democrat flips Ohio house seat after 2,567 missing ballots discovered - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVhneFg2SW91VjFiR1R3NDJQVjdYaGVncXR6U0hMYWF6dGZKTUtNc3JKdmdQRmVGTFhtTWt6SFpzbWl1MVpUWjZMdWt6VG5fellMM1hiT1N5Y1ItRVBzOWtidmRDS3NBLVJLREJhcEF3T1FENUNXQXI2OHZGdWhHYXRvdVM0VVZ5VmRUOG5iSG5Wdw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Dozens arrested, sentenced in sextortion schemes, including case tied to Ohio teen\u2019s death - WSYX",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZk1CUUlySDFzaEFhNFp0LUFnNlJhb01lbDFZOFpUd3cwbjZyODVOODhMU2I1TDloTzVzNUp2Mm16bDB0YS0wdHB2WUNEOVVGUkV1cFdDdEQ4NUNvZmp4Q1RrZFNmdUtMZW9DTHNmbllMN3FrbllSUlh5N3VlMjNDcHdOaUVGdjU5ZUFGSEtBQUxVd1oxN01FX2I4Um9jX1I1c2s1T01rb3RITU93ejVubGNINVMwYXZBSl9pR2NndjdicmZDUENBMm5VMkhaOVFmbW9FZEVXZEJqeDhpZjJoX0wxS1RIUQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Mike DeWine holds last Ohio Statehouse tree lighting as governor - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZjdBcm40N19yU3pRYnNPNTVhYXZiRHdnWm91QldzU2V4bzdRaTBlSllCUDVMckw2ZFpoU0ZrTHdlR0xYdU1EOUFUX1VlaUk1dHZmaUlHVmp3eGhtdEJSY04ybnpHQ0RPYnJ3MkxDUVExemdZdExGMFlsOXRfdVpMRjhLTEFlcXN0VXF3ekI3cGJLYV9zUHMzakdXYnJOV1BRd2FpeDlKelJPaVhoYkIwZkIzQmlPdjhzMjlnUmlucTRVZEU2N19VdW1fMmw2bVVYT3V5TDJ3TQ?oc=5",
+      "title": "Tuckahoe vs Dolgeville Live updates: Ohio High School Football Live NOW! 2026 - SooLeader.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcTRNd2NuRU9XTTRYdlV0eElEQkF6dl92Rl91NV9DdDBXSDZYMGxLajgyaDFhRE5BMDBSMm5DRHU2Qm4ycW1sQ3NLaFNWTTJrWFNoRUZMeVByNXQwM09sYjVmcWhUemw0VUQ1aTJWekVZRms2eXlpaw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Signing Day 2026: Relive the news and notes about the Ohio State Buckeyes and national college football teams - Cleveland.com",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYXZfVEJ4SFd3V2RuX3NzeXFYYTZvT1dKYmQ2SWl0OWdQQWtwS0lVZTdVQ0I2Y0F4RmlmWjg4T280Nl9DSkVucGtzVmFOQ0hTZlVNWGl6TUdyZ0NjeUVyc2FCVTRGLWJYVnV0cHJBV0E1NDdlTHM4OUNoeDdjckRENzE0ZnBHckVlNTdUZE5McVV2NzBQVHlILXdpSUF6TWdpZEo0VlI0U3NEZXROZ0tVMVFqdmZudlNaUTBRQjhEZUdyUXdGVWVCd0UwbFBtQkpMQnJua3hWZEI0NmpmM0J4ajhJX3RXak1P?oc=5",
+      "title": "Proposed Ohio bill looks to bring Ten Commandments and religion into classrooms - LiveNOW from FOX",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMUEydGxxT241WFU4V3Q2SGJvZzZGTWREY3F2WGdHbXhyMmFJRXFFQVk2ejZIMmgyamRkcnpfRmtlNUowWW5wTkZPNk9aQUNsUFJpTU1SVUxENXhFOUhBYklETnlqQUk0dDZTVkRJY2RfQkV6c2t5V3U5N3Fpb0RwdXpBdVV3M3M4RmU0aA?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Lorain County JFS strike continues - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdFRKNDlXV2MySXBUc2tVaGVoS3JnZWo1cnkyUkpJb1lLRGZINVYyRmdVeXB1UThiaHVlbzJjQ0tKNEJGTl9GN2FxQkVzZzFvWFpPRFp6SnZzcDdKLUJaWnZXU256ZEJkQ0poQ1V4dUFyQVRfQXBKei1OMk83ZTIwOWZ4NGh4WllkNkFiWE83OA?oc=5",
+      "title": "E-bike safety requirements and dealer rules advance in Ohio House - Springfield News-Sun",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUWktcjduT1N0YWtFVEFWY2haaDVhLTQ4dmtXb1dJdVB1cHV1bXMwQlR3aFQxeWVpMmZPbGlVTF9YY05TbFN2Yk5jZnVEUjFtZndVLWRCc0VrbXhLMWY4dXdNOXVvUlZqTTI1WHlvLVBmeVVhMVM3c0l2UmxVUmc0Q2VzemZ2emNsWlZVcGhMaERxUlBERGhubFlENUtXV0NlMEJnOEU0Mk5NbTBqWW51UWkzcWZpZU43Vm5UenF3SzhNUXNPWmpIVzRwQ0RHcGU4TWpUTUd2Y3ZTS1lZMjhOLVR2bS1hUlE3dWRZbw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Boyle gets pinned as Ohio Mr. Football - SalemNews.net",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzl3Zklqb2IxcS1aTVBaV3hlaXF4Q3Z1ZUJyajIzVFQ3RDBraEVTVWl3RVJ0dFRfNkdXOGpNTUwxdkU3WWo0c1lBcm5uVE9mNXZNWndDeHZCUkpKZXpHR1ZYT1V6blhjZ0JlWnpxRUR0emJRdzlETmxGOEE4My1kbUZOVzVnQ29rWm1XMm5YYmp3REt1TXg0?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Family Dollar to offer additional discounts at Ohio stores as a part of $63 million settlement - Cleveland 19 News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjBIN2JTUnJXX0JhR0RqdlBxWFU4N0tTRFVBZ1FaOGF3bmJoc0pYeEo0U0Eyd2o5YmdoVWp5cmFxVWdqa2tiQ3VPcVQxZjU4S2d5VXNULXUtOWZOaWdjYWFFbC1yc25pSmR1YVZjOVpZRUZzV3MyNGhvNWhMYjUwSzhyQ1dVTHdsVDBjS2lLZEctcnYwazYzdXJNWFQ0YWt6djlockxRaG5PNEd6cDdVU3prcVp4UVV0V1Nv?oc=5",
+      "title": "Ohio lawmakers pass bill limiting local judges\u2019 power, requiring the AG to represent legislature - TiffinOhio.net",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnFHN1lubk9Ia2I5dEJuN2dyb2FNb0xXVVlmVU4taXBUcEhlSWJsSGRQNk5sOWJpUHl1d1JhQWJJRWdLMm1NQlQ2YkdZVjJlaUtmQ3Y1NDJwb251YTBUZURHbmV2Q2tiXzJhb2ZBd0JvUzdOU2RCZVZ1clBIazcyaVFIR2QxRFVaTGlSeXB3?oc=5",
       "source": "Google News"
     },
     {
@@ -179,29 +165,29 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Wall Street to launch all-night share trading",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Exiled opposition leader Edmundo Gonz\u00e1lez returns to Venezuela",
-      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "title": "Number of billionaires hits record high, banking giant says",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
