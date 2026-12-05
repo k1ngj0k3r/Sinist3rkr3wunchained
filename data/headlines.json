@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05T17:12:38.792200+00:00",
+  "updated": "2026-12-05T23:15:13.313533+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -18,8 +18,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -39,7 +39,7 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Trump renames California forest after John Wayne after airport removes actor's name",
+      "title": "Trump renames California forest after film star John Wayne",
       "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -81,13 +81,6 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Monopoly game to feature Ohio's capital city - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHBUbGdqdy1FdkFlR2IyTTEyY0FMel80dkM2M19SNUpqS1VlRllrT2Z4X3lJX29ybml6NHZiVmpMd3BuN1lIY1RoZjFneEhuTm0tRjhpMjRlc1Y2RGlBM3h2RXRZb25xT1F4TzAxZGZWNkpMMnZoSFAxVkFzNS14YkpXU3Q0eFFyWlhqSU9DemQ1cFFIdkV1RjRTYUxNWVU?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
       "title": "Columbus City Council outlines housing plan for South Side homeless encampment residents - 10TV",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMFVBTGotRUJBUjF3SlEzaU5ELUg1UDdtcHJXRWdKb1BocmprSzZNak5IN3dSU3pkVmd2aUc2eW9tYmZ6ZVhaNjNOdVJ3NnFIdGRTM3pNendRdEdpZG16SGI1REl4S2Y2MXh3RzNnN2F6RG1DS1kydGlNX3FXOHNHZEJVNHo1ck1pVHpPdXRGQjF4ZlNLU3d0UnJLTDJySVprOFJBY3JyT0xhU1gxV3QxLTJSeGVnb1YwUGdwZnJvaU5fVUJlUGZ3WXlnVFB5UWptOFJBeV9icDYySHNjaEx5MENpSEJhSmh4dWdvZWtPSmhIekFaa0x5dUZhQ0N2eF9vU19iRg?oc=5",
       "source": "Google News"
@@ -102,15 +95,8 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "3News at 8:30A - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRENFblRibjRNYnhKYVpJcEhtLXp2WE1sZm45T1B0QTByWnpoZ1RQUTkxUkV5X1JDbTdkbk04UWRJNlRJN2lodWV5d3R6TGo4X2djSDJkdWRuY1FZb1NiLUpXU0REVXdfLUtGR0pDLWpicDdnYWwwZ2M4YjNhZmNKV0JCaUVTU1NzbFU3WUROQmZETVNHWE44eGJpcEtZdw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Breaking: Ohio State Refusing To Play In Bowl Game - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU0Z1Z1o2TWp5WHZkLXkyV2pzdjZwaTBYVkdva0dybkhKYUFyTHhmN25YdkFrLWppUl9mQjVZeVgzaEowTU9WX2lhVVhOSUZJV2ZqYnJXSkJKb2EyQmdlMzV3NjBNZnhWWFpFZVc1MFNNYTBGSkExUmlDczJxNFN1YWptbDgwXzBxZHVoTzVxc2RFMW1USTNjd3NQcFJVOGVD?oc=5",
+      "title": "Ohio State football withdraws from bowl consideration - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaV9iZWRid2dqUThad3lCUE5uLWdqUDIzRG14eE4xQjdiU0IyYWJKdzkxUTBwaURqcTlfcGtQSmFIV2hnck1XSFE5WHhtcWZBQUFJZjMzT1F1LXBUN18wc3E2bEVGZWtyV1VEWTF6T25RMU15YXlyUUVkNXViLXZmTmoweE9lMnNPU1c1Z3Y2RVVmMUpzR085d2tENlZDMjBpS3VZd2hvcVdoLW9HS3hQTWpWbDdGMWtVVVpHaDlIRTV1cjR2V0F4aVJ3?oc=5",
       "source": "Google News"
     },
     {
@@ -123,22 +109,36 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "AG-elect John Kulewicz outlines top priorities ahead of January swearing-in - FOX 8 News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQmFnTFpUT2ozMVZ5b05YdllEenpVM0h0WDVUdDBzbTFFajQ3MUZYbzdGU19VYzdxUVdUT1Z3RXItWWNhcFd0TU9xSmdtN3cyY05OMXJoeWMyczlZZjQxbXI3OXlvRFZiZ2pvTVRMb3lkZWlaYU5kNERtbmh2cTNKMTh2bHBHb3lnVXFCWnEydjQ3SEdpcFdlZjBCVE81Q1XSAaQBQVVfeXFMT0NMVU9rQ0hkRFRtTXQzanlVb1Z1MUVYcVpjWmFNRVFPTXhtbEV2eGxmMm5mc0NHcXBVUWY2Z1BkeEpPTl9fN2xOcldkazNoZHRpNmdWQ0FmUzVyaFNkeGIxSkE0RThPWjkwS0hOMnRpZXBpWWFpQXZvU20yM1hnZEhlMG1FeWFiQTZFdkRXWjNCWjJHZERWOHRNdHhDY0FJOUZNQkk?oc=5",
+      "title": "Liberty Center wins second straight state title, defeats South Range 35-0 - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZnhFVUFMa0lSWWZJeElmY1FHTDR0Q2d3VzNJaWVtRVI2cTU1aDRHQTFfbGRERi1EeHJ6TndYR21NUzVjbFdwWmdXR0VtVGx1cnlqek5vWnNNdG14bm1YeXpLS3RrRXpDUkd5RGZ0RjY1SDMxWDZEN1BQSmFfZm1rVnZKLTdWRVhUVFhzZndrdVpCTVl0d1BFZ1Z3TDNYX08wLVpheg?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Watch Ohio man kick down door to save dog from apartment fire - Akron Beacon Journal",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnR3a0ZSWE1fdVN2WFVlMXJqdG44Wjg3VXFqR19LYzRjUkd1U2tLN0R4Y0ZZUHJneDdPU0FUZ21uQjloX256NHlUdVdwWXBCaU5IQWFBQVZqejhMUnZiTE5EYjlkcW1mUXVVQXhlVUdjVDNQSHFuNHJvSUpQdktEV1VZVWxTZmRweXQwajlyVEZ0RWtOWWRkdG5uM2hoV1JYMXRPb2pZUmdSOGc2ZldMczVB?oc=5",
+      "title": "Ohio\u2019s private school vouchers lawsuit may be heading to the Ohio Supreme Court - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc2duLTRBcy01cDBoUUF3VF9mcHVINUpKTXVLUjBrazdPLTZPWm9SdDdib3ZrckxjdTdDbHJmc29mRTQ2XzNabFFlQnhUc0tvTTYyVXB6eV8zVUtZSEJfMUNVOVBXVklmbVRoanV6SS1CdTJaWjdvTGZpYm5XWG5JVldQR2x3eU55TjNVRXVkeUo0VEdoOGxhTEdnYWRISFNkWndSOGMyVmRRSWhxaDlfSkd2N09jdHpXVFoyN1FvY19VM1o0YW1VY21ERVpiN2txckFLOHY2VkwxSmFy?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "US Democrat flips Ohio house seat after 2,567 missing ballots discovered - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVhneFg2SW91VjFiR1R3NDJQVjdYaGVncXR6U0hMYWF6dGZKTUtNc3JKdmdQRmVGTFhtTWt6SFpzbWl1MVpUWjZMdWt6VG5fellMM1hiT1N5Y1ItRVBzOWtidmRDS3NBLVJLREJhcEF3T1FENUNXQXI2OHZGdWhHYXRvdVM0VVZ5VmRUOG5iSG5Wdw?oc=5",
+      "priority": "GENERAL",
+      "title": "Winning Mega Millions numbers for the $734 million jackpot on Friday, Dec. 4, 2026: See all the prizes hit in Ohio - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNakdvejFMWklhZjM4MTJDRGxBMi1VdXBVTHFiRlN5T1hSTDZHblJVX2ItX2FFaS1GMzg2QjgzbmZlaVdmYmVoa2VkZGxKS0pRaG5wMWlFYWRaMzc3c3J2Y2xoYTJfaTE4S1ZSSWk5VU5fZDBscE91QWNVRlE2NFNIMEVUb1FmenB2X2ktVUh4Nlc0UXU3c1dzWTVCUUJBZ25pb0NKenZWRGItc0xxVENUa3ZFaHdsUWVUUkJVUkx5QlZwQnlucjQwUkdnNjdiRWo2QnVTeURVRDNMRFJ6QUFfUEd5ZnVmbjhrbUhuNXJCRTlyczBCd2VfYm5oN1RYcmtrY09uZ3R0SnZwSklYVGZ3ZmJhTWE3OVZ0?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Devin Sanchez returning to Ohio State for third season - 247Sports",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZW83VngzeVJiWFFGV19wd3pVQ3JSNzg4a3h2N0RjT1lpRE00cVRfaTBITG9wNjVOV2lLWnpMRHllWnhBeVZUVEdLa0lmQ2ZBM0dRSjdySVFVc0dUU0wtdGVVOHhWcndBN25lVjRoRDVOMHc4eXFUR1V6UGpOYkFFTGVHbWp3aFByOWZVY0Zyd1EySlVFcFR4Qi1HamY1M09DX0FJanZOemZaUDJiRC1CUG50UzFzU2ZITG1SV2dveDNrM0lJaEVJbUsyMk5NNUU?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio State opts out of bowl-game consideration after 8-4 season, citing roster limitations that pose safety risks - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcEh5SEozTE14YnNrTWtfUk1URkJ4T1dmcm9LRGVTS21RektpTEtPa1FQRGR6QWNucV9KUlphZGhIUDhpWlBQNWRLLW1hRXlUbUM0SnRkSmVDOXZneXRWdzA4cHJsRFpLRDhvczBlQjhNbkhjd3RKd3VCSjVHUGVwQTJDcHllU2JwUTFXcXBnbkVtNVFwc0pMdFRGUEd4MHRPTjZtV3NhcXl1V3c2UERJbUZ2anRzbmpER3JjX2g1YzhubnBQSDllakE1M25lSmloYWxUWVNRQ216V1NwWWdOTDdPUDJ2UjBUUDhjbEN5cmNpVkZPMlVLNUx1NE5pRXVXcXJGUk9oWEF1cjNKVkZfWE9hTmpzWjdfd3A4?oc=5",
       "source": "Google News"
     },
     {
@@ -151,29 +151,50 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "DeWine must veto sourpusses' petty, pointless bills designed to own the libs | Letters - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeDRSX1RIUG9fSnBXcThneG5VQUlYY2NUMUJDMjM1cGVBZ1h4XzlKVXV6YXQ4QmxieXcwZDBRdWdXam9VOUl6YWJsS1VDZXRBV0lqMUJ4U2dKSkxZSkZrU0xGTXM5TXNBQlVZYU5kaWIxVFQxRjh3TTdHM3pXeUc4Tml4MGZ5d3JGZzlzYUlONExPcUdTMmlzdDFYQlFOU2JuUFREVGpHYkFibExycm9NQmJR?oc=5",
+      "title": "Coal power plant scheduled for closure gets lifeline with Ohio bill - WVXU",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeDJkV0ZWMVdyWURUamFIcms3b2I1V0hfam9ZQ21BTFBEMzd3LU1YNGttYXZvRG5qTkJhQUlJMU81Z1VFWG8tQ19hY1NkcWdYYUQ2Y3JYQlV0Wlh5ZE4tNy1vTy1IXzdKMzhLbTBPdzBJVjJMbFVhTFRxUzBGS0UwOGtzSlhpUVh5TGRXLWhMUVBvMnFlNkVlVVVEcWJCa0ZmU2lQeUV1QU1EckJEeUE?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "18-year-old man facing charges after shooting inside Ohio YMCA facility - WHIO TV",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRFBGN0dHaE5SZ3dPcGNiM0JaT1ZXaGZyazhadUp6OEtRWUtaYnU1NXRncTVrUWR4MC0tVjd2Y2dmVld4emdmaTVfZTUxR2N4d2tHQXNKQ1ZTZnF4RDZuUm11Y19ULUdvRWFtT3lGeGVRTEQ4dWE5OTBEWW81VENCY3UzWHRVS3M1VU5SbVYtZE5WcUZPTDdqX194ZkxIUjV6eG5KT3M0VnlBZHlrTnRxVE1HckRHRHE3TE83ZGxhaFNqUGxKSVREWDdKb9IB3wFBVV95cUxNSjZjWFBsQUJZLU5vdFM0c1pRWTJjUDBySndfNUQ2T1N0V0RpeGtydXRudlA4Q2lTNXJhUlI5eHFvVkh1dF9LSDZZYm94bjNOOU9UczlBdExUU0dhV2RhYURyeHNWNnhLZmk3Rl84dWo0ZHczU09DZkIzbEdRWjQxa0FuemdTS3hFSDNfT0hBOHA1bG5PMG5yTDF5TVd3WGtBZk5JdmEzUHkxT0dRTWRCNTRNZjlQdl9QZkFRNGFXVEZNTEZ0aGt1bVVhRE1Pek01UEZfLUR1cWNQRUltdjQw?oc=5",
+      "title": "Breaking: Ohio State Refusing To Play In Bowl Game - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU0Z1Z1o2TWp5WHZkLXkyV2pzdjZwaTBYVkdva0dybkhKYUFyTHhmN25YdkFrLWppUl9mQjVZeVgzaEowTU9WX2lhVVhOSUZJV2ZqYnJXSkJKb2EyQmdlMzV3NjBNZnhWWFpFZVc1MFNNYTBGSkExUmlDczJxNFN1YWptbDgwXzBxZHVoTzVxc2RFMW1USTNjd3NQcFJVOGVD?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Election board in Ohio county with missing votes certifies updated results in state legislative race - TribLIVE.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUkEzY3Q0dy13MHBod3NuMWw5YmxWU0RkdVVSM1hlUjZiazFwR2Z2bFl3Sk1tamJrYTVmTkJIX0o5WWc4OGotb0dQdUVaQURxRFhzNHM5N3MyX0E0c29iLW9uaHNjWE11Sm94ZUFqc1pzSHZwSmpMcFRDQV8xbXlGN0hSR3JiQnFhT2hEalhjWUtqYXVmeEh6cDcyUGpIQnZJREF4eDdNQ29VbzNELWhBanNxdW8xV1FvWEphQWROa0s5MTRMakh6Z2FraWNTQQ?oc=5",
+      "priority": "GENERAL",
+      "title": "Strongsville police shut down stretch of Pearl Road amid water main break - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSU1ZbmttZEdkTlFQUVFhN2lzNXhuV2tQZzJRNXJHSWcwMUY5ZzRKRjVOZ2dnd3YwaWROY1NLMDdjaE5pS0c4UmVQR0dnTlpqR2JsbHF2dzhhalhTMTdBSlBSNXJIcnFmQTFxX05xcl9HU1ZjTWxRam9UQzhFN3R4eVNQSUNneVpkejN5NFhYRVl3U2d0RXh6bXd2RVNQV3QxcmU2U3MwOXdiUzkxMGlTR1BpbVNTcjN5WUYwdHRaNnZNcG1CYlptXzhIem1Lck1Ld05hVmFuc1RXUGxiUWU1bEwxXzc?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -181,27 +202,6 @@
       "priority": "GENERAL",
       "title": "Highway tunnel fire in China kills 26, state media reports",
       "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
