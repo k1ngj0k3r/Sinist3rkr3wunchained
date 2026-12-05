@@ -1,18 +1,25 @@
 {
-  "updated": "2026-12-04T23:54:52.143755+00:00",
+  "updated": "2026-12-05T07:42:18.777637+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -46,8 +53,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -65,11 +72,11 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "What we learned from Jensen Huang's tense Senate hearing",
-      "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
+      "title": "Columbus City Council outlines housing plan for South Side homeless encampment residents - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMFVBTGotRUJBUjF3SlEzaU5ELUg1UDdtcHJXRWdKb1BocmprSzZNak5IN3dSU3pkVmd2aUc2eW9tYmZ6ZVhaNjNOdVJ3NnFIdGRTM3pNendRdEdpZG16SGI1REl4S2Y2MXh3RzNnN2F6RG1DS1kydGlNX3FXOHNHZEJVNHo1ck1pVHpPdXRGQjF4ZlNLU3d0UnJLTDJySVprOFJBY3JyT0xhU1gxV3QxLTJSeGVnb1YwUGdwZnJvaU5fVUJlUGZ3WXlnVFB5UWptOFJBeV9icDYySHNjaEx5MENpSEJhSmh4dWdvZWtPSmhIekFaa0x5dUZhQ0N2eF9vU19iRg?oc=5",
+      "source": "Google News"
     },
     {
       "category": "OHIO",
@@ -88,8 +95,36 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Police search on Ohio River in Western Pennsylvania - WTAE",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcUJfSDZ3YXY3Y0FmejFaTVRlaW4ybVRMOGhEVDI3MDR1VTBzLWwzWjFCZ1R3LVZmcnh0QlBTbllsZ0F3cmVab2xtSjhuUjBQb3Z0SHVMd0VIdER6Tm5ndXRPaW90VVQtX1lmd0VDeURJRmw1RFA3eUNNUk11UW9IdVQtVEdiajR2akE?oc=5",
+      "title": "Ohio State opts out of bowl-game consideration after 8-4 season, citing roster limitations that pose safety risks - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcEh5SEozTE14YnNrTWtfUk1URkJ4T1dmcm9LRGVTS21RektpTEtPa1FQRGR6QWNucV9KUlphZGhIUDhpWlBQNWRLLW1hRXlUbUM0SnRkSmVDOXZneXRWdzA4cHJsRFpLRDhvczBlQjhNbkhjd3RKd3VCSjVHUGVwQTJDcHllU2JwUTFXcXBnbkVtNVFwc0pMdFRGUEd4MHRPTjZtV3NhcXl1V3c2UERJbUZ2anRzbmpER3JjX2g1YzhubnBQSDllakE1M25lSmloYWxUWVNRQ216V1NwWWdOTDdPUDJ2UjBUUDhjbEN5cmNpVkZPMlVLNUx1NE5pRXVXcXJGUk9oWEF1cjNKVkZfWE9hTmpzWjdfd3A4?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "BREAKING: Devin Sanchez returning to Ohio State for third season - 247Sports",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZW83VngzeVJiWFFGV19wd3pVQ3JSNzg4a3h2N0RjT1lpRE00cVRfaTBITG9wNjVOV2lLWnpMRHllWnhBeVZUVEdLa0lmQ2ZBM0dRSjdySVFVc0dUU0wtdGVVOHhWcndBN25lVjRoRDVOMHc4eXFUR1V6UGpOYkFFTGVHbWp3aFByOWZVY0Zyd1EySlVFcFR4Qi1HamY1M09DX0FJanZOemZaUDJiRC1CUG50UzFzU2ZITG1SV2dveDNrM0lJaEVJbUsyMk5NNUU?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "AG-elect John Kulewicz outlines top priorities ahead of January swearing-in - FOX 8 News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQmFnTFpUT2ozMVZ5b05YdllEenpVM0h0WDVUdDBzbTFFajQ3MUZYbzdGU19VYzdxUVdUT1Z3RXItWWNhcFd0TU9xSmdtN3cyY05OMXJoeWMyczlZZjQxbXI3OXlvRFZiZ2pvTVRMb3lkZWlaYU5kNERtbmh2cTNKMTh2bHBHb3lnVXFCWnEydjQ3SEdpcFdlZjBCVE81Q1XSAaQBQVVfeXFMT0NMVU9rQ0hkRFRtTXQzanlVb1Z1MUVYcVpjWmFNRVFPTXhtbEV2eGxmMm5mc0NHcXBVUWY2Z1BkeEpPTl9fN2xOcldkazNoZHRpNmdWQ0FmUzVyaFNkeGIxSkE0RThPWjkwS0hOMnRpZXBpWWFpQXZvU20yM1hnZEhlMG1FeWFiQTZFdkRXWjNCWjJHZERWOHRNdHhDY0FJOUZNQkk?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio lawmakers pass bill limiting local judges' power, requiring the AG to represent legislature - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZWhieDliMmpqZE1RR0RfR2Fwb3owRll3UjJ0eXpYb1RGLXJ0SHNSbkUwTEFvQ1BJY3JaLUxJSE9DZk5aajhHdDhlSjJmd2IzYnRZc1RmdEdJSTh4RW5jUjRhdkhIRFB4ZUtPaHNlUmMtU1BMVEFLZGp3N0Z0U0k0dmQ2aUlkOVc2VGFQSV9sNF9POHhnMVg3NHo3NTZXUFE5TXdVa284Ymg3UWZOQ3F4N1gteUh3NF93ek9SSXBET0JyamktSGo3WkgyZGlWeUhhbkw0X2UxUTU4OVV4eTFUX2RxWXVzN0Y0THlTd0JCWGpORVJQcFJ5QjNEYmdDaGZuWVZ2bjVaUjgydw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Watch Ohio man kick down door to save dog from apartment fire - The Marion Star",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNby1CWU9qY0JjMGV1R1dtamxkamFUR3JEdV9lZm5KUHJYcGNSOWZoNElDWFQ0U01GMEl3YVowbUx2WVZRQk5raVZFN21VMXdSeWNtZjd5N1d3X3FFWDhGOVVDWW1fMVRYajF1NmREanRjd1VZNmxQbktQMzRaSTlpV09kb2hkM0x3ZEpDUHlPcmFPY1NReU9MbE9UejAyM1FoUVVnOUF5S1lPRDEtZnc?oc=5",
       "source": "Google News"
     },
     {
@@ -102,20 +137,6 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Recount nearing completion in Ohio county where results from over 2,500 ballots went uncounted - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYy05cHV1Y3FBMHZWTkZSLUFrTFhMbmNjR2JBdmIyZTF2TTM3UWlsOGtERWlnTHZ2YWI0bWFMc3F2RG5wVFZkX3N3TWFGYUFPMFdrdlVzNy0yVTNjY0NXN05vNU9xZ3BuLVc3SW5nSUwyWjFidUhzR2h5OEhfQkQ0eE56Yi1BRFhBNU9BS1ByMXdDaGQ2bllXM2RicmdLNXNuYmpFcVNJTEJNN2Jk0gGyAUFVX3lxTE1aa1FuNDhiSnotbEJORFFfWjBoTy1lQjQtMHlLQlVCTngxSXJoSEhWcFVsVDJOb0RNMWNJajh0VDZqQktKaHRpMFNtbWNJbFlPb2lOandyekV6b3o3anREX1ZZOEpYd2NGemIzWDc0bTBldjBWWF83UTNuZXNHWnBDWUhvcnJLUXE1Uy1wUG1IRVZVNks3YjcyM0J3MDJ1MFVnbk55V2JkX0lRRW5tcS1uY1E?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Lockton expands Ohio operations with room for 20 more employees - Insurance Business",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa3pYRHNvOU1HWWNJWXJGN1hlZVlySjFzbUFQZlFiZDNheEtFbHNyWG5jOWRTbnRob0lNV2hPOXNwMWtZa0hlWXR3M29BcUFOSmFZWXRGdDR4R05oajBzUTB1T05ZZk1MZFBPbG9hc3dvcTlQdHdsSGIyZ1QxckR5U21BV3FPcVVwemZBZ0ltTW1QR2l2c2dLUm9ZdkNvWlhIUEN6NGNIajExdlBiZWFkeUpZRVlxRlltUk8wZk5teElLYkwtT2Z1dHZTWmc2QUU?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
       "title": "US Democrat flips Ohio house seat after 2,567 missing ballots discovered - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVhneFg2SW91VjFiR1R3NDJQVjdYaGVncXR6U0hMYWF6dGZKTUtNc3JKdmdQRmVGTFhtTWt6SFpzbWl1MVpUWjZMdWt6VG5fellMM1hiT1N5Y1ItRVBzOWtidmRDS3NBLVJLREJhcEF3T1FENUNXQXI2OHZGdWhHYXRvdVM0VVZ5VmRUOG5iSG5Wdw?oc=5",
       "source": "Google News"
@@ -123,44 +144,23 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Dozens arrested, sentenced in sextortion schemes, including case tied to Ohio teen\u2019s death - WSYX",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZk1CUUlySDFzaEFhNFp0LUFnNlJhb01lbDFZOFpUd3cwbjZyODVOODhMU2I1TDloTzVzNUp2Mm16bDB0YS0wdHB2WUNEOVVGUkV1cFdDdEQ4NUNvZmp4Q1RrZFNmdUtMZW9DTHNmbllMN3FrbllSUlh5N3VlMjNDcHdOaUVGdjU5ZUFGSEtBQUxVd1oxN01FX2I4Um9jX1I1c2s1T01rb3RITU93ejVubGNINVMwYXZBSl9pR2NndjdicmZDUENBMm5VMkhaOVFmbW9FZEVXZEJqeDhpZjJoX0wxS1RIUQ?oc=5",
+      "title": "Recount nearing completion in Ohio county where results from over 2,500 ballots went uncounted - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYy05cHV1Y3FBMHZWTkZSLUFrTFhMbmNjR2JBdmIyZTF2TTM3UWlsOGtERWlnTHZ2YWI0bWFMc3F2RG5wVFZkX3N3TWFGYUFPMFdrdlVzNy0yVTNjY0NXN05vNU9xZ3BuLVc3SW5nSUwyWjFidUhzR2h5OEhfQkQ0eE56Yi1BRFhBNU9BS1ByMXdDaGQ2bllXM2RicmdLNXNuYmpFcVNJTEJNN2Jk0gGyAUFVX3lxTE1aa1FuNDhiSnotbEJORFFfWjBoTy1lQjQtMHlLQlVCTngxSXJoSEhWcFVsVDJOb0RNMWNJajh0VDZqQktKaHRpMFNtbWNJbFlPb2lOandyekV6b3o3anREX1ZZOEpYd2NGemIzWDc0bTBldjBWWF83UTNuZXNHWnBDWUhvcnJLUXE1Uy1wUG1IRVZVNks3YjcyM0J3MDJ1MFVnbk55V2JkX0lRRW5tcS1uY1E?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Tuckahoe vs Dolgeville Live updates: Ohio High School Football Live NOW! 2026 - SooLeader.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcTRNd2NuRU9XTTRYdlV0eElEQkF6dl92Rl91NV9DdDBXSDZYMGxLajgyaDFhRE5BMDBSMm5DRHU2Qm4ycW1sQ3NLaFNWTTJrWFNoRUZMeVByNXQwM09sYjVmcWhUemw0VUQ1aTJWekVZRms2eXlpaw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Proposed Ohio bill looks to bring Ten Commandments and religion into classrooms - LiveNOW from FOX",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMUEydGxxT241WFU4V3Q2SGJvZzZGTWREY3F2WGdHbXhyMmFJRXFFQVk2ejZIMmgyamRkcnpfRmtlNUowWW5wTkZPNk9aQUNsUFJpTU1SVUxENXhFOUhBYklETnlqQUk0dDZTVkRJY2RfQkV6c2t5V3U5N3Fpb0RwdXpBdVV3M3M4RmU0aA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "E-bike safety requirements and dealer rules advance in Ohio House - Springfield News-Sun",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUWktcjduT1N0YWtFVEFWY2haaDVhLTQ4dmtXb1dJdVB1cHV1bXMwQlR3aFQxeWVpMmZPbGlVTF9YY05TbFN2Yk5jZnVEUjFtZndVLWRCc0VrbXhLMWY4dXdNOXVvUlZqTTI1WHlvLVBmeVVhMVM3c0l2UmxVUmc0Q2VzemZ2emNsWlZVcGhMaERxUlBERGhubFlENUtXV0NlMEJnOEU0Mk5NbTBqWW51UWkzcWZpZU43Vm5UenF3SzhNUXNPWmpIVzRwQ0RHcGU4TWpUTUd2Y3ZTS1lZMjhOLVR2bS1hUlE3dWRZbw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio lawmakers pass bill limiting local judges\u2019 power, requiring the AG to represent legislature - TiffinOhio.net",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnFHN1lubk9Ia2I5dEJuN2dyb2FNb0xXVVlmVU4taXBUcEhlSWJsSGRQNk5sOWJpUHl1d1JhQWJJRWdLMm1NQlQ2YkdZVjJlaUtmQ3Y1NDJwb251YTBUZURHbmV2Q2tiXzJhb2ZBd0JvUzdOU2RCZVZ1clBIazcyaVFIR2QxRFVaTGlSeXB3?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "WORLD",
       "priority": "DEVELOPING",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
+      "title": "Election board in Ohio county with missing votes certifies updated results in state legislative race - Newsday",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWmpTaGpBallsdUkzcVJESWlTMHV4NFItS2ZfVHkwWkhyRGRvdnl1a1pUdTdEWlFGb2h4MEFxRHk3UjBYVHZFMWw3X1VQaWpoakxlMnVXV24tRzNFT2RBd2J0dWdiSElOQzg1T2ZKTnF4dkxvQUM2bHdzN2QxanRnQld2cFZteGZxczVEbUQ2bFZJUQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Bengals, Browns square off in season's first Battle of Ohio. What to watch - WLWT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNm5tcV9PMkJzeGdhZ3JyaXVnaTNISGowdkFUM1l0Mm5YZUFsMjhoQ0pEN1ZpQXVwVEI4RWItTGNSVmJBUEdOTGV2Z2lHOHZ0T3JoV3ROOWItaVFVM0VCYmZ1UkRIRDJDSnVxY015RkpEQTFGRGhoZEJhMzBjNGJYeXF2TVN1M05BMjdDN0hTLV8wZF9pR0Z3?oc=5",
+      "source": "Google News"
     },
     {
       "category": "WORLD",
@@ -172,22 +172,29 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
       "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
       "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Number of billionaires hits record high, banking giant says",
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
