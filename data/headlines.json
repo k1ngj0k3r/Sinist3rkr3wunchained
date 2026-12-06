@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-06T13:27:32.143952+00:00",
+  "updated": "2026-12-06T21:51:34.905843+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -18,8 +39,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -32,22 +53,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Trump renames California forest after film star John Wayne",
-      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -60,43 +67,22 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio (the state) beats pants off of Michigan (the state) economically too | Opinion - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGtvLTQ0MllyMmNpNFR0YnU0dWhUU1k2Y3pad0VIQUxCajV5WHdlVlpaX2tJU2NUY0w4eXVFSlR1VkM4NlZjbC1wNW5KNU5hQ3JkaUVZeGF2LUZ1M3R3bGd5bnBvNjQ5OGdxSXF4dHlaVkJvRk1VSHgxdlBnTHNNZDlxMElkZnY0V3FvVGFsYmFTVVVGdENESWFQeDVCM1FITjl4MjIweVJiZFVtWnNxT1B6MUhBcnhORG1B?oc=5",
+      "priority": "DEVELOPING",
+      "title": "Suspect at-large after Linden shooting kills 2, leaves one critically injured - WSYX",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR3M2WUhiRElLUkp2OENmY181NjRhUWZ1S1A0d1lpMU5sYUtMRXhUempHTVBJcEhvOWRwY0M5U3FzX3E1Nk8tc0VDSnNhaTdhYjlLVFZPM1lvc2VHaHNkbEFzUElkbncwNUlUd1g4Vjlaa1lHM21oa2pUSmQtRlVXdS00Y2ZQbDk4MHcyTU5IN3VNU0RHbjdGRElpRnlrWUhZdGtlak1ENTBFdVVheGtqOA?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Columbus City Council outlines housing plan for South Side homeless encampment residents - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMFVBTGotRUJBUjF3SlEzaU5ELUg1UDdtcHJXRWdKb1BocmprSzZNak5IN3dSU3pkVmd2aUc2eW9tYmZ6ZVhaNjNOdVJ3NnFIdGRTM3pNendRdEdpZG16SGI1REl4S2Y2MXh3RzNnN2F6RG1DS1kydGlNX3FXOHNHZEJVNHo1ck1pVHpPdXRGQjF4ZlNLU3d0UnJLTDJySVprOFJBY3JyT0xhU1gxV3QxLTJSeGVnb1YwUGdwZnJvaU5fVUJlUGZ3WXlnVFB5UWptOFJBeV9icDYySHNjaEx5MENpSEJhSmh4dWdvZWtPSmhIekFaa0x5dUZhQ0N2eF9vU19iRg?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio State football withdraws from bowl consideration - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaV9iZWRid2dqUThad3lCUE5uLWdqUDIzRG14eE4xQjdiU0IyYWJKdzkxUTBwaURqcTlfcGtQSmFIV2hnck1XSFE5WHhtcWZBQUFJZjMzT1F1LXBUN18wc3E2bEVGZWtyV1VEWTF6T25RMU15YXlyUUVkNXViLXZmTmoweE9lMnNPU1c1Z3Y2RVVmMUpzR085d2tENlZDMjBpS3VZd2hvcVdoLW9HS3hQTWpWbDdGMWtVVVpHaDlIRTV1cjR2V0F4aVJ3?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Water main break closes Pearl Road in Strongsville - Cleveland 19 News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY2VXRnFwNm5fdFhSOVdZTWZSNVRRUlYxVnlOd1hFQUZsYmNjV1l1SWFXbU43Nkk0MmhSYVYtX2dpZFM4dzQxOENQQl9Yc1ltZ3dwTVQ3N2RnLXl2czR4bUR3RlFqeWg1QkVGa0wtRFNuQlhxanpSMjFuRS12Q1V4dk15VkhSQ21MaWMxNzFpQ0p2MXQ0LUtLQg?oc=5",
+      "priority": "DEVELOPING",
+      "title": "Search for gunmen continues after 12 wounded at outdoor Ohio festival - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHZHRU1EN2pqSkFqTHV2SEdyc3BrYXBSOTg2SmwzZ05rWkRhU00yaUNySjlPQjFWSms3eEFHbXZ4aWxDOVZHTElaTDlNVzZCWjFpczNyQjRCUjZIYWF6UW9mbVBSdE5BUUNieWJyZGVtbVlHOWdJcE9BTjJHQ2x5ODhGR3VJOEN6YW1qalB0WU5lekM2ZGfSAZsBQVVfeXFMTmJUbEZ1Q2szeXBOTnFvYnJoS1ZrTXdVSHhjblcxSVZZdjRrYm1uVGlNR2pmcWtuUUxneWtlbkhDZ0ZudzNHR2ZpRDB5WW9TQlhRamJlaTJTV1JIZjUwcVVKM2pzLU80VXI1NkQzVmlkZ0pwYXdPLXBnSDFyNk55QWd4dURELWRPX2VWbktUa2JLQVBBSVdBOXdIYjA?oc=5",
       "source": "Google News"
     },
     {
@@ -104,6 +90,27 @@
       "priority": "GENERAL",
       "title": "Warm December weather draws large crowds to central Ohio holiday events - 10TV",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM3djNGhtVzNLcjM3U016UDVWQUNLLUY1aGJuSHRzbXUwZHJReDlTMWN2dUpuYkRnclE1dHZUeGdZMFFGdjFpdXB4Sk5SSVVOWnVsRDY0MTBlb0tBX3F3VjRrVUZBbU9jb3RMcWg1cVRxcGlnaDA2N21PelIxSnBYb0VuT0gzUFVSM0dTTF8zUzFHcVRlREFYX2dOYThYak1UaVBvQkt4RHRlMUYtdURlNDRubnVSckRHVndkeWhOM1lpNUlMUElRdjZxQ3JpaFJTLTlvSDRVMDVpVWM?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Winning Powerball numbers for the $99 million jackpot on Dec. 5, 2026: See all the prizes hit in Ohio - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWFdoLUpxelNESUhHVDZSRWp1dUFwdGdPN0VZaHBHcWNGelB1ZTJqbnNwd25vWHQ2NXNDV2RsZGdQZVZIN055ZEdoY2RMdDJDYkNfTElWUDMtUXlJZE1RcENIWG91TjU0ZDVkcmxHQndNYjY5RWdLaUtxMkRzclJfNjZDaHV4V0Q3VnkwMEt4UUpTMnNqYndaM3NMM1J3UzdOR1VCU2UwcHl4ZEJjYUlLUGozVmNiTFIwdXNaZWttRFQ4T3lUVzJTcTExVi1DWjIyR21aV2ZVYy1zVUVUd2J1b0dTbVRjX0FtUlllYnZteWZMaFI5RWJwX3FqdVBNSExfV09zeUVvNjI?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio Valley Christian girls basketball dominates Team Ignite in 51-19 road win - WV News",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWXdPalR6a3AxM25odTVpQUVJREs3cW1fYnpvMzJOdnl2STkzVnIwSGgybHVlTXFOWmI2NzAtR1RBeW5zQk45R3ZMMmk3UGNtSUhnYU1ZMURERFRTT3ZsWGxGT2djT0RtUlA1QWFGU2c2UGtWLWZfY1JaTUpmMDdFR0xiNUhpN0NpVXZXX2FoVXBBMUpLZ1dXNEU4UkR2T2VPa0MwaDBxQWlpaUtPaWRlbWdMYWFyZk1uelRCSjBJMDF6RFFyN2J5VUF2ZFpsWU9lVVM5aHVkY1FUYWJucV9uZUk4dWtkQzRiSmdyOWl4b1E5WG5QVDJyc3Rtd0wwX0FVWXdnLXVyRm01ZWdLTmc?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Liberty Center wins second straight state title, defeats South Range 35-0 - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUZ0UWRPbmVJcjVUb3BGNW1mQ0tYbTE2M0xKcHl5T195cjNoU2JZbUhHa0VaSkRvcWtMQlRPZ25xM3pUR1I4aE5FWUlVR2xWajdQeUl0RUJhanhoQmdKOHZrUVYtRlBaWEJLWi1nejV4Mlpuclp1ajdhdzlxbkVaZEJaMUdQYS1ERURwWXVKanpHUk81LWdVWjR6VHVhX0gtckNN?oc=5",
       "source": "Google News"
     },
     {
@@ -116,50 +123,8 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio State opts out of bowl-game consideration after 8-4 season, citing roster limitations that pose safety risks - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcEh5SEozTE14YnNrTWtfUk1URkJ4T1dmcm9LRGVTS21RektpTEtPa1FQRGR6QWNucV9KUlphZGhIUDhpWlBQNWRLLW1hRXlUbUM0SnRkSmVDOXZneXRWdzA4cHJsRFpLRDhvczBlQjhNbkhjd3RKd3VCSjVHUGVwQTJDcHllU2JwUTFXcXBnbkVtNVFwc0pMdFRGUEd4MHRPTjZtV3NhcXl1V3c2UERJbUZ2anRzbmpER3JjX2g1YzhubnBQSDllakE1M25lSmloYWxUWVNRQ216V1NwWWdOTDdPUDJ2UjBUUDhjbEN5cmNpVkZPMlVLNUx1NE5pRXVXcXJGUk9oWEF1cjNKVkZfWE9hTmpzWjdfd3A4?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Liberty Center wins second straight state title, defeats South Range 35-0 - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUZ0UWRPbmVJcjVUb3BGNW1mQ0tYbTE2M0xKcHl5T195cjNoU2JZbUhHa0VaSkRvcWtMQlRPZ25xM3pUR1I4aE5FWUlVR2xWajdQeUl0RUJhanhoQmdKOHZrUVYtRlBaWEJLWi1nejV4Mlpuclp1ajdhdzlxbkVaZEJaMUdQYS1ERURwWXVKanpHUk81LWdVWjR6VHVhX0gtckNN?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio lawmakers pass bill limiting local judges' power, requiring the AG to represent legislature - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZWhieDliMmpqZE1RR0RfR2Fwb3owRll3UjJ0eXpYb1RGLXJ0SHNSbkUwTEFvQ1BJY3JaLUxJSE9DZk5aajhHdDhlSjJmd2IzYnRZc1RmdEdJSTh4RW5jUjRhdkhIRFB4ZUtPaHNlUmMtU1BMVEFLZGp3N0Z0U0k0dmQ2aUlkOVc2VGFQSV9sNF9POHhnMVg3NHo3NTZXUFE5TXdVa284Ymg3UWZOQ3F4N1gteUh3NF93ek9SSXBET0JyamktSGo3WkgyZGlWeUhhbkw0X2UxUTU4OVV4eTFUX2RxWXVzN0Y0THlTd0JCWGpORVJQcFJ5QjNEYmdDaGZuWVZ2bjVaUjgydw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Watch Ohio man kick down door to save dog from apartment fire - Akron Beacon Journal",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnR3a0ZSWE1fdVN2WFVlMXJqdG44Wjg3VXFqR19LYzRjUkd1U2tLN0R4Y0ZZUHJneDdPU0FUZ21uQjloX256NHlUdVdwWXBCaU5IQWFBQVZqejhMUnZiTE5EYjlkcW1mUXVVQXhlVUdjVDNQSHFuNHJvSUpQdktEV1VZVWxTZmRweXQwajlyVEZ0RWtOWWRkdG5uM2hoV1JYMXRPb2pZUmdSOGc2ZldMczVB?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Lockton expands Ohio operations with room for 20 more employees - Insurance Business",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa3pYRHNvOU1HWWNJWXJGN1hlZVlySjFzbUFQZlFiZDNheEtFbHNyWG5jOWRTbnRob0lNV2hPOXNwMWtZa0hlWXR3M29BcUFOSmFZWXRGdDR4R05oajBzUTB1T05ZZk1MZFBPbG9hc3dvcTlQdHdsSGIyZ1QxckR5U21BV3FPcVVwemZBZ0ltTW1QR2l2c2dLUm9ZdkNvWlhIUEN6NGNIajExdlBiZWFkeUpZRVlxRlltUk8wZk5teElLYkwtT2Z1dHZTWmc2QUU?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio appeals ruling striking down school vouchers - Tribune Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc0dLVUpGYTMxV1JsRlVsbXFQd2Rhdm1YRGEwZTRiU3l6RUMyaTVpbmVqdTZMdU5KUDdNV19KQjJadEViWjNObGRsYTVLblY5X055LXRXdGNZSTY2RnRYVnc2eHFiWUY3VEhRRU1ZRmI1RHZ6UHBtakc1aVJUTVZtYVE4eUtZRUhhQlNVbzZqRTBWbF83Y3U3MG5fbjlGRmM0V2c?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Coal power plant scheduled for closure gets lifeline with Ohio bill - WVXU",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeDJkV0ZWMVdyWURUamFIcms3b2I1V0hfam9ZQ21BTFBEMzd3LU1YNGttYXZvRG5qTkJhQUlJMU81Z1VFWG8tQ19hY1NkcWdYYUQ2Y3JYQlV0Wlh5ZE4tNy1vTy1IXzdKMzhLbTBPdzBJVjJMbFVhTFRxUzBGS0UwOGtzSlhpUVh5TGRXLWhMUVBvMnFlNkVlVVVEcWJCa0ZmU2lQeUV1QU1EckJEeUE?oc=5",
+      "title": "Winning Mega Millions numbers for the $734 million jackpot on Friday, Dec. 4, 2026: See all the prizes hit in Ohio - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNakdvejFMWklhZjM4MTJDRGxBMi1VdXBVTHFiRlN5T1hSTDZHblJVX2ItX2FFaS1GMzg2QjgzbmZlaVdmYmVoa2VkZGxKS0pRaG5wMWlFYWRaMzc3c3J2Y2xoYTJfaTE4S1ZSSWk5VU5fZDBscE91QWNVRlE2NFNIMEVUb1FmenB2X2ktVUh4Nlc0UXU3c1dzWTVCUUJBZ25pb0NKenZWRGItc0xxVENUa3ZFaHdsUWVUUkJVUkx5QlZwQnlucjQwUkdnNjdiRWo2QnVTeURVRDNMRFJ6QUFfUEd5ZnVmbjhrbUhuNXJCRTlyczBCd2VfYm5oN1RYcmtrY09uZ3R0SnZwSklYVGZ3ZmJhTWE3OVZ0?oc=5",
       "source": "Google News"
     },
     {
@@ -179,22 +144,22 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "'Cutting contact with my family was devastating, but I found peace'",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "title": "Gambian president wins third term in tight election",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
