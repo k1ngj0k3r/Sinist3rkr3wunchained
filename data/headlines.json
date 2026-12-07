@@ -1,18 +1,11 @@
 {
-  "updated": "2026-12-07T03:28:53.376023+00:00",
+  "updated": "2026-12-07T15:15:44.629159+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "title": "One of last WW2 Navajo Code Talkers dies",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -25,15 +18,36 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -46,43 +60,57 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "title": "49ers win again as Patriots sweep Bills - NFL week 13",
+      "url": "https://www.bbc.co.uk/sport/american-football/articles/c6kgd9ey7j0xo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Trump renames California forest after film star John Wayne",
-      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Suspect at-large after Linden shooting kills 2, leaves one critically injured - WSYX",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR3M2WUhiRElLUkp2OENmY181NjRhUWZ1S1A0d1lpMU5sYUtMRXhUempHTVBJcEhvOWRwY0M5U3FzX3E1Nk8tc0VDSnNhaTdhYjlLVFZPM1lvc2VHaHNkbEFzUElkbncwNUlUd1g4Vjlaa1lHM21oa2pUSmQtRlVXdS00Y2ZQbDk4MHcyTU5IN3VNU0RHbjdGRElpRnlrWUhZdGtlak1ENTBFdVVheGtqOA?oc=5",
+      "priority": "GENERAL",
+      "title": "Columbus' new NWSL team announces name, crest and colors honoring Ohio's history - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM19POUhnQzIyNXdBYmRHMFJKdHowdkZaVFhNdkUwRUdFTG56b2xTRS1JYXBHYTJEOUw2Zno3R001MWdkSVZNZHFtd3l4TnVTN3ZQR2Joc2d6NnA2NmtGa2VLZjMxZnItRk5YYUFhTDMzN3N2UExFa1BDMWVuRXJpeFVic2tUXzFDQVdDTmpZMzlBeTZvNjRXUUxEQnBZVVM3MDROc2w4Vm1BVXdMcmdHX1ZrdEJmSHlLOTJxV3B5Um95bXlzeXp5WVB2UU5yY25DMVJZ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "10TV News at 6:30PM Sunday - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWkk4OGI4bW0xUlVTb0RHTXdZWjZ4WUdITF81bFpub2tTczRhclQzVWJNRDFRSDRWYVRaVUtfQzhtcUdIaDlvT3VYX3NUazBjQ2EyYlNoU2F2V1RhZVVNdUxKNnVENzNhQWlkaXR6cGZoZ1p2WGNzZ01MR2dVa051bXVkeHlGMXZPVmJKWFZpV0swVDdmWGhsWXE0ZE95b2dMVmhsT1Bkc1V5QjVOTS1r?oc=5",
+      "title": "Live Radar: Check current conditions across Central Ohio - WSYX",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNU2t1ZVdhdWRWVGxUT0xQN04tRXF0bFFJTkQ2dXRBQ1NHTS1KTlJuTXRGamI4VzVkT2pFeDlDN3dQRWx4MW1yTjBRTXVBWnBwSEE0ZTdYelVRVjhKVGpZUjl6eUtpNHZ5TjlIQTlaUERGTmMzYk80ZDZ4U2xwaXA5aFhqOFNOVzBOZUJLcE9VMHVKcjI3MEhjRU5jRWVqYXFMRHdKTnRfV1F0MUF1aXhsYVQ2QmE3VjNUWGlKUTFxeEhkc28tOVRiTzlveEZJTUNXTW1CRXZHNF9zX0hmb2NocFZZbEZ1NHpQRGlOaWhuZG1QX0VLU25xa2NQd0ZCS1Y2bk52MA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Wheels up for Columbus Flight: 5 things to know about NWSL team's name, logo - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVHkzVGVRR083ckpQZjBMUGZSQldLNGRGYndpWlVlTWdmV3RGU1ByWmJjLUZLV3EwWmxHU0FMLTBzbmd6cVIzYU4wSDc1OWh2dXY0U3FYdVhReVFMSHNQazhWUUhCcFRzN1g2RXlIN0pxTHdkREN6S3JVZVlWczdaSmlxZldaZzhuMDNLa2pVLV9xLVpqdW9rdnlEYm1ObVhiam1LaHJDTTZrZTNZREdvMzBxdk4zNVpma2FjU0FXMURxbk1abW5hcUpWdW90d0dX?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "COTA driver remembered for service to community - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTNQOXZKS3gxcXh1a3k2RGlRSFIxMDB6QVYtV1dMNWdKeG1ZZlRsbTUwaWpDWFRXMjN2THdQOElrZDQzNWhhYXp5Z3pUTUdPQ0pwT1ZIYkpOX2FQXzMyeUkwZHBfVVQ2REQwNHRDbmduZm5rVW8takY0V0xWWERIcVFmdUZxaDRJaWJ0d1Zja2pEdDZ0R0c3eE1tcjkxeDJ0OUhj?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Suspect at large, accused of killing 2 in Linden shooting - WSYX",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR3M2WUhiRElLUkp2OENmY181NjRhUWZ1S1A0d1lpMU5sYUtMRXhUempHTVBJcEhvOWRwY0M5U3FzX3E1Nk8tc0VDSnNhaTdhYjlLVFZPM1lvc2VHaHNkbEFzUElkbncwNUlUd1g4Vjlaa1lHM21oa2pUSmQtRlVXdS00Y2ZQbDk4MHcyTU5IN3VNU0RHbjdGRElpRnlrWUhZdGtlak1ENTBFdVVheGtqOA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Off-Script Ohio: Breaking down the CFP bracket and handing out defensive awards - Land-Grant Holy Land",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRl9BZzVJd3hZaWVjZU9sYzBpdkFYVjczcTB5eWo0MXVQcjBhVElYYlNPRUY3MFdkLWtWZ3dmWTNWNTZtdHowbnNpWUNtVXlWX3VtOGdRbGJ3NUdudWhDaE5HM0hpOENLWXNITUlEM19qZnd6T1A2SHRLaXRpQVBSZnJRYmNMV1JObXJZV0dNS281a29TOEV0U0p3SExyNHdYMlRMYWlwSnQ0U0xkTHR1QWhnYk53cERLV0tJVThCWkV1Qm8xMjBReF92MDVmQW9rUXAxcFB3?oc=5",
       "source": "Google News"
     },
     {
@@ -95,78 +123,92 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Election results officially certified by Secretary of State - The VW independent",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQelExRHlGUTZzdE1zS2JxNVM3c0NnMGd0OFV4YlNTdk1LMUc3TjB2bjk0cjhvMnZKbzh1WHp1UDA0dkFmM2dEZkcxTmdDbWQxdDA0bEFrekF5MU5DXzI4cllMZDdYRkVEekx5UTFQSGZXV3ZLLTJabEJXQldYN1I4WEhrOWZveklZUjgzWkpYZDJnWXlYSlpZd1pBb2JpTjhMcFo0MUczaXM?oc=5",
+      "title": "Ohio ranks in top 10 for OnlyFans spending, this Ohio city named as top spending market - WKRC",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQM05yZHU1Q1Ixbm1aQUdRalo2Znp1dThxS1VGVC1ZUGc2X1VVQllHaFVTa3JKVW9ZalN6Z05XbDJzcjZ3RWE3bVpsWjJSUUVqNjdsLXFVQjFSNGdmNVZ1QXVqdWZ6MEgzMFRqXzhFNm5vTDZjQmJJcXZJSmdRMmR0WkNheDFFNUpQZUxQQ2JTel9kbnV6SWZGRUdlbThYUmR0MmdKaG1xR0RrYTd4LVJHYWhEWmNsX1NiLUFmcFVMZ19lQllSZ2doOVhmbkhpMTVnRjlmaEVrQnlJRmNEdzhNUEpubG9YNjdTSFFmQVk3c05tNWVMdjY1MDNpdUpzQ2NLdm5jNFR6U2lQV1E3ZEh5c21DRUlHLTNQNzF5NzNmSlhfazhKdlEtYU9SNVRUUTFhdnBic2ZoTkZXT3FWSjlCaFZJbENlaTJZZXl3VHdvVHBSVV82SEdiX3VRZw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Winning Powerball numbers for the $99 million jackpot on Dec. 5, 2026: See all the prizes hit in Ohio - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWFdoLUpxelNESUhHVDZSRWp1dUFwdGdPN0VZaHBHcWNGelB1ZTJqbnNwd25vWHQ2NXNDV2RsZGdQZVZIN055ZEdoY2RMdDJDYkNfTElWUDMtUXlJZE1RcENIWG91TjU0ZDVkcmxHQndNYjY5RWdLaUtxMkRzclJfNjZDaHV4V0Q3VnkwMEt4UUpTMnNqYndaM3NMM1J3UzdOR1VCU2UwcHl4ZEJjYUlLUGozVmNiTFIwdXNaZWttRFQ4T3lUVzJTcTExVi1DWjIyR21aV2ZVYy1zVUVUd2J1b0dTbVRjX0FtUlllYnZteWZMaFI5RWJwX3FqdVBNSExfV09zeUVvNjI?oc=5",
+      "title": "10TV News at 11:30PM Sunday - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRF9kV2Q2aTRmazcwNlBqMHBaTVNjejA1UzJHUlBuQXdWcEd3RVZDU3pvRUM3M3NXdnVSRDBpb2FnUi11aUJVV1dBcmdKTkFFR1dEWlZndlpCZ3djN1FEX244MnBGbzB6eXZzSnVlSVVLcjhzbEFPSVpoRGIwRGR1NVBoT3A1QzdVZllSSUZrMll1YTI0cnd2ckVpVElGZFlnMG9JaEJlYWFCVTRrWlRrQg?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Liberty Center wins second straight state title, defeats South Range 35-0 - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUZ0UWRPbmVJcjVUb3BGNW1mQ0tYbTE2M0xKcHl5T195cjNoU2JZbUhHa0VaSkRvcWtMQlRPZ25xM3pUR1I4aE5FWUlVR2xWajdQeUl0RUJhanhoQmdKOHZrUVYtRlBaWEJLWi1nejV4Mlpuclp1ajdhdzlxbkVaZEJaMUdQYS1ERURwWXVKanpHUk81LWdVWjR6VHVhX0gtckNN?oc=5",
+      "title": "3News from 7-9A - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMElYU0x5cTlKLVpLcE9HTXZVNWVsNHBvZWpXZTdkdDJMeHJqNnVKcHB5SHNIcTJGdjZ3b0ZEMW5adGtKdTNjbVNYNW16RjJyeWhDUUdpcUtJMjV2bkZqdDlBaXZaYVh6SEpQRU9WTGRBUWZiUUhkRjNIVk5DSVJVWFgxYjVzMWpsTHRBNThIbWhMb25pUmxyNGVVWDB0Y3Bz?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Warm December weather draws large crowds to central Ohio holiday events - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM3djNGhtVzNLcjM3U016UDVWQUNLLUY1aGJuSHRzbXUwZHJReDlTMWN2dUpuYkRnclE1dHZUeGdZMFFGdjFpdXB4Sk5SSVVOWnVsRDY0MTBlb0tBX3F3VjRrVUZBbU9jb3RMcWg1cVRxcGlnaDA2N21PelIxSnBYb0VuT0gzUFVSM0dTTF8zUzFHcVRlREFYX2dOYThYak1UaVBvQkt4RHRlMUYtdURlNDRubnVSckRHVndkeWhOM1lpNUlMUElRdjZxQ3JpaFJTLTlvSDRVMDVpVWM?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Ohio wins 91-77 over Central Michigan - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMW4zQjRxWnNGNGdqRU9XckJpS1g1QWY1eFlLcVlYY0pwanlQRUZMX2hZRHVmeGRCcHlCYXlvNlN4SzdYYmRCa3B5UzlyaUY0RUN2LU5iYi1uSDdYNkRtWnBHOFlpZ3MxT1hJZDVyc3JSa2FkWVlIU0p5QnFySVgwZFlCcUYxQdIBiwFBVV95cUxNYUN6Ykczc0ZuTzBsc0hlWGlUYmtuREtzeUJ2YkZnWDh2Mm1meFpIRVpCV3NGY2FRNlItLTFPbXBURm9SY2FZX1ZkcHdmZkJLU1JBSkVTUktxcnJrRkVZbzBWd2JMSUVFTm9TLXlFWEhtUnB6cldVWUJnbjgxM1VVUXBCUDBmOElHZ2pF?oc=5",
+      "title": "Ohio completes modernization of highway rest areas - The Vindicator",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2Rnc1k2Wk1PZU1STndocS02UGJzUDZZb0V5bW9uZnFvWmhMaVRxQjl1VWw2am9EN0E5Sl81SzNpNEdLdVJHTTJKOWwwT0ctSTVvQlhiWEpfMkpjMHI5X0N0Q3E5RFpVQ01KWWdWMDdBSldNRDRmX1RycWp0SGFBN3NQX2JZWHgyY3JiTnNHZGpRMXVZbm5PNTVaNHFqUQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Winning Mega Millions numbers for the $734 million jackpot on Friday, Dec. 4, 2026: See all the prizes hit in Ohio - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNakdvejFMWklhZjM4MTJDRGxBMi1VdXBVTHFiRlN5T1hSTDZHblJVX2ItX2FFaS1GMzg2QjgzbmZlaVdmYmVoa2VkZGxKS0pRaG5wMWlFYWRaMzc3c3J2Y2xoYTJfaTE4S1ZSSWk5VU5fZDBscE91QWNVRlE2NFNIMEVUb1FmenB2X2ktVUh4Nlc0UXU3c1dzWTVCUUJBZ25pb0NKenZWRGItc0xxVENUa3ZFaHdsUWVUUkJVUkx5QlZwQnlucjQwUkdnNjdiRWo2QnVTeURVRDNMRFJ6QUFfUEd5ZnVmbjhrbUhuNXJCRTlyczBCd2VfYm5oN1RYcmtrY09uZ3R0SnZwSklYVGZ3ZmJhTWE3OVZ0?oc=5",
+      "title": "Ohio\u2019s college civics centers, explained - Signal Akron",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sazNjWktWU052cTAtcXRodDZCMzF1aGJuSlBUdTg0QXNUaXNGcGlDdUV1ZXd0cThyUE5XWm5SU2hRdzVnUDRWY3E4NmFJaFlSUUUwbmJ5d3ZDVmNFYlJpYk9ZT0g4Y2lxMUt4bHNyOA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "\u2018It\u2019s completely unnecessary\u2019: residents dismayed as Ohio towns accept ICE money - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkhEbzBXY1o2U0laczdteHMxM09Ua0x1eGpldUpsUHZ5dXJhbElmWTIzZHcxaWhlLXpCR0xCX25FVzNrUldUdGlFdEppM0FLbmEyU19jeEhxQlFjWFVETDctcV9rRUxlSjdReUQ2azdpNDJQamVBYzI4SnMwUFpLa2FfR3cyX09WOGxITw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Pugh becomes Belmont County\u2019s first Leadership Ohio graduate - Martins Ferry Times Leader",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX2hXYThCS3YwTm05cG0wWkNmU0tmc1RFbHlhR3gwMHEyMkhuSWZEcElTZlk0aU4ySl9YTll1YV91a1ZpSDk1RjBOOXJKbzhBbjBqYWJBak9qM3QyLW5fbzAyb05GS1NKZW02cFIyRDhIMlNVR2pwN0dRV3F5SGVKYUV0N3V4ZGRRTE1UTy1saG9tLWRxUUdnWmNPY21xNFFzcEd2ck5BRndCcVRNN0o2bkFjZzhZa3R0Unc?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Southeast Ohio History Center to host Adelta for Speaker Series - Marietta Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWC04dXlfNFpHWm5TUGR4NmRJS1lVeEhSTnNGczJ3NjJVV3BfeE5mNmRIMFQ0R0h3SXZwWGJYTVZMVWV1V0hKd3d4S3ZrTTNoVjgtMUVVXzR3X1duVlhNZVAwNG5ac3R0cE9LRHNTdFE1UlJYQlpXTFFRNE1QVHlVUFN3TDRpbDZieWJQZU9CVzZaaEUtRVpuTFlyTlZFcG4xajFjdGRWZWZZazA?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "DEVELOPING",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
