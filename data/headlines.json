@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-07T15:15:44.629159+00:00",
+  "updated": "2026-12-08T04:26:10.065108+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "How the fatal NYC subway attack on Liang Jie Cai unfolded",
+      "url": "https://www.bbc.co.uk/news/videos/cwy7r14edlv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -11,64 +39,36 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "title": "'Already stepping up': UK and Canada push back on US Arctic defence criticism",
+      "url": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "49ers win again as Patriots sweep Bills - NFL week 13",
-      "url": "https://www.bbc.co.uk/sport/american-football/articles/c6kgd9ey7j0xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Watch: Destruction as tornadoes hit southern US states",
-      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "title": "Two Major League Baseball pitchers convicted in six-figure gambling scheme",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -88,6 +88,13 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
+      "title": "Ohio State CIO faces discipline for excessive drinking, bullying - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRHQyM0twdUF2SHBZb3AtdTdxSktOVHVhbC1RbFhkRzd2OHluak9mandUd20ybnVSUmo0NGx5aE5wUWFfTi1iWEdtT2VabFZGZkctNTJibHVBVEFHZUhxY056cW5CY0ctRHZhTDZGZFUzVUFzR0xjQzRyQzFwTGZncjZ3R1BGLVJ4SGdnN1NMSFJRV25xMWlHM3lkODFiOUlGcWhlX19ERXJTNEpYdVNPY0JyekVCR3l2Vmx3STVVMWEtanE3MzFpOU5UVmgtSWZiOHNyTjhIWXU?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
       "title": "Wheels up for Columbus Flight: 5 things to know about NWSL team's name, logo - The Columbus Dispatch",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVHkzVGVRR083ckpQZjBMUGZSQldLNGRGYndpWlVlTWdmV3RGU1ByWmJjLUZLV3EwWmxHU0FMLTBzbmd6cVIzYU4wSDc1OWh2dXY0U3FYdVhReVFMSHNQazhWUUhCcFRzN1g2RXlIN0pxTHdkREN6S3JVZVlWczdaSmlxZldaZzhuMDNLa2pVLV9xLVpqdW9rdnlEYm1ObVhiam1LaHJDTTZrZTNZREdvMzBxdk4zNVpma2FjU0FXMURxbk1abW5hcUpWdW90d0dX?oc=5",
       "source": "Google News"
@@ -102,15 +109,29 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Suspect at large, accused of killing 2 in Linden shooting - WSYX",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR3M2WUhiRElLUkp2OENmY181NjRhUWZ1S1A0d1lpMU5sYUtMRXhUempHTVBJcEhvOWRwY0M5U3FzX3E1Nk8tc0VDSnNhaTdhYjlLVFZPM1lvc2VHaHNkbEFzUElkbncwNUlUd1g4Vjlaa1lHM21oa2pUSmQtRlVXdS00Y2ZQbDk4MHcyTU5IN3VNU0RHbjdGRElpRnlrWUhZdGtlak1ENTBFdVVheGtqOA?oc=5",
+      "title": "Off-Script Ohio: Breaking down the CFP bracket and handing out defensive awards - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWmVoQU84ZjkwMU9Ia21BYU9Ic18zcDZxVWZ4OFB2SGowMTRPMWJHYWNVNnU5VEZ3am9zZnJwV3VuQzZSQkd2LUYxWUI2dzRJWXFEcE43WEJybVlnVTVad3RrQzB3TEliNmxLVTdFS1JzZ0t5eklwQ21BTkgzYjJuc29MU1QwTDI3eVZ4WTVEcHZfU0VWenN3YVU4Yw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio ranks in top 10 for OnlyFans spending, this Ohio city named as top spending market - Fox 28",
+      "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPR1dTMFZCanYybEFHdWxGTno3b0t2VXRJb0pETGt6QVNmNzk5bTNja2xRYUZvVUlXLXZpbWltSzdPX1pUN0xTY05rbDlKcDQ0ZjhmQlRkbTNYRnFmZUtZVGhoNTgxU3dSREpmUzNackpmUGowSzNrdExNZmtJR2g2WXB0bnp6ZU02VkdmeW52QmxDS2tpUE1NSDdtMDRHeXRqbUE5ckxLaDdSRWtfTHJmN0JERkhxbEVRak1rVEJWVndSQ2g1RlBjV3FxWXdhNWpkSEVpcjhkM1FzUWN6emtNWVJ6YkNqSDBKeGR6LTdncVVtSW1FSWYxdVBEWFd1bXpDM21WaXRRVE56UzVvendQTUVPVnFYTW1wVHBwdlEtd3ctYzZMTjQyc3ZmSW1MWjB2WEtMQWNKdU14eDBDZUctU0Jta2pjWEh3LW9ockNzSTVwUGtKTWF0QlpXVnZQT2ZmT3RjcW80MUlCMUMzQUhkV2czcGQ4cXFOc1E?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Off-Script Ohio: Breaking down the CFP bracket and handing out defensive awards - Land-Grant Holy Land",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRl9BZzVJd3hZaWVjZU9sYzBpdkFYVjczcTB5eWo0MXVQcjBhVElYYlNPRUY3MFdkLWtWZ3dmWTNWNTZtdHowbnNpWUNtVXlWX3VtOGdRbGJ3NUdudWhDaE5HM0hpOENLWXNITUlEM19qZnd6T1A2SHRLaXRpQVBSZnJRYmNMV1JObXJZV0dNS281a29TOEV0U0p3SExyNHdYMlRMYWlwSnQ0U0xkTHR1QWhnYk53cERLV0tJVThCWkV1Qm8xMjBReF92MDVmQW9rUXAxcFB3?oc=5",
+      "title": "FEATURED | Blind EMT Breaking Barriers, Ohio Woman's 109th Birthday, Unc Food Reviews - fox61.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPYkNBVkJfcVloREhBZzMwdzM5ckE4Y2lMbGd6OG1md3FScUp2amlvN1huVGIyd3pWbHVKRlJSSlBBczhmekNLMXBfUUtuZmJ1V2RvZVR4VVV3dlZLbTBCc0dIWWRzOHJzSnFpU0pzbWNBS0p0cWdhOFhWaHhRMk9ybGdycmR6N1BmN1l3M242RUpCLTVjUHJLZzlfV19naGlJWVJwUmN1bHo0dkJjTDEybWRCbGFVM0czN3lSVE9FQTA4Wm1SZUxKR1kxejdGWVRVWlB2NDd3OGFiaVBtQmpseGR5d0l6OTF3SkdGeTlXMkg2Q0hTM1dBdDU3QzlMOXU3OU5scVM5cWpiN1U?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Northeast Ohio weather: Blustery, chilled today; seasonable temperatures this week - Cleveland 19 News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbnF5NG16eDhlSUZ4akdzWmpMUDJyU0FSUVdKUWNQcnZacHNsQU92QkZwMUZpb0hQTkFCSnFaeU5aR1RGclJqYU1HRnZLUkQ4ZUhsT21zWUY2WmVRT29CVkNRR1dMcF9veHVHbU5hOTJ1bTBEa1RwUXdLYWpLX19uRXRMM3JFM3BsVW1kMDNIQXVBUkM5MEUw?oc=5",
       "source": "Google News"
     },
     {
@@ -123,57 +144,36 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio ranks in top 10 for OnlyFans spending, this Ohio city named as top spending market - WKRC",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQM05yZHU1Q1Ixbm1aQUdRalo2Znp1dThxS1VGVC1ZUGc2X1VVQllHaFVTa3JKVW9ZalN6Z05XbDJzcjZ3RWE3bVpsWjJSUUVqNjdsLXFVQjFSNGdmNVZ1QXVqdWZ6MEgzMFRqXzhFNm5vTDZjQmJJcXZJSmdRMmR0WkNheDFFNUpQZUxQQ2JTel9kbnV6SWZGRUdlbThYUmR0MmdKaG1xR0RrYTd4LVJHYWhEWmNsX1NiLUFmcFVMZ19lQllSZ2doOVhmbkhpMTVnRjlmaEVrQnlJRmNEdzhNUEpubG9YNjdTSFFmQVk3c05tNWVMdjY1MDNpdUpzQ2NLdm5jNFR6U2lQV1E3ZEh5c21DRUlHLTNQNzF5NzNmSlhfazhKdlEtYU9SNVRUUTFhdnBic2ZoTkZXT3FWSjlCaFZJbENlaTJZZXl3VHdvVHBSVV82SEdiX3VRZw?oc=5",
+      "title": "Ohio reports 456 measles cases so far this year \u2014 an 891% increase compared to last year - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTzZXWUJHWFJVQmgwalRPX2lQdnY1NjNyNXEwbDFFRGtUallFNV9rMldpRHlLOG01bkJyOFd6R1lITWoyRUVBR0VvOHl0c1JyYk9XTjFXRjNQTWc5a1J0dk93VDJQR3AtT2NSQS1tSmhNZzhsVjN6Zzd2MUZFUXVNbWRtUWxKczRHRW84Z25IampENG1vd2dzLUdZazB4YWY2OExXV0g1MFpRYnkwUFA5RFBwdUhHbWxFU3lPZ0owUk01UXN5QlVsblRhX1IwUkZORHllRWpDRXUwZDlhdHlFWklrS1duTlRxaHpXOQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "10TV News at 11:30PM Sunday - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRF9kV2Q2aTRmazcwNlBqMHBaTVNjejA1UzJHUlBuQXdWcEd3RVZDU3pvRUM3M3NXdnVSRDBpb2FnUi11aUJVV1dBcmdKTkFFR1dEWlZndlpCZ3djN1FEX244MnBGbzB6eXZzSnVlSVVLcjhzbEFPSVpoRGIwRGR1NVBoT3A1QzdVZllSSUZrMll1YTI0cnd2ckVpVElGZFlnMG9JaEJlYWFCVTRrWlRrQg?oc=5",
+      "title": "Woman killed after tires come off semi, hit multiple vehicles across median - WOWT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnNSak1LMUxoVFZ4S1l0S2xKNFBrdmM3MURQSDB6Y2hmTjVsRkhseFRXN0Vtak1mLUx6ejZhNlBMRjloak1vb3lRLXBaYmdybGhTU3hEM05uNnd3YXdLOWtkTFk1MFpubi0wSzVOelhxVVNCckdJOFlTLVg3c29BN0F5NE5WQ2FSQjN3a0stcTlWdmZXNFVVbWVib3Z5enNjVm5kUzhuaVk2N0XSAb8BQVVfeXFMT3FwWkhxMDRfNFBBZVliRHllc3ROWDhmU2pzb2kteVBnZDVDRmYtTS1nN2d2MHp6Nzl5bGpITGhNVzNjX1dpdGtva1dCUlZFQy1wSnpVMDgtNi15T2JVVHd1ckNfcm02bHdxWHJJX3FKUkZSU3VpUDFROUxreThuV0JYQU1YU1doS0V4bVZ4OHlXQ29HUm9YZG95LVlDZG91MGJ0c2VxYlFsQXNVYUc2WkFUWUVVRVVNYWFCa2RfWGc?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "3News from 7-9A - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMElYU0x5cTlKLVpLcE9HTXZVNWVsNHBvZWpXZTdkdDJMeHJqNnVKcHB5SHNIcTJGdjZ3b0ZEMW5adGtKdTNjbVNYNW16RjJyeWhDUUdpcUtJMjV2bkZqdDlBaXZaYVh6SEpQRU9WTGRBUWZiUUhkRjNIVk5DSVJVWFgxYjVzMWpsTHRBNThIbWhMb25pUmxyNGVVWDB0Y3Bz?oc=5",
+      "title": "Kate DeL to Bring A HOLIDAY AFFAIR to Northeast Ohio This December - BroadwayWorld",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWGNIZXNMMlRyX3VlLXZJeUtId290WlVnRHZDbGRkSTRDZW5XeEhMN2NlYnQzSTBXRS10MnZmeHB4THdLNEtuVldpN2dsM0xaMF9nalYyaUd2YWxuTDlaVlhITzVUNDJBbUhhZzlGZ0RmaUFONmVhMEg3TTAxZDFMclh1eWdhMTBGUE01dVNEYUJyR3ExYVhKaFJVOHg4NGpXZXR0Q2Vtc201OGRBMW8zVXQyZE1pc2tOR0hjRVh5X0E?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio completes modernization of highway rest areas - The Vindicator",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2Rnc1k2Wk1PZU1STndocS02UGJzUDZZb0V5bW9uZnFvWmhMaVRxQjl1VWw2am9EN0E5Sl81SzNpNEdLdVJHTTJKOWwwT0ctSTVvQlhiWEpfMkpjMHI5X0N0Q3E5RFpVQ01KWWdWMDdBSldNRDRmX1RycWp0SGFBN3NQX2JZWHgyY3JiTnNHZGpRMXVZbm5PNTVaNHFqUQ?oc=5",
+      "title": "Sullivan leads area All-Ohio honorees, earns First Team nod - The Athens Messenger",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbUkxNXRnSFZvUXJ0djAwQnp6SU8tejNYZ1gyLXo0elJ0RjZUM1Ruc3c0aTR5OU5EUDVIQkc5ZzN4N2ladU5kMzB4eEFRMDFWRWZhX0RnZ2RGZ0NHbTJfa0NLUmJfUFl3MnlVTVo2Vmo0dlYtcjBHWUFZNV84eWNwQzNlMDUwLXlsYTNLTDVidEJiVWdZaFl1ZGFhdTFOQjZDbzFZaFhZNUk2OEp2ZDVIZng2WmZ6V3VZS1VTQ3F1eE8yb0xjVUI2N3V2RjZHdUFiVjFBd3VqcGtoaVRwdXQyWDkyMks2ZFU?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio\u2019s college civics centers, explained - Signal Akron",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sazNjWktWU052cTAtcXRodDZCMzF1aGJuSlBUdTg0QXNUaXNGcGlDdUV1ZXd0cThyUE5XWm5SU2hRdzVnUDRWY3E4NmFJaFlSUUUwbmJ5d3ZDVmNFYlJpYk9ZT0g4Y2lxMUt4bHNyOA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "\u2018It\u2019s completely unnecessary\u2019: residents dismayed as Ohio towns accept ICE money - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkhEbzBXY1o2U0laczdteHMxM09Ua0x1eGpldUpsUHZ5dXJhbElmWTIzZHcxaWhlLXpCR0xCX25FVzNrUldUdGlFdEppM0FLbmEyU19jeEhxQlFjWFVETDctcV9rRUxlSjdReUQ2azdpNDJQamVBYzI4SnMwUFpLa2FfR3cyX09WOGxITw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Pugh becomes Belmont County\u2019s first Leadership Ohio graduate - Martins Ferry Times Leader",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX2hXYThCS3YwTm05cG0wWkNmU0tmc1RFbHlhR3gwMHEyMkhuSWZEcElTZlk0aU4ySl9YTll1YV91a1ZpSDk1RjBOOXJKbzhBbjBqYWJBak9qM3QyLW5fbzAyb05GS1NKZW02cFIyRDhIMlNVR2pwN0dRV3F5SGVKYUV0N3V4ZGRRTE1UTy1saG9tLWRxUUdnWmNPY21xNFFzcEd2ck5BRndCcVRNN0o2bkFjZzhZa3R0Unc?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Southeast Ohio History Center to host Adelta for Speaker Series - Marietta Times",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWC04dXlfNFpHWm5TUGR4NmRJS1lVeEhSTnNGczJ3NjJVV3BfeE5mNmRIMFQ0R0h3SXZwWGJYTVZMVWV1V0hKd3d4S3ZrTTNoVjgtMUVVXzR3X1duVlhNZVAwNG5ac3R0cE9LRHNTdFE1UlJYQlpXTFFRNE1QVHlVUFN3TDRpbDZieWJQZU9CVzZaaEUtRVpuTFlyTlZFcG4xajFjdGRWZWZZazA?oc=5",
+      "title": "Ohio lawmakers want to save coal plant in move some call \u2018bailout\u2019 - Signal Akron",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeXhrWFA0bXllMEZGeXNtVFczSzNwTlZHQUxwb0RpSFpHaVc3eE1oOHhyRTFfSXFVYXREdFBBWWFQeWJOalRmRk91ZmVPelZZOGpBRzJSV09EWHFsWkQtcE52WVJraW1ySzZpajJ0ekh0a1RHcEl6c3JfYUgtM21DUU1CblJKOVZTVEhFUjh3b2RVN0lLOEV6UlcyYmlDSXFBXzZN?oc=5",
       "source": "Google News"
     },
     {
@@ -193,15 +193,15 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
