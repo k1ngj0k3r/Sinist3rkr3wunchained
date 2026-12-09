@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-09T02:36:17.222104+00:00",
+  "updated": "2026-12-09T16:37:53.190907+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -11,8 +18,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "What AOC's Senate run could mean for her political future",
-      "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -32,29 +39,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
       "title": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
       "url": "https://www.bbc.co.uk/news/articles/crn80p69py9no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -67,36 +53,43 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+      "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Police identify 2 girls killed, suspect in shooting outside Weinland Park Elementary School - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORGVQWk4zN3Yzc2tpVDh4ZDAwNTFsZ01yUlpYQzZxbUZIcW5jSnVUaGdiamZLcGZCUlU4bTFyMWFEeDJiSW9vT1Y0UC1tOW9PaVFyZkZoZzRCOFJTaUNRUFF0ZGZsSlR5emNiaE1ZQ0ZPaTFqZzlrQkFZdWtSQlhSeHJYU3UzRXBLVFBCR2FZZzI0VHRQdVB5NGZFUzdlNzg5dFdjTk5mR1Jmek9FazRTbnJTZ1NwWlVwUWVoeGJYSWthb2V2VVZlSA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "2 girls dead after woman opens fire during fight near school in Columbus, Ohio: Police - ABC7 New York",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMktXNlVDTWZKRzNIWWRmNGZhMUtPY3VWeEFmbDNLQ1NueTY3cFRETnRfMDRNdGZWM1dvVzN4LWY5R2ktb0d3TG5iMGdNVVZvamtVMUIyQkZnWDc5dm5mbXdXV3ZjZjE0ZUo2Y2Zoc3l3dWFtd1R4TGtFeE43bE5EUXB4NWM5UG1PdnFsOHhCMXJmUVE0dGc5ZUdaMDRXMzc1MEpoWEI1eEc?oc=5",
+      "title": "3 Columbus schools closed Wednesday following deaths of 2 teens, vigil to be held - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUjAzSmJfOWtGR2dWV2MyXzhwQzZwbUtnWTgzdUdxNGpYeU9lNk9TeXVMWEZCU0pjSVQtcHhTSGNlMEZ1RjI2TDlBU0U1RWZCZGdOWkkyeWFucXBsT3F5ZHNURWFvLWtDbm9lRkFvV2RhbUxHXzlMaTk2TUwyTkg0akllaGtKV05TLUhwQmdrc2lCSTB6MHpkV192V0tCUVVqUHNobA?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "2 girls dead after woman opens fire during fight near school in Columbus, Ohio: Police - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjFDN2hEMFo1c25OWFNYR2lrZDZlVlNXVXhiUWFrdUdsaE0wN2hHYXc1YnRqSk13QXBJOWZyRkcwcU5xMEdMd2pwX1c2Ul9kdGZybzlaWF9KTjcxemNhSkw1QlZnSlk4cVhUc3lQVEF2M3BqNlNkYVl2Z1NtYXllYzF5a0h2Wlh6X0tv0gGQAUFVX3lxTE44N0xlVjh0eTNrYXZ3bS1neDFVUjdDSlBsYmJoWDNGMC10MGY4Y1NYaW1HbWUxRHMxaUtDd2hVQVdwOGpPTTg3ajR2NlZ4YTRPNlFFdGdOY2pQRElyLW9RbXh0NVg5NlRhVlJkMXh5VmFnZDNMV3RBN3lLS2lrMXZfdVVieUh5ald3NVd1U21wcw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Two teen girls dead after shooting near elementary school in Ohio - WLWT",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT2VaRmFpSm1XNDA0OWtrUTBvNkFpWnFXalNQMWlxakwtR1BaekVXTnI4N3YyYk1CMkFRMnctb1VsUUY5R1ZnYWdvYUFRaUxPUkM1WHVndUtKaXRlRjNUR0hKZUdjcG5ack1Ccnc1NlJBRDFjVElNUEQ3NnRURTlUdXdFN2NGb1pqMndfUEpB?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "2 killed in shooting outside Weinland Park Elementary School - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnl6d0FIZUNhVnRNTEIxd1E5bmJwZ0xtMWdVUTc0TnoyU2s4U2VaQkR4R012YkgwX3FJQUlnNVQyUXBKOFVUa0locjJFSUR3OHNla21FNWZYa1pJM3M0bm01X3RTR2VzcjNuYjQwX21FQkpVODNfTl9yU1NHb3BxQmx0aXFNdWI4OVJzMXg4MEwxOUZRSDFaT3ZTMkNEdUc2V3hlbA?oc=5",
+      "priority": "GENERAL",
+      "title": "Woman fatally shoots 2 girls outside Ohio elementary school, police say - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzV5ZTFIUmQxZUFEUDUtMy03Vmo0WlZ1MTFYYjZ0N0Y2QWktREtsUXVkQUpudHFUcllSMnpZV0VIckpha3pZdGRwNlpDWnExV3NhUVlVck5NZ3pGWndqd0lwRFlyTzFlbTFSMnpvaXR6N0tXREd5RjdhZHFRRHJlY3lWM2M5S3pERnF3bzNqeFRhM1NjSmJ3VUd0cw?oc=5",
       "source": "Google News"
     },
     {
@@ -109,134 +102,148 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "2 girls dead in shooting outside Weinland Park Elementary School, person of interest in custody - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORGVQWk4zN3Yzc2tpVDh4ZDAwNTFsZ01yUlpYQzZxbUZIcW5jSnVUaGdiamZLcGZCUlU4bTFyMWFEeDJiSW9vT1Y0UC1tOW9PaVFyZkZoZzRCOFJTaUNRUFF0ZGZsSlR5emNiaE1ZQ0ZPaTFqZzlrQkFZdWtSQlhSeHJYU3UzRXBLVFBCR2FZZzI0VHRQdVB5NGZFUzdlNzg5dFdjTk5mR1Jmek9FazRTbnJTZ1NwWlVwUWVoeGJYSWthb2V2VVZlSA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Retro Wendy's design comes to nostalgic Ohio restaurant thanks to Dave Thomas' daughter - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPclRjczVCNTZzRWpNUTNhdzRkTVVQY0p5UlJKQU41TnpSQ2ZkNHROQnlIZkx0dXFGSVIyQWxtSnhhZl9nRXVOX1ozQm8zd0dCZldMeDZ5bVc1dmRjQXJ6VXBSX1piNEFFY2RsNm1WTy1nZW84SG84cHdsUTJqbHVtSk5JX2JwMlFUVHdwbTBSOGg5RjJkTDNzam9kN0l0dzl3Q1B2MXgyRHlhZGIyOWhZY3JnSW_SAboBQVVfeXFMTjd1ak9TZzBZZXJOaklCMEhwRXh2VTIxMDJfNldGSnhLZVNMMlRKSkVoRS01Ujl4czRsY0hWYzBHUW9yTmFremFUQjdCSTdTdXRzUW9xYk1GbWJlRklldnAwdkZoSWx0MGV0MXUtOGJoWjRRdlZDYmZpbVJJWkNjb2RPN2h2anNYVlVydEZnNTByd01oRG1lWTBvTm5WTndHXzNWeFNDUTU4OW9FalhRamZDU1lFeWdWX3Nn?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Columbus City Council agrees to $400K settlement with officer accused of misconduct in 2020 protests - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTllZzZSQXR2N2k2aTNSc3Z6QzVIRlpPRWhPaEZGVWtTN1dJaE5CdER6eGdaek9CUnFJNi1OQ29ZdmdNbXdVWjc0MnF2VEFZNVMySUp4Q3AxekJMbk54QzV5Rm5qeGhWUlQtRDMyS2VIZ2xIWFNPVENDYnhaYWFoek9PRDNPbUFNMUJQRnNnbWM2R0JIRGppcG9udjJOdmQxV3JKMVFUS3ZfaHlVNEtvN2E2cXlFa2pOaHVmRVZFNmdLYjhRbzZoMDFmUHp4V05FNGkwV09ibHhMMnV5N2NEdnpNM3lyZktEYlE?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio State CIO faces discipline for excessive drinking, bullying - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRHQyM0twdUF2SHBZb3AtdTdxSktOVHVhbC1RbFhkRzd2OHluak9mandUd20ybnVSUmo0NGx5aE5wUWFfTi1iWEdtT2VabFZGZkctNTJibHVBVEFHZUhxY056cW5CY0ctRHZhTDZGZFUzVUFzR0xjQzRyQzFwTGZncjZ3R1BGLVJ4SGdnN1NMSFJRV25xMWlHM3lkODFiOUlGcWhlX19ERXJTNEpYdVNPY0JyekVCR3l2Vmx3STVVMWEtanE3MzFpOU5UVmgtSWZiOHNyTjhIWXU?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "2 girls dead after woman opens fire during fight near school in Columbus, Ohio: Police - ABC11 News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaV84N3dqSS1NeDYzdVZxNlI2cFZ1dzY1Mi0xdldYMHotZkUzUmtaRHVZUVBLVFJ2Q1MwZkp6bGdJbGszU2hsbEprRWwxRFZ6M3BtR2t3Smgwc2o0SjZNRWk5MFlXcTdrTjNBVkVPUVRjN3JBRVFZVVpCZHNSbHNVbEpyblgyeVFvdllEQ0JydmZocVhQR0NlQmI3TUJucm5MUnF1bEVTYw?oc=5",
+      "title": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - AP News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYU40d0w3a2psWEFTdi1uRUtZd2hETTM1QmQwY09zNXVSTmhJa2dqUGZTSl85RWZ6RkZnX2ZpZkJ4ZWVNcWFxODhUdi1hOXZDVE9RZ21KdGp3V1I5c19Qa3FnVkdaZnRoN1JtQ1UxaU9Qc3VFc1hVWHNiUXFNS2s2RWdlYm1HXy1Saks3c3BTSVM0REhRTGFXQjlFcUpGQQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "FEATURED | Blind EMT Breaking Barriers, Ohio Woman's 109th Birthday, Unc Food Reviews - ABC10",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZkNyaTJNN2NFWXRnNHY5emV0dEpPQWpaYXF6aHpjNUEya2l5b0dISUF4eHRpZVFpR3N4WFItRlJaTzhUUjlJdmljaUFKaVlWMDZIRF9hdnhwdkgyeExPM0JuNmk2SnA4NGxLRmJpdWZJMFcwd3VlX1lJOVFlNl83a2NQQW1fRkt6X0plNndxWXVkY3JoSTBmbktPZUZLcjRGTU11VGRyZlFMbVpZTDU4Ni02LVprel9fNlhIYWt1RXp0TUxIQ3o1MHRXYVQyV0duY0hRSlY5Uzh4Q3VZREtiVHJEUGxzWTVEWWxXUktVUWdKenhUbWZQNzZvVTVRTlFVNXVZQUJOM3JVaEU?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Police believe deadly Ohio school shooting was 'targeted attack' - KSNB",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNWxvMVdZaHNOa2VaX0lPLVQ5WVVvTFFnV3RYOC0yNVNXNzcxYU9oakVoLUozdW8xWkdFUk5qVEV4cXRZVVlmbjllZ3IwWGd0OFU1eVhPS285Y09yUmpHc2xIZFRfcFZrRFFkdmRoeG1PQ3lnRmhnb002YXZGbXp0SFE3a21sQTRMeWk4dUthVkxKVDNDajFaWnRQQ1JldGgyUDB2VllqSVZ2dlU?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Off-Script Ohio: Breaking down the CFP bracket and handing out defensive awards - Land-Grant Holy Land",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRl9BZzVJd3hZaWVjZU9sYzBpdkFYVjczcTB5eWo0MXVQcjBhVElYYlNPRUY3MFdkLWtWZ3dmWTNWNTZtdHowbnNpWUNtVXlWX3VtOGdRbGJ3NUdudWhDaE5HM0hpOENLWXNITUlEM19qZnd6T1A2SHRLaXRpQVBSZnJRYmNMV1JObXJZV0dNS281a29TOEV0U0p3SExyNHdYMlRMYWlwSnQ0U0xkTHR1QWhnYk53cERLV0tJVThCWkV1Qm8xMjBReF92MDVmQW9rUXAxcFB3?oc=5",
+      "title": "Two girls dead after shooting near elementary school in Ohio - WLWT",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT2VaRmFpSm1XNDA0OWtrUTBvNkFpWnFXalNQMWlxakwtR1BaekVXTnI4N3YyYk1CMkFRMnctb1VsUUY5R1ZnYWdvYUFRaUxPUkM1WHVndUtKaXRlRjNUR0hKZUdjcG5ack1Ccnc1NlJBRDFjVElNUEQ3NnRURTlUdXdFN2NGb1pqMndfUEpB?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "2 girls -- ages 12, 14 -- die at hospital after being shot outside elementary school - WSYX",
+      "title": "Ohio mother allegedly shoots dead two girls in altercation with her daughter - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc3NaakJLZDloNFNHanlRRy1LZGpmWEthX3ZwV3lHREwtY0NpUDVMVVhyTG13UHh5UHMyaDJfbkROVUgtZjNOeUhabTh5dUdEQ2FjcjgtVFlTZG5ydVJuWnhrRVF4TVVFYWdndjZpRk5OaWdaYUwyY3hoN1hRa1JDeHZOLVVyanFI?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "2 girls dead after woman opens fire during fight near school in Columbus, Ohio: Police - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjFDN2hEMFo1c25OWFNYR2lrZDZlVlNXVXhiUWFrdUdsaE0wN2hHYXc1YnRqSk13QXBJOWZyRkcwcU5xMEdMd2pwX1c2Ul9kdGZybzlaWF9KTjcxemNhSkw1QlZnSlk4cVhUc3lQVEF2M3BqNlNkYVl2Z1NtYXllYzF5a0h2Wlh6X0tv0gGQAUFVX3lxTE44N0xlVjh0eTNrYXZ3bS1neDFVUjdDSlBsYmJoWDNGMC10MGY4Y1NYaW1HbWUxRHMxaUtDd2hVQVdwOGpPTTg3ajR2NlZ4YTRPNlFFdGdOY2pQRElyLW9RbXh0NVg5NlRhVlJkMXh5VmFnZDNMV3RBN3lLS2lrMXZfdVVieUh5ald3NVd1U21wcw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Mother allegedly shoots and kills 2 girls fighting in Columbus, Ohio, leaving mayor 'furious' - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQakpDYWkxZHh6cHRubVlTNDh1LWhiVlRVQlBWM0JqVjRSaDZCQWdxOGRaeGIyMVl1aHJVbXh3eWxzOGVXR24xbXhTVjQ4cXJNSE5peERhUkJqZS1zVWpaWnZQZkI0RzhSNUlyb0lieThHOTM5eGVWUkNEQVgwODRDWVNPZHNvYmY1dDNreHM3eE14UUFjWEZHeDc4RUdVc1MyZFM5LXVzN3hCTHdfLWfSAbMBQVVfeXFMTWV1bk5nalBScUkyOUlPaExGZjVpT2YwOEZkN2E0R2J4QlN1aXE4R2RJR0lpV0dfM0pCRXNHVUZkd3R5ODJuNTdqOXBkSGFxaXFLOVJIZ2Q1SEh4MDZJU3dWVlNoX0UyOWZXcFhBX3JNRHRfTmR4anpoMThya3FxNFJqV1dYaGdhcVN2S3plTF84RTE3MGJCZUVsaWxwam05Yzh4OGNZYnVPWThfVm90d0NTOFU?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "2 girls, ages 12 and 14, die at hospital after being shot outside elementary school - WSYX",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWEJYdUMzZHlENTBPRUkwUERaZUUxX2c0Ul9QVzVGaUR3QWhkLVAwM0k4dmJHcmZHc0RiYUZiYVFWWGJZWl9CekRTR3ZCdWVxeGV5NUVUeENTV3U5cmdVazdoU25rVEMzaEttVFpTTUpEeFlnVHJQdE5reGo2V0ZKTk5tVWRrVHA4WDAwZDA4V2V4QW8tRFRVVlpJd0VraDk1V2tvMUZmNTY1YUd2RmRTdEowWlA2VEZuZVllanRYdHpQSmpITXdkV21laHRKbnBRaEhQZElTcWxnY2t3SWRF?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Police believe deadly Ohio school shooting was 'targeted attack' - WOWT",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUElXYnp6RWwxMkViZ1pKTFFSRG5HTzdXZnlBM0FES2ZlMVdLd0ZLYjY0RXRfX21nRFJqMUZlY1RpYzA3NDBaYjZVNEprenhzajUxTld5Z1dJZUdyeW1scXFadXBDT3hpaXJhVzM2WndoVmlpSEhMY0pwNjdxSVBUZ3daNHhPN2FVcVoxY01OTm5yb0dTbklhSVZrYm5FZndoZjI4?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "2 children shot, killed after fight outside Ohio elementary school, police say - KOLD",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS2lCUko4ejBudUVTU0JGZXQyNkdDejJIUXFJSnRHSkx2UE9Md0FGUmZVLUFIMklJcDdhcVNiejRMY3Nmdlh4dXc1bGdvMFg0UE9XZnBfR3ExYWhNdG5NQ2hzNmx4bHczdm1PTHVzZFZpakZwaHU0YmVSQzBRSi1oOUE3cFVZemRsM3FLRm9XSWhlSUpqamRheEJaclhJMW5JUWFFSGZkUVRrbEk4cFHSAcIBQVVfeXFMUENwWEVVRXNFZzEtWUtTN1oybWxycmxxb3Z6emJIeV9oRDZGdDVoUkU0dkU3cnRZbUhOYnI3WGM5MU1Ub2FnRXpQRG9PUS1lMnhjMmxUWE1FY0JKeHp4Q29KbXZCanNUejJQc3Q3emQzR2dkUUw3aU5QY0ZVeENZZHlQR3dWb2FMaTI3OGF1UGtySHJnQkRoTDNHd1ZMNXlTay1iSHdOZ1dZMTN0LWpnWFR2aktnSVNsMDdlYzJZeUZSWEE?oc=5",
+      "title": "2 girls are fatally shot after a fight near an Ohio school and a woman is arrested, police say - Durango Herald",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPay11ZVhvWW8xeTVwU21DaHRWQzJMaEZobWNPeU5KNVFmT2UxTW9ON0dPNUtYNm5UNnY3ZmFwbjFwT1hSRjJsdXFSc0FvWkpXYXhsaVhFQTBWU1F3RDhBcDRCd1N5RnFVQ3NqZkwxQzkyUkdwZHBZeFBXcFpXbzUxQTJmOG50ektXZlFIY0p5Rl9jbEE1akt0elN4VzRFSDVaTERPMkF4dDdGSF80azNVeGRidkFaVWhLVTZiNURGUkY3ZC1uaGVUWThQc21PZzRZVUstOW1MazNTQmdjVmYxdnBYZm0?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "2 children dead in shooting outside Ohio elementary school, person of interest in custody - localmemphis.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeUtyaVFOV1VTWk9tT0xtZFBZRklJSHpOM2xkSGJOVm9IY1VsOXRzTnN0QlBNdnRWTkxRUVpQSXk2X2d0aTZLYjFkd3c5RVRWRkpPdzFsUkdzWW1lMkpFVjhHamJhZmY4UWJQZC0zLUUwRDdBc1ZQcE1zekFhUTNMc21tUTZBMHZoWmh5VGIwV0tSUWs2d0pnUkZpLS1qdEp2Y2pCWkxYMmFEcnQ0Sl9FSjc5LS01SUxQUEJoVVR5V3lwRjFET1NReWxsRm5QU0owdVBBS2Z2dmpIbUR6STFQenNiUEI3dw?oc=5",
+      "title": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - Sun Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCbE1OcmdpRUM1XzMyT1hGcXJuVGZ2Y2NYV3R0Tno0Vjg0MU1xZ0k5TE1yZFQ5S1VYRmJLWHJJVTY4VDhtQ1pJemQ5d0dXU2RJV1kyNFVwREQ5MUNYUUJ0dnNFeWtFV2xCOHZGVGROV1RFUQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Man wanted in 2024 deadly Ohio crash arrested in Collier County - Gulf Coast News and Weather",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWDBTTHRjazJQOVIwSFdyZTUzN3JiUjhQLUZOb2h6b3gwSkJSS2xiS2hfcnViNG5iUnNrRVRSUFhGc0d3UUhrMnZGUmdULTNIb2ZlTEd3R3JSd3VoSEotRlZMc2M3RjEwTFVzUmJNWmlIX1l4ZExBMDNfU2luRl92RDRmMnBfNklIdGFlMVdqN3d5VkxwU0dYdDBHSQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Suspect in Ohio elementary school shooting that left 2 girls dead ID\u2019d as student\u2019s mom - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTGZMbm84US1UQXcwcWtfcXNwVGZ3U0pDOE9PWDRidEROOWk2aWRuOExtODF2VWp2VE1LZG1JRWNUdnRCUXF1UkVIMGk3V0lZeFRxZnNQeHlTejUtbmxmeGp3dFRDbnRfaGpwaUFINlo5UWRzbHRzRm9Uc2pybzQ5RVNlZGtKejhsLWkyTURYSzlIXzJtV3ltc3JaaFpEaGRBMDVXUy1fZDA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "2 girls killed outside Ohio elementary school: What police say sparked the shooting - AL.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONFpabWxrNmxPSmMxT3ZTbkdrQU96bTktZk5hV08zcEVSUF9SNXByVEk1WDFzTW1sbXBUMll2bnhrMFRSVVVVeGwxX2NZX2pJOGlDbkl4UGdNaGk3RkFTUXJUS19WSUs2V2Vhel9CcnRxekU1S19sU1BTb1BhdjBzMFhmb1N4MVNsVDhvRjFxQXFRRlNmalptUXRwRTJ3RWx1T20yLVBZTXNRX0g0eUQ2anNocmdIRkdmaFNn0gHPAUFVX3lxTE1pTEZCTU9HZmt2c3EySmlESFJZb0tEamNJb1A2dFRMNmxPelNKTHd3Q2FZRDkzWFpnOVRzc2RWOVoxNklVaXc5UWU1LWpEdUp0ZGg1MVdDTXpIUHBCZFJ0WHBqakFOSXZzdXpjemc0QmxNUFQ2X3RwWEdzNEJyM201SXZYdTIxNlJGV3cxdkFmSTlKTTNhdXV5ZXJxb3RSRnpRRDdCcEI4UUU0Vk5EcjdUSFZxM0h4WVFMRGUxUTNYbjNaRFVHNTZhRHh6N2ZjNA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - WJET/WFXP/YourErie.com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUUNobVhIZUxVeWllNlhWNEszaFh4MkRPdWhlUzJUdlczOHV5ZlFlR1JFMkJ2N1NWc2REVnFZYTY3bVBFSFpQbVc4Q0RiWjkzTkloZWcxamVhMUdnTUtWdjZhSUJhWVNkSWlFbmV4SW4tS0xMeWVfQXF6ejVQNXlUdy1aX2lRc3EzM0U2R0oxelhYLXgxaTJMWVh1eGl5bUZBaUdCNE0wR2N6cEgzd0w5Y3AwVDA4ZDVjcWZGSFExb3ZObFBCRFJWSGhuNHVDZ1MzWDFLWjlDUFrSAd4BQVVfeXFMT2xpc1FtWTZrUmtpOWw4RDVTRmhLRGlYM1FVNU1zRXQwTlBicnYtQXFrWnRubVpQSk9FSHByeXQ5TEstVXoxSFVfLUY4NldkeHJNejBDZFhJR3dzSGE1S1RoeElEU1hzdzBpb2UyVnZqWF95VUQweThiRnZ0NXBmRXZDejl1SWFKa295aEN1WUJlc1BiSThTU3RSQXRyX09lMlI1ekpMc2c3Q0xUdmpnRG01SGJnbF8zcnVpcU5hSzJBd3N6clBkSWhwdUQ5SEpkamhWWHdGa0ZvcEhPbGpR?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - WPLG Local 10",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcGJkUnlNNnBaOGl5MDRTR0Rvd2xIdVJnbHdkMWFORHkySU5OVFZ0Y1lpN0xCWTFFY0NmU25iWDRYbG9UUEFFbnZ3QW9ta0pHUHhoOE9KamFXNEg3TC1kUlFwOW1BOVpmMnJORmtydEpWR2s5VXpxS2FLXzNjeFZFOGJmX2Mwa3BCZHFqRnI0cVNpVWM3aEFCLXo4ZWgzWW5sckNadGl4eDRVVjNQTFl0ZzJMYTU4X3U0OTU5VUR4VVVFNHZTNDhVUXlOWlBHQ0VES0ZRYlpacFBJWjA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - The Killeen Daily Herald",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPY0pQTlZaOXdDUWQtUTJhTFZmNGM5QV9SR2FwTGEweUV6cU94WEhqWUgwbTRSRl9LNXROeE9Qb2k4MmdVM0xHbENtbklhM19YVWV6NmFGZlUta29iaEtNMXU5YUJHV3NYOHJzZkVfazcxMVQ1V1RpQTJYc3kwZFRNaXZDckUwREtMSDNPNGxqOTZZTlBzcng2TVV6ZW96RGtWTlFTVVhhemFYeXBPZFc3VkRqYTJkVGpjQmVaZG1RWElDWjBUZTRiVlNkQzRhR2VKbU1yNXRaeXM0d2pEYnBMMUZ0aC1WMHg3RFRqY0p3?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "7 Ohio bills headed to DeWine\u2019s desk include guns, abortion, obscene show laws - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzZpZG4wMUJRblJkazI2NTZDUE5aa1E0V1dpd3JEQkhBNmQ4MmRCbFhmRUhfaUJSay1WOVExdDFJdjV2RGhtRk14WTNkYUZxT3MzOFF1OXVDUVFkTW5vMXk2d0JYbWFKSXhETk16aUl5emNhc1lhRFp4cWZKNkgxRWREQkJxLXMtWW42MGREQVZFbTR2?oc=5",
+      "title": "Abercrombie, Hirst among Ohio\u2019s best - Morning Journal - News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYzBYelpETUZyb2ZHbUJmc0lBMmFFQ3ZWSGhGTTMtaURNX2FXTWZDdUZqaFJsQmdvTC01REk3TkFPSnczVXlhWGRuX1Bhc0lQWFdkWXB6ZHZtYkxkZ0JmeHZzbzRsZmNJT3d3eldjdVlTVDRnNFNUZGFvUWYwcnhqZzRNVlJsTXRnRmdUcTRsQU9CYWxwSXlwc2RjMnNGdnc?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Former Chicago cop and Ohio transplant to perform at Vail Comedy Show in Avon - VailDaily.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTjhURWxKQm9RaVYxRkl3WFlhbmJwTk5DS1RoVzBfdmlOSkFlZjJVanRkcmhrRUJfM3VYQi1KN2FBeXRDNzk1aEpjdHRXWThxSEJsZ3F3QkNRLVhHb0xKcG1RbDBGMVhqdTdtd1h0a0hTNDVILV9MeVN3dzcxdjYzQnpPUXI1YmZSZ0VYbUd1dHVLNFFHeFE4Tmh3Wnc1ZG9OVXN1UzJfYUpXc2RYaEE?oc=5",
+      "title": "2 girls fatally shot outside Ohio elementary school; suspect in custody - Boston 25 News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVUFvNE1BdzNQcWJmby1WU1FWTVB6aUctMlBfSjl1bU0zcjU0eWtqXzBONjZGRG9XTTdVb0JhMXVvSGxPVEVPX3ZWVXM0cV9DUEV1MnBER0dkUEI2dFRud01yRUszTWVtRTN0eE44NjRXb2JGRzJSVVppMW9uSUpaXzVnU1FldHRuZVMwa2ZmcVVCMkg0MjNRWm5tX3ZISFItNDVlWFVvRndNb05OYWNvbFA2cjlLVjI5U2RzZnE1enZtcEV4NjFLMzcyWHFNLXlsd2RLUNIB6AFBVV95cUxNTW1WdHU2cFlxV0N6VHBIVnI0aFBNZHFZVkdPRFJDek9lVjJFV2FqZmhsak1aTWJSWWFNdVgzZnRReWoxNGdBU2RWZ1BFQngtaVNsQzIxbzhuQnBPUkI1ZjFtUkhhTkZsRkhudVpKd2EzTkJXRlR3cm1lNHpoZGZGRXFQeGZFOUNEWmdsZloxVkFlaWVfbFcxX0pZRVZvbnBUS0ZPazNja2M5ZGtKZThNMlNySUh1ZWhScTZ3MDB3RTJReHhBMFlvUVNTSkpIUjhsUUZuUUprbU13Q3RFRXJSMDFSX24xYS1E?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "North Koreans told to use app to donate for warships",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "priority": "DEVELOPING",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
