@@ -1,95 +1,130 @@
 {
-  "updated": "2026-12-08T16:41:57.319251+00:00",
+  "updated": "2026-12-09T02:36:17.222104+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "title": "What AOC's Senate run could mean for her political future",
+      "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "DEVELOPING",
+      "title": "Why two teens charged with murder in NY subway beating may face very different fates",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "DEVELOPING",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Carney's Liberals flip two seats but lose one in Canada special elections",
-      "url": "https://www.bbc.co.uk/news/articles/ckz6q2wg1yg3o?at_medium=RSS&at_campaign=rss",
+      "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "'Already stepping up': UK and Canada push back on US Arctic defence criticism",
-      "url": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o?at_medium=RSS&at_campaign=rss",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "title": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
+      "url": "https://www.bbc.co.uk/news/articles/crn80p69py9no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+      "title": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "'We cannot accept this' - Cousin of NYC subway attack victim decries assault",
-      "url": "https://www.bbc.co.uk/news/videos/c6742vk2q898o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
-      "url": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
+      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Columbus' new NWSL team announces name, crest and colors honoring Ohio's history - 10tv.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM19POUhnQzIyNXdBYmRHMFJKdHowdkZaVFhNdkUwRUdFTG56b2xTRS1JYXBHYTJEOUw2Zno3R001MWdkSVZNZHFtd3l4TnVTN3ZQR2Joc2d6NnA2NmtGa2VLZjMxZnItRk5YYUFhTDMzN3N2UExFa1BDMWVuRXJpeFVic2tUXzFDQVdDTmpZMzlBeTZvNjRXUUxEQnBZVVM3MDROc2w4Vm1BVXdMcmdHX1ZrdEJmSHlLOTJxV3B5Um95bXlzeXp5WVB2UU5yY25DMVJZ?oc=5",
+      "title": "2 girls dead after woman opens fire during fight near school in Columbus, Ohio: Police - ABC7 New York",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMktXNlVDTWZKRzNIWWRmNGZhMUtPY3VWeEFmbDNLQ1NueTY3cFRETnRfMDRNdGZWM1dvVzN4LWY5R2ktb0d3TG5iMGdNVVZvamtVMUIyQkZnWDc5dm5mbXdXV3ZjZjE0ZUo2Y2Zoc3l3dWFtd1R4TGtFeE43bE5EUXB4NWM5UG1PdnFsOHhCMXJmUVE0dGc5ZUdaMDRXMzc1MEpoWEI1eEc?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "2 girls dead after woman opens fire during fight near school in Columbus, Ohio: Police - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjFDN2hEMFo1c25OWFNYR2lrZDZlVlNXVXhiUWFrdUdsaE0wN2hHYXc1YnRqSk13QXBJOWZyRkcwcU5xMEdMd2pwX1c2Ul9kdGZybzlaWF9KTjcxemNhSkw1QlZnSlk4cVhUc3lQVEF2M3BqNlNkYVl2Z1NtYXllYzF5a0h2Wlh6X0tv0gGQAUFVX3lxTE44N0xlVjh0eTNrYXZ3bS1neDFVUjdDSlBsYmJoWDNGMC10MGY4Y1NYaW1HbWUxRHMxaUtDd2hVQVdwOGpPTTg3ajR2NlZ4YTRPNlFFdGdOY2pQRElyLW9RbXh0NVg5NlRhVlJkMXh5VmFnZDNMV3RBN3lLS2lrMXZfdVVieUh5ald3NVd1U21wcw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Two teen girls dead after shooting near elementary school in Ohio - WLWT",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT2VaRmFpSm1XNDA0OWtrUTBvNkFpWnFXalNQMWlxakwtR1BaekVXTnI4N3YyYk1CMkFRMnctb1VsUUY5R1ZnYWdvYUFRaUxPUkM1WHVndUtKaXRlRjNUR0hKZUdjcG5ack1Ccnc1NlJBRDFjVElNUEQ3NnRURTlUdXdFN2NGb1pqMndfUEpB?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "2 killed in shooting outside Weinland Park Elementary School - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnl6d0FIZUNhVnRNTEIxd1E5bmJwZ0xtMWdVUTc0TnoyU2s4U2VaQkR4R012YkgwX3FJQUlnNVQyUXBKOFVUa0locjJFSUR3OHNla21FNWZYa1pJM3M0bm01X3RTR2VzcjNuYjQwX21FQkpVODNfTl9yU1NHb3BxQmx0aXFNdWI4OVJzMXg4MEwxOUZRSDFaT3ZTMkNEdUc2V3hlbA?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Who are the best OHSAA girls soccer players in central Ohio? - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNkhoMVo0SzRIQjRBckpia3RGaUFnejk4NDBzZ3dvT0FBTXpxRnFEV214STBZWmI0dkpiRzlRVTJyMURhb1YtcVNOR1pVWlF5aEZ5TVpUSFpyQmJoMy1NWGRYamFraHNzUkxGeVNBdDJWemh6QUNlVkppczFKeHlfX0VsUkN5TGlmYW1Vb0FVd2F4QllHMDlyM283QlBoQTdZLUZJN0ltaE5hRW1zWlNiSWxidDZkbTU2ZE1DcGowVGQzSTZpckt1V2IxNDhxcUNhRDVXMnpqWmM?oc=5",
+      "title": "Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYXp0MldaWDFXb1JwYzlCOXFGTVA3YlQzc1hvOTlwQmxUcEU1VjUzQnFidi0zdDFVRjZSTnZDNy1pWmdVZnNZbmJQTHlQSXo5dExGRWppaHViLVFwRXE1dlVNbnFKalhrUzJIaWNMeU1mdGNFSlczSVplN0VDMjluNF96cjRlSkpLUW9Wa1N5dURuMGEtSjVjS3cySQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "2 girls dead in shooting outside Weinland Park Elementary School, person of interest in custody - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORGVQWk4zN3Yzc2tpVDh4ZDAwNTFsZ01yUlpYQzZxbUZIcW5jSnVUaGdiamZLcGZCUlU4bTFyMWFEeDJiSW9vT1Y0UC1tOW9PaVFyZkZoZzRCOFJTaUNRUFF0ZGZsSlR5emNiaE1ZQ0ZPaTFqZzlrQkFZdWtSQlhSeHJYU3UzRXBLVFBCR2FZZzI0VHRQdVB5NGZFUzdlNzg5dFdjTk5mR1Jmek9FazRTbnJTZ1NwWlVwUWVoeGJYSWthb2V2VVZlSA?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "COTA driver remembered for service to community - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTNQOXZKS3gxcXh1a3k2RGlRSFIxMDB6QVYtV1dMNWdKeG1ZZlRsbTUwaWpDWFRXMjN2THdQOElrZDQzNWhhYXp5Z3pUTUdPQ0pwT1ZIYkpOX2FQXzMyeUkwZHBfVVQ2REQwNHRDbmduZm5rVW8takY0V0xWWERIcVFmdUZxaDRJaWJ0d1Zja2pEdDZ0R0c3eE1tcjkxeDJ0OUhj?oc=5",
+      "title": "Retro Wendy's design comes to nostalgic Ohio restaurant thanks to Dave Thomas' daughter - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPclRjczVCNTZzRWpNUTNhdzRkTVVQY0p5UlJKQU41TnpSQ2ZkNHROQnlIZkx0dXFGSVIyQWxtSnhhZl9nRXVOX1ozQm8zd0dCZldMeDZ5bVc1dmRjQXJ6VXBSX1piNEFFY2RsNm1WTy1nZW84SG84cHdsUTJqbHVtSk5JX2JwMlFUVHdwbTBSOGg5RjJkTDNzam9kN0l0dzl3Q1B2MXgyRHlhZGIyOWhZY3JnSW_SAboBQVVfeXFMTjd1ak9TZzBZZXJOaklCMEhwRXh2VTIxMDJfNldGSnhLZVNMMlRKSkVoRS01Ujl4czRsY0hWYzBHUW9yTmFremFUQjdCSTdTdXRzUW9xYk1GbWJlRklldnAwdkZoSWx0MGV0MXUtOGJoWjRRdlZDYmZpbVJJWkNjb2RPN2h2anNYVlVydEZnNTByd01oRG1lWTBvTm5WTndHXzNWeFNDUTU4OW9FalhRamZDU1lFeWdWX3Nn?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Columbus City Council agrees to $400K settlement with officer accused of misconduct in 2020 protests - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTllZzZSQXR2N2k2aTNSc3Z6QzVIRlpPRWhPaEZGVWtTN1dJaE5CdER6eGdaek9CUnFJNi1OQ29ZdmdNbXdVWjc0MnF2VEFZNVMySUp4Q3AxekJMbk54QzV5Rm5qeGhWUlQtRDMyS2VIZ2xIWFNPVENDYnhaYWFoek9PRDNPbUFNMUJQRnNnbWM2R0JIRGppcG9udjJOdmQxV3JKMVFUS3ZfaHlVNEtvN2E2cXlFa2pOaHVmRVZFNmdLYjhRbzZoMDFmUHp4V05FNGkwV09ibHhMMnV5N2NEdnpNM3lyZktEYlE?oc=5",
       "source": "Google News"
     },
     {
@@ -102,15 +137,22 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Wheels up for Columbus Flight: 5 things to know about NWSL team's name, logo - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVHkzVGVRR083ckpQZjBMUGZSQldLNGRGYndpWlVlTWdmV3RGU1ByWmJjLUZLV3EwWmxHU0FMLTBzbmd6cVIzYU4wSDc1OWh2dXY0U3FYdVhReVFMSHNQazhWUUhCcFRzN1g2RXlIN0pxTHdkREN6S3JVZVlWczdaSmlxZldaZzhuMDNLa2pVLV9xLVpqdW9rdnlEYm1ObVhiam1LaHJDTTZrZTNZREdvMzBxdk4zNVpma2FjU0FXMURxbk1abW5hcUpWdW90d0dX?oc=5",
+      "title": "2 girls dead after woman opens fire during fight near school in Columbus, Ohio: Police - ABC11 News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaV84N3dqSS1NeDYzdVZxNlI2cFZ1dzY1Mi0xdldYMHotZkUzUmtaRHVZUVBLVFJ2Q1MwZkp6bGdJbGszU2hsbEprRWwxRFZ6M3BtR2t3Smgwc2o0SjZNRWk5MFlXcTdrTjNBVkVPUVRjN3JBRVFZVVpCZHNSbHNVbEpyblgyeVFvdllEQ0JydmZocVhQR0NlQmI3TUJucm5MUnF1bEVTYw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio ranks in top 10 for OnlyFans spending, this Ohio city named as top spending market - WKEF",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPTGk5Ty1pbnFPaG9NbGhVOGtSM3luREI5ZE1qdHFWZDBKcThoS1JGMlFMRnppanJYN1I2aVU3M210ZVRYRW9OVDBDYUxJZTRxeEhWSHY4ZVZfLXdvQnd5T1NYc21jTmJfRWtRZFpsVWV4SHB3TXJZaXFoN2tra0c4M3MxcF8zRms4alFrYmpta1poazZLenhJblN6RGpKcXhYWkRGaFdfUGV4V1VYR2xSNS1fY0VHTDFZUU9BV0tWLVdNZ0tVVUpDT3B0YXhFbXZ6NmtCLWZUUHVJY2cydE54UHlmVGExblNPQWE1Tk9VYjFZYU5KeG91RWtDajl0d0pLYm14YXZjcEtSeVo3NFNqX0hkWWJpemp3YVhYa3FWVExtaFB3Tkw5ZkctaE5ES0o4bDRiOGFYZzNyS215VUx4VG9kSVVzR3pmWEFRUVZwZFhFOVVnazBYRlZ6ZzRHTF9aenc2dDRjaTlEd2ljRXl3SFQ0em5RZw?oc=5",
+      "priority": "DEVELOPING",
+      "title": "FEATURED | Blind EMT Breaking Barriers, Ohio Woman's 109th Birthday, Unc Food Reviews - ABC10",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZkNyaTJNN2NFWXRnNHY5emV0dEpPQWpaYXF6aHpjNUEya2l5b0dISUF4eHRpZVFpR3N4WFItRlJaTzhUUjlJdmljaUFKaVlWMDZIRF9hdnhwdkgyeExPM0JuNmk2SnA4NGxLRmJpdWZJMFcwd3VlX1lJOVFlNl83a2NQQW1fRkt6X0plNndxWXVkY3JoSTBmbktPZUZLcjRGTU11VGRyZlFMbVpZTDU4Ni02LVprel9fNlhIYWt1RXp0TUxIQ3o1MHRXYVQyV0duY0hRSlY5Uzh4Q3VZREtiVHJEUGxzWTVEWWxXUktVUWdKenhUbWZQNzZvVTVRTlFVNXVZQUJOM3JVaEU?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Police believe deadly Ohio school shooting was 'targeted attack' - KSNB",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNWxvMVdZaHNOa2VaX0lPLVQ5WVVvTFFnV3RYOC0yNVNXNzcxYU9oakVoLUozdW8xWkdFUk5qVEV4cXRZVVlmbjllZ3IwWGd0OFU1eVhPS285Y09yUmpHc2xIZFRfcFZrRFFkdmRoeG1PQ3lnRmhnb002YXZGbXp0SFE3a21sQTRMeWk4dUthVkxKVDNDajFaWnRQQ1JldGgyUDB2VllqSVZ2dlU?oc=5",
       "source": "Google News"
     },
     {
@@ -123,57 +165,43 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "3News from 7-9A - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOemxZN3ZiYU1jV0Z0NFRlNWNvVVh5U2dlckd4VmpSZnNqNVhiX0FLQmxJWEFGUHFyNzZMSUQ2MTRXZldzaFZadm1kRzlYMDd6VXNsRW5qSVh2TFlMNDY5eTBXRmthMjRjam1FMldWa2pJdU5fUGU3SFJLczl2Y3VsNFBNWW5kTExnWXMxOUE3QVBNdk9yUUJhUm1mVXNQcUt0?oc=5",
+      "title": "2 girls -- ages 12, 14 -- die at hospital after being shot outside elementary school - WSYX",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWEJYdUMzZHlENTBPRUkwUERaZUUxX2c0Ul9QVzVGaUR3QWhkLVAwM0k4dmJHcmZHc0RiYUZiYVFWWGJZWl9CekRTR3ZCdWVxeGV5NUVUeENTV3U5cmdVazdoU25rVEMzaEttVFpTTUpEeFlnVHJQdE5reGo2V0ZKTk5tVWRrVHA4WDAwZDA4V2V4QW8tRFRVVlpJd0VraDk1V2tvMUZmNTY1YUd2RmRTdEowWlA2VEZuZVllanRYdHpQSmpITXdkV21laHRKbnBRaEhQZElTcWxnY2t3SWRF?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Anthony Wayne bridge closed after multiple vehicle crash - WTVG",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeWI2UE1GZ1o1bXZvaGlyMWlMRnZoOTVDMGVuQjJ6UzdYQVhDYzZEMktqUHN5RGgwYmhEWG5fM3k4Sk5LdERqYmJkSjF1QndVOHExeUF0MXJRR0F0NnhRR0lDVnh1V2haajNaaFRXWTRBZW95U1JoQm5qdkhOWWtvWjFNN1ZjM0Nsal9DM1dxd3ZSSmVl0gGoAUFVX3lxTFB2ckZHTG1Ta0dWQ2RVa2NndFVsRlk1Nzhqa3JxZmJxNmxldkgxRTZiUUhwS3VuS1lRSDBwYWhOTkViMnJIeFN5NmZkTktjQXBvOFVlRS1TRXJRQVM5Y1dQRzduUlJaWlpaaGhndXN0X2NZNVhJa1Z0M2NuSTN0YloyS1ZseEt2alJFUF9GamM5VmdDRFVXcDJFWHpSSlg0X01hRVBRYTNiLQ?oc=5",
+      "title": "Police believe deadly Ohio school shooting was 'targeted attack' - WOWT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUElXYnp6RWwxMkViZ1pKTFFSRG5HTzdXZnlBM0FES2ZlMVdLd0ZLYjY0RXRfX21nRFJqMUZlY1RpYzA3NDBaYjZVNEprenhzajUxTld5Z1dJZUdyeW1scXFadXBDT3hpaXJhVzM2WndoVmlpSEhMY0pwNjdxSVBUZ3daNHhPN2FVcVoxY01OTm5yb0dTbklhSVZrYm5FZndoZjI4?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Division VI and VII All-Ohio teams announced - The Herald Star",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUTBoLXpzaVlmUUxSX0ZMbksyRWZkQmhZeFgxMWUtVWNVV1VqVVFDSVJicjJsdUZxSElKbHowMmkyeldaUDJ6VDNveG5McmwwYWRFTDZ2el8wWlZnVnRIakZSM21IRHVDdy1OVTFDaUlzSWY3SjkzdmVSUm5lZ2Uxa1dsNGZjeTZqMFEtT1p6LUxLUFlPN2xqcDNfUFFGU0NqT080MVkwTVVSQQ?oc=5",
+      "title": "2 children shot, killed after fight outside Ohio elementary school, police say - KOLD",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS2lCUko4ejBudUVTU0JGZXQyNkdDejJIUXFJSnRHSkx2UE9Md0FGUmZVLUFIMklJcDdhcVNiejRMY3Nmdlh4dXc1bGdvMFg0UE9XZnBfR3ExYWhNdG5NQ2hzNmx4bHczdm1PTHVzZFZpakZwaHU0YmVSQzBRSi1oOUE3cFVZemRsM3FLRm9XSWhlSUpqamRheEJaclhJMW5JUWFFSGZkUVRrbEk4cFHSAcIBQVVfeXFMUENwWEVVRXNFZzEtWUtTN1oybWxycmxxb3Z6emJIeV9oRDZGdDVoUkU0dkU3cnRZbUhOYnI3WGM5MU1Ub2FnRXpQRG9PUS1lMnhjMmxUWE1FY0JKeHp4Q29KbXZCanNUejJQc3Q3emQzR2dkUUw3aU5QY0ZVeENZZHlQR3dWb2FMaTI3OGF1UGtySHJnQkRoTDNHd1ZMNXlTay1iSHdOZ1dZMTN0LWpnWFR2aktnSVNsMDdlYzJZeUZSWEE?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "FEATURED | Blind EMT Breaking Barriers, Ohio Woman's 109th Birthday, Unc Food Reviews - fox61.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPYkNBVkJfcVloREhBZzMwdzM5ckE4Y2lMbGd6OG1md3FScUp2amlvN1huVGIyd3pWbHVKRlJSSlBBczhmekNLMXBfUUtuZmJ1V2RvZVR4VVV3dlZLbTBCc0dIWWRzOHJzSnFpU0pzbWNBS0p0cWdhOFhWaHhRMk9ybGdycmR6N1BmN1l3M242RUpCLTVjUHJLZzlfV19naGlJWVJwUmN1bHo0dkJjTDEybWRCbGFVM0czN3lSVE9FQTA4Wm1SZUxKR1kxejdGWVRVWlB2NDd3OGFiaVBtQmpseGR5d0l6OTF3SkdGeTlXMkg2Q0hTM1dBdDU3QzlMOXU3OU5scVM5cWpiN1U?oc=5",
+      "title": "2 children dead in shooting outside Ohio elementary school, person of interest in custody - localmemphis.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeUtyaVFOV1VTWk9tT0xtZFBZRklJSHpOM2xkSGJOVm9IY1VsOXRzTnN0QlBNdnRWTkxRUVpQSXk2X2d0aTZLYjFkd3c5RVRWRkpPdzFsUkdzWW1lMkpFVjhHamJhZmY4UWJQZC0zLUUwRDdBc1ZQcE1zekFhUTNMc21tUTZBMHZoWmh5VGIwV0tSUWs2d0pnUkZpLS1qdEp2Y2pCWkxYMmFEcnQ0Sl9FSjc5LS01SUxQUEJoVVR5V3lwRjFET1NReWxsRm5QU0owdVBBS2Z2dmpIbUR6STFQenNiUEI3dw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Haynes headlines All-Ohio - Morning Journal - News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNjlJa0tFOEhqMEFWZFBIRV9FTEl6WHFmVFJmYy1zYTczczQtNy1ubzVhNzd6U2JRTWhjTC1zaklkTkFxR0ljdXQtTlVTTmlzbGd5a20yRmtDTThPWjEzdjAzRFpIY1FqbXc2ZC1lSXVLMXVVTWhSSFZRTnBleTFieV9lM2NKZ0xRT0R1R3JNUzJ1QVJ1a3JEQWJXZU1ZUEdK?oc=5",
+      "title": "7 Ohio bills headed to DeWine\u2019s desk include guns, abortion, obscene show laws - Dayton Daily News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzZpZG4wMUJRblJkazI2NTZDUE5aa1E0V1dpd3JEQkhBNmQ4MmRCbFhmRUhfaUJSay1WOVExdDFJdjV2RGhtRk14WTNkYUZxT3MzOFF1OXVDUVFkTW5vMXk2d0JYbWFKSXhETk16aUl5emNhc1lhRFp4cWZKNkgxRWREQkJxLXMtWW42MGREQVZFbTR2?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Monroe Central\u2019s Cooper Howell Named First Team All-Ohio D-VI - Martins Ferry Times Leader",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQmdja0Q5QjlMU3VQRmJRSDdBVDlLWVJuNW5TNjRSVTBtV3psZ0hMWFF1REFSQjRpak1YeVc4Z1diZnRidWdMU1dDZkdrbVVPdUNFLW43TGN5bFZ1OWZSZTY0M0RLN1BjRENKS3hRbDVfX2R1dkFLZ2hCUWp5dUtPaUFEYXFMeFRpUExVZ3BfUDB2bkc1RlhsVmdPekg5anFXLVNIaUdzZmZDUDd0R1pFVjNVcXRKa2dzTTNfZXJmZGU?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio Gov. DeWine wraps second term passion project before leaving office - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQlhWUzFsWUZweEVmRmRDanNTUnZCb0ZQdmIxdk5QRVp1T0ltV2tfLUtDNWRBOEtRbGJnemxCTWVvZzhqeC1WM2xJZktNVmxmcEhyT0J2LWFmMWsxSWptYTU5cXRERmNXUlAwTGx3LVdwZHFHRWVwQ3JUTThhZGlzTDhBbC1vZ1RZcE9XYXZwZFpXcWtGRXpRX3l4NjJtOHd1Q291b2M2RUpCYlE?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio brewery, dog rescue hold annual can photo contest - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0FhZ1FVUnc2dHhVbXc2dVVSM2Q0UzJWazYxWmtGc1J2VTB0bEZGdGdRWklNaGNjdFNla09USzBrTi0ydUd1RDJhaV9oM3JzVXg0aURVUklNSVFCNTJOLURrMHVOQXNCZjhFc3BVd3FrVEhtVkEta3VvUWZIaDFLb3pCbkVvSjNXSndrN01uMk9pNUVnTGc?oc=5",
+      "title": "Former Chicago cop and Ohio transplant to perform at Vail Comedy Show in Avon - VailDaily.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTjhURWxKQm9RaVYxRkl3WFlhbmJwTk5DS1RoVzBfdmlOSkFlZjJVanRkcmhrRUJfM3VYQi1KN2FBeXRDNzk1aEpjdHRXWThxSEJsZ3F3QkNRLVhHb0xKcG1RbDBGMVhqdTdtd1h0a0hTNDVILV9MeVN3dzcxdjYzQnpPUXI1YmZSZ0VYbUd1dHVLNFFHeFE4Tmh3Wnc1ZG9OVXN1UzJfYUpXc2RYaEE?oc=5",
       "source": "Google News"
     },
     {
@@ -186,8 +214,8 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -200,15 +228,15 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "North Koreans told to use app to donate for warships",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "title": "North Koreans told to use app to donate for warships",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
