@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-11T00:08:10.326197+00:00",
+  "updated": "2026-12-11T15:00:44.488753+00:00",
   "headlines": [
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Luigi Mangione must face state murder trial, New York court rules",
-      "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Inside the courtroom during Luigi Mangione\u2019s latest hearing",
-      "url": "https://www.bbc.co.uk/news/videos/c3wy0l1verw7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -32,7 +18,28 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "title": "Luigi Mangione must face state murder trial, New York court rules",
+      "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Inside the courtroom during Luigi Mangione\u2019s latest hearing",
+      "url": "https://www.bbc.co.uk/news/videos/c3wy0l1verw7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "What to know about the new US ban on popular hemp products",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -41,13 +48,6 @@
       "priority": "GENERAL",
       "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
       "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "President Trump is now an FBI Special Agent. What does that mean?",
-      "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -74,8 +74,8 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "3 Columbus schools closed Wednesday following deaths of 2 teens, vigils to be held - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUjAzSmJfOWtGR2dWV2MyXzhwQzZwbUtnWTgzdUdxNGpYeU9lNk9TeXVMWEZCU0pjSVQtcHhTSGNlMEZ1RjI2TDlBU0U1RWZCZGdOWkkyeWFucXBsT3F5ZHNURWFvLWtDbm9lRkFvV2RhbUxHXzlMaTk2TUwyTkg0akllaGtKV05TLUhwQmdrc2lCSTB6MHpkV192V0tCUVVqUHNobA?oc=5",
+      "title": "Mother allegedly shoots and kills 2 girls fighting in Columbus, Ohio, leaving mayor 'furious' - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQakpDYWkxZHh6cHRubVlTNDh1LWhiVlRVQlBWM0JqVjRSaDZCQWdxOGRaeGIyMVl1aHJVbXh3eWxzOGVXR24xbXhTVjQ4cXJNSE5peERhUkJqZS1zVWpaWnZQZkI0RzhSNUlyb0lieThHOTM5eGVWUkNEQVgwODRDWVNPZHNvYmY1dDNreHM3eE14UUFjWEZHeDc4RUdVc1MyZFM5LXVzN3hCTHdfLWfSAbMBQVVfeXFMTWV1bk5nalBScUkyOUlPaExGZjVpT2YwOEZkN2E0R2J4QlN1aXE4R2RJR0lpV0dfM0pCRXNHVUZkd3R5ODJuNTdqOXBkSGFxaXFLOVJIZ2Q1SEh4MDZJU3dWVlNoX0UyOWZXcFhBX3JNRHRfTmR4anpoMThya3FxNFJqV1dYaGdhcVN2S3plTF84RTE3MGJCZUVsaWxwam05Yzh4OGNZYnVPWThfVm90d0NTOFU?oc=5",
       "source": "Google News"
     },
     {
@@ -83,41 +83,6 @@
       "priority": "DEVELOPING",
       "title": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - AP News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYU40d0w3a2psWEFTdi1uRUtZd2hETTM1QmQwY09zNXVSTmhJa2dqUGZTSl85RWZ6RkZnX2ZpZkJ4ZWVNcWFxODhUdi1hOXZDVE9RZ21KdGp3V1I5c19Qa3FnVkdaZnRoN1JtQ1UxaU9Qc3VFc1hVWHNiUXFNS2s2RWdlYm1HXy1Saks3c3BTSVM0REhRTGFXQjlFcUpGQQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYXp0MldaWDFXb1JwYzlCOXFGTVA3YlQzc1hvOTlwQmxUcEU1VjUzQnFidi0zdDFVRjZSTnZDNy1pWmdVZnNZbmJQTHlQSXo5dExGRWppaHViLVFwRXE1dlVNbnFKalhrUzJIaWNMeU1mdGNFSlczSVplN0VDMjluNF96cjRlSkpLUW9Wa1N5dURuMGEtSjVjS3cySQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Mother allegedly shoots and kills 2 girls fighting in Columbus, Ohio, leaving mayor 'furious' - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQakpDYWkxZHh6cHRubVlTNDh1LWhiVlRVQlBWM0JqVjRSaDZCQWdxOGRaeGIyMVl1aHJVbXh3eWxzOGVXR24xbXhTVjQ4cXJNSE5peERhUkJqZS1zVWpaWnZQZkI0RzhSNUlyb0lieThHOTM5eGVWUkNEQVgwODRDWVNPZHNvYmY1dDNreHM3eE14UUFjWEZHeDc4RUdVc1MyZFM5LXVzN3hCTHdfLWfSAbMBQVVfeXFMTWV1bk5nalBScUkyOUlPaExGZjVpT2YwOEZkN2E0R2J4QlN1aXE4R2RJR0lpV0dfM0pCRXNHVUZkd3R5ODJuNTdqOXBkSGFxaXFLOVJIZ2Q1SEh4MDZJU3dWVlNoX0UyOWZXcFhBX3JNRHRfTmR4anpoMThya3FxNFJqV1dYaGdhcVN2S3plTF84RTE3MGJCZUVsaWxwam05Yzh4OGNZYnVPWThfVm90d0NTOFU?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Woman fatally shoots 2 girls outside Ohio elementary school, police say - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzV5ZTFIUmQxZUFEUDUtMy03Vmo0WlZ1MTFYYjZ0N0Y2QWktREtsUXVkQUpudHFUcllSMnpZV0VIckpha3pZdGRwNlpDWnExV3NhUVlVck5NZ3pGWndqd0lwRFlyTzFlbTFSMnpvaXR6N0tXREd5RjdhZHFRRHJlY3lWM2M5S3pERnF3bzNqeFRhM1NjSmJ3VUd0cw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "'Our children deserve to grow up': Ohio community mourns girls killed in shooting - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGk1ODdUenAxdWEtMGpGTnl5cUJnTm4tekw2NDMwaXh3Mkt4cEtLODQ1cS0zVTVhd04zY1pQbFI3V2hDclMtT05Kel9pWVU2Q1BveUVsc2JYOFhmRzJIYkJqc0xvSTZOcm40WGw0SENIYUUtMTdWeFNZMHZ6STVjSXhSNzBmUXMtVWdhQ01hOXRhaUVCRURyQ0diaTFMTVlIWG9fellyVU5QUll2aUR3?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "2 girls dead after woman opens fire during fight near school in Columbus, Ohio: Police - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjFDN2hEMFo1c25OWFNYR2lrZDZlVlNXVXhiUWFrdUdsaE0wN2hHYXc1YnRqSk13QXBJOWZyRkcwcU5xMEdMd2pwX1c2Ul9kdGZybzlaWF9KTjcxemNhSkw1QlZnSlk4cVhUc3lQVEF2M3BqNlNkYVl2Z1NtYXllYzF5a0h2Wlh6X0tv0gGQAUFVX3lxTE44N0xlVjh0eTNrYXZ3bS1neDFVUjdDSlBsYmJoWDNGMC10MGY4Y1NYaW1HbWUxRHMxaUtDd2hVQVdwOGpPTTg3ajR2NlZ4YTRPNlFFdGdOY2pQRElyLW9RbXh0NVg5NlRhVlJkMXh5VmFnZDNMV3RBN3lLS2lrMXZfdVVieUh5ald3NVd1U21wcw?oc=5",
       "source": "Google News"
     },
     {
@@ -137,64 +102,99 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Community honors 2 girls killed in shooting outside Columbus elementary school - 10tv.com",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV0dJVkRDRUNHaXM3dnk0MmdBeFFfQlhSYkJBUWlfMjlWQUpzUTFfU21YWFdwc0N1QXV2VFpsRDJ6RmhjYU1uQVQ1RlJpaWM2WHNFRXNhZVItMGdzeTdJbkVZZG1NMGRvanB3alh6V2l1UktBUGNUN01aV1lLeWNDblZpWVVFUjVkQVQxd0VKSmtFM2FiUGNLTDNhUzY4Yy1jZUtvUElUcmtHZEhGU0wxVE8xR1BLZUdicnE4cmlKdnRJblpqTFp2MjJNVkZnQVBlem5Vc2xTcG4tNnB1dGRjTUZtRkdxTE1CSWJCbnlvQi1YUXJ5bEtR?oc=5",
+      "title": "'Our children deserve to grow up': Ohio community mourns girls killed in shooting - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGk1ODdUenAxdWEtMGpGTnl5cUJnTm4tekw2NDMwaXh3Mkt4cEtLODQ1cS0zVTVhd04zY1pQbFI3V2hDclMtT05Kel9pWVU2Q1BveUVsc2JYOFhmRzJIYkJqc0xvSTZOcm40WGw0SENIYUUtMTdWeFNZMHZ6STVjSXhSNzBmUXMtVWdhQ01hOXRhaUVCRURyQ0diaTFMTVlIWG9fellyVU5QUll2aUR3?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio\u2019s Brown elected chair of U.S. House Agriculture Committee \u2013 Ohio Ag Net - Ohio's Country Journal",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR2FlTDhpUXY3RTRaMkJRRHRUdGRVcEhqZThYak9MbHdrbUI1OFZuSXpuc2RFR3paOEMyYjBfNWpxTDVZVnd3NnZMV0lIcG9pNGtheFJIVHlMMVp2RTlBOFlZblJJTy1rQk0ybnJoWllBRFBSZjZ2amo4STJkbm8zcTlKbnBsclc3Q2xlaWFR?oc=5",
+      "title": "Ohio mother fatally shoots 2 girls after fight involving her daughter, police say - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdGVQZlJVeG9zNEpRbUtUODRCZFZlU2NBbmU1a2VtNk9yVmlDeTQ2OFZlNXMyMzZRRm5BTEZDbS1jYmZlNFNCd2RrZ09JOGZnOWJaNnl6em8zWXFWTFA5SmQyTThoeGFDMUJCLUJpU1BIdFJFV3JEdDJzblZJRjJjMVRiTVBQM1I5SmhUdHdOV2FlLU1BNmItaXlkQUMwMjhiN0UyNkk1QzFHZDF1Mk4zX2VkWmpaeUdWUUNoM051MFNRMzhUUFBWeV9n?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Columbus shooting suspect claims self-defense of her daughter in killing of 2 kids, lawyer says - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbkZlcHVCTGdOeE05RDF0LVZCNS1reHRoX2E4Z0JGOUhDTDlybktsNFRHNDFKYWZEdUJ3RGhYYXpCeS1oQ0Q3UjhvYndNcU5SeVpnMzVMNENxallUTXJZd09VXzBKQXBUSXlhdExSTk5mUHp0WUhocE41aTZCN0ZxWkdSenAzSXdDekdMS0szMTExcS1BTUVIZG5aYmxxM3psMUtz0gGoAUFVX3lxTE9yemphbE1LaldGZlQydWh0dS1JSFVIQ2h0cllsOHZQSnlQOERkUVltWGw4dmRPcDk5b1g2ckQ0VFU1SmJKWEdFT0NucXV4UTU1T3hFRHJ6YkNsUTEybEJCSXYtWEUybG8xTHEzZXF4dVBzbHFaZE1QZTVZajA2WEkzazJzb3l0VHdhbzF0Z0JmQUtNd0VRRUlZZDJDSDk1ZkoxU2pGOEtzdA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Ohio mom charged with murder in shootings of 2 girls involved in fight with her daughter - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR2hDZ1hWdkxjYzNSbnRMbWNreGkzQkk0bFoySVdHLVhzMlA3eWtRb25SWFRWcXVVaUtwSHhEVjRsMGdnMTY4SjBCTHR6MlFlaWMxNUpWUW1WVG1IT0hhanJIWFB6eFBiU3JWTUx0R2dmUjk4dGZfV3JZLXFndHE5dHQ0bXF2aTFsYWctTFZTYTFEOWo1U2xRd1JfeFNTYVdr?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio bill looks to outlaw abortion, setting up court fight - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMU1LVDZlNndqVXlteXE1UUh2cnZzOE1KS3Job2JZOV9RMFZPaWg5T3hGZEFhcjNGNklYNWgxNF85Z2JBNkhtR0loYmNCeTc3RUxVdGdJZDFuUVBjRkZlQjVocnFRZ1RhLUVMV3hiZGZoa2lfX0UwSVJDekJZei1qNDdlNF85WVV1Y1lzZEdfMDlfdkt0WklSbXdFNA?oc=5",
+      "title": "Ohio's first winter storm could move in this weekend - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWUJqSzFsbXd5djdGTnJ3Y25vakF2NTBGdkFVTk1heDdzNXV2aTl4UXQ1eDNXeE9EWEQxS3lfT0ZaV3JYdHRnLUs4Z1JXQlZoZlFnOU5PUUMxUVFGMFVEcXZMWU5CU2ZSakFBM2d3RUt2c2JTdUV2TkVyTzZrenRXQUNUVFZyLUNuRnE5cGx2ZjVKeXQyLWFMVjVyVkdQdFBaazIxTGg2QmFKdw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Jackson's Reese Myers, McKinley's Shad Davis top Canton-area D1 All-Ohio football honors - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVzhMcDRHUVNKOVlMZnJuNkdfM3BMT0RRcUJBcTdvQ2w1dFNHRDgwa3pON1Z6VE1HR3dtTzNGVm5rYTlGUHVpbWhPNVNZeHhJWFJ3QV9xYnlCMERjT1RlR0NWQVN6RnF0WWJUUk5zblZTeG42ZVhzRUE3U2dhajJ5Sm5pLXhveU1VajdrS3NaaVpENnZjbEduZ3l5NHFnd0wtdng1RjNR?oc=5",
+      "title": "Pearl Brubaker Obituary (1940 - 2026) - Columbus Grove, OH - The Lima News - Legacy | Obituary",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFZWYVpWVk1DLUdMeVVBZ19ZZEtqQ0N6UUdnOGdlZmg2MUdYMldOczM2QjdnMU5mbk04RHlwbEQwZlo3QjhjbzRvSlFfb2s1dUUxV1BXa01CbG1hY0dNVmNDN2VfWjgtNXBiazM0OUNTakcwbEZpUmM4OFpnQk1XYV8tRkVpandZUVByMmxrSQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "QBs share top honors on offense in Division I - Sandusky Register",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOS1Sb2l1X2VQcm9NRzBqcG9OY3RZcHFuTDlRU3Qyd3FOQWZtOU92Tks5ZHNCT1dGNkczdk10eVlwbElNemhVa3cxTmh3cElSWUtJYUNaZ1ByVzJIdDlFSmdINVVSVk54OUpIV1ROaHZoOUZUaWdsZ21ualNGZjJXZmdkczBLaFBVZm1NSGM4eWwzUQ?oc=5",
+      "title": "Ohio\u2019s second-chance options: pardons, record sealing and expungement - Signal Cleveland",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWDJKUXVDcHh3ekVqVTQwbmVza3pWeFlCZ3c1X1lNQVJfeFg0LS0wTnV3YjYtSzI3ZHoyVjVNajlDZ0cycW5HMDdrd29Nai1tSWVwMl9mYVZYWl9jLTQ1TUtlUWRYRXlJdnJZMGZDLUl4ZUVMXzhYaklPby1ia0NNSzJJVVNPNzdXZmlOLTdhcUE1QWZwWmNxNVZ5dw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Otsego schools on delay after latest northwest Ohio bomb threat - wtol.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYW1odEtpa3RDbG9yeURDaVlWektsNlhLS3hCNFpWR3dXcjZ5MnZ4V1o3TWdncVhDeE5QMHFHTllmdndvb052Ty1Zai10eVJoYmxvcDBWbUw2UDViLUZZQTFNdmhEVVJ6QjRwaTBaM01QTWxFN04tWjZ4Q0JwSnE2Y3hsclluTHpVX1hIV3VIWTZEUGpWWU11WmdBUVctRHdHS0V5MGRqcU8yY1hkS0s1ckFYT0JWaW9lVENKMzZWa3lJd0pyU1JDSTlMeW93dXBjU3BiMjdHWkVOQQ?oc=5",
+      "title": "Ohio\u2019s First Winter Storm of the Season Could Turn Sunday Rain to Monday Snow - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcy04ZVpoeU9BcUw3bm8zR1hJTmMwb0lvc0hpemg1SzNpSEg4MnpZTFVmMlJUR0RrX3pWT3EtS1lIcnF1TE9qWmRtWmlzZWxYZ20zOGczR0ZMVlkxZjZkWXVxLVRldGVfZWRZMDhmaTRrWUFLY19rZmRHbmNoZ25pSU1UQnVMbDZQUDNtT2xDVGNmMkVqR0N0anBxY3p0MmJBNG1fOGJkd1ZpblRFZ19QRUxpakVoTVA5VHdlMTdpX0lJenhhS1NzcHZqWkhxRllxZ1JYNVpHbGNTZw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "First Lady DeWine Celebrates 13 Consecutive Months of Enrollment Growth for Dolly Parton\u2019s Imagination Library of Ohio | Governor Mike DeWine - Ohio Governor Mike DeWine (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPYTI0cVZmNmNWZFBadkw4OFc0N0RLS3Blb3EzNVoyOXFKNFRVcWZGdmVNajU2eTdPRHVYSEczMlJEcW95UHZFcWJnZVZVbHoxX0FUcGUwRXdBWGUwRHJEOXI2V1A5ajgzaFNwMVlISEY1TEQwX2FoX05sd3QtdHI1RzNrX1FTRV9ZSUpMQUdmQUF0bTIzaG96RkZKTWFJWWJvSXU1ZE9HeC0tUlp6d3pxTmRDUk1QWVU5NVdLSWxhV1Utd2VERjRfeXNrcWpUeHVSWmxlS1BUWldPVEJfcHVyMmN2T1plTGRBb1lUVXFBOVgtSzZFTGcwT2pqSXdua0RkY1M1b3pSNWxBQU80R1ZFa2l0UzFmZw?oc=5",
+      "title": "Before 'Mr. Irrelevant' hits theaters, one central Ohio man remembers the real John Tuggle - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnVUZWNFci1sVzhDMVVGN0x3bTYtTmY2WjB6c0pGV2pSYklkcUNJUnhPMzRxRE0zbzd2a3pZVUdJY3lkUWVPNEFub2pQX0wyMUZRdGJtZTVPTFd2WEZvZDhOdHJ4OXRtOG9hMlhCUS1hcnNqa0hORDhrMWJ3NDZFTlR3TGpOWEo1NmFCUEV0eDZrdDVnaENfNFRYWGRQUHZVek5MZkV2SnlUeXM4Rk5paEJ0LTJhR1hwR0o0STRhWkNiR05hcjhYZ0xrUXFheU1xQnpPNjVyc04?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Total abortion ban introduced in Ohio House, aims to undermine state amendment - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTU1FUzJ5OVVWVGsyT1g1ZlRUX2hKanNxZzZWTUo4dGg5QXNVVzVxMGpWTlpwWlQzQTIxQm5XSFlZY2Z4SGx5c2g2VTV1MkJpdVJWa1VxQ0M2aEtVM0J2QXVIdzFTMV9WR0Y0ODNrcW05SS1BdXh2X083VEtMRi05VF9Sb2VSVEFHVk9XeWt5ZG5PaTNDRXNBaHpyTnBIMWtMcHhpYmhzVXhKTWQ1ZDUxblNhTmwwYS0xUGZqYkxaMzhtMkV4YmR2NXZKOUtzal9QMVhNcDZtZlRMQjJqcnpRVzNBTWVzR3lPVDhrcGM2NlU?oc=5",
+      "title": "Ohio Gov. DeWine calls some data center companies \u2018arrogant,\u2019 lawmakers yet to pass data center bill - Dayton Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQmh3cWdfOUE2eDdINldTM3pMandOUlYzWGtvU3oxVFAzQ0dUYnhVRUhURG5xTHdGSGMtYUREV3pRMG9TMlVWa1RyNFhSdkVuN0RSWm9BN1J5NlE1R1lvLU1qMG4wZnpJa1pqeWZocHJBeGhIbElRUUYwYk1Yak8taHV4RzZKUUk1cDQ3Z0lXd3BYQVNuRm9JWUpkaG5PekdWOXJSdm4xdkRtTjVOQmFhaFNXc0JteEduRV9rVnFRcUNjRDh1TnlJT2pmUjNveTMxeC1odmlmcEJmLTdkZUZhamhvZGFHUlhKWktoUWYyT21pNmpEWEl3YUhLRWhUSmN3bVNyS1dDdGtsQkk?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Sutter latest Salem All-Ohio kicker - Morning Journal - News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlExdzJRdHZjbTh0RWgzVkt0QmxuQS15U2QxbnA5U01rWmVJdFpZeDN5OUR6aTVZOXVQMm1BNjk2VW9fNmV6Mnhlc0lQNHdzbktIUElYT0ZSSDlUM0llM2cwZWlhYUJqelBrMG9zLWFZdjhpMHdRN19VUVlRSVh2YUVRazlONDViTVRSV1Z0MG9iQmJudE5rUG9EYWlnMXpW?oc=5",
+      "title": "Ohio Valley Native To Attend Heisman Trophy Show As Guest Of Holly Rowe - Martins Ferry Times Leader",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLW9uUjV5S2c3djRyOXgxOVNwald6UTN0Y3RFNmNmYnhkNm5BWUFrSUhjVFdkOUo3TU5ocUxtbFg4WEFlNWJfcVFHRnJHZDE0QnV6MHp2QVh4bGU3akNHUFhfQ3VMYzFDaFQtMVREUWJoTE11RTZtUW03aVJsTmRlakp1S0dOczZRSUlIOFIwd1J2aHdoVG5qVlE4UFhQNVFIODRHUFBkX1hWVlpadVpEbkZrZkpONU13MllnYWdkSTFYZThwTFJSWV9R?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Amazon to invest $3B in Ohio data center campus - Breakingthenews.net",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaXlhVlNwMmRMNS1GU1RmYUl2VVhUN1hldlA2ZkVRZ0N3dU5UYUtHc1picnN4dV9iMExiWXc2d1AtWEVwalBueTAxTlhfNTZxVW0tOU9wMFV6YnBhOXBWZXBQdGU4Tzl4RXlPcUEtZU5VRjkteEFlbVM0TWgwbnJXVHg3RjRvVm9ua3V0a0VhQlBwa2hSRmVYX0RLcUtjUQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Governor DeWine Names 66 Ohio Schools as Science of Reading Champions - Litter Media",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUtTdXpRN09rNnItM3Y1bGtpRWNSY0prY1NrbXFGemRoRThiMkNOaUt3VnZvY2VOSFllS2ZPbWpkY24yX1hkdkROX0l1bF8wX1o2aGtrV3VULVZCUVFIUmFmS2JiVFNkTExoNlFYVjlfc2drZGktbFBPSUhoSHVlNlZkQ09TMy1rcDdhTEdNMzhmZ3gybGVfWk9B?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "2 girls killed near Ohio school - FOX19 | Cincinnati",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41aE5LQW5IbW5zY0hCUmlTUHY1OHpwTExmd0RzemExLVBYaW5hd1RVdTBCRmx1LUtTdXJBNndMVVBwbGpjSWhzeHBtdmxYeDREMnNpcm1yU0NtOE9FbzE0SUx0VjJGRUxEZWNCWVYtUW5YU1Q3blB0c00zWQ?oc=5",
       "source": "Google News"
     },
     {
@@ -207,43 +207,43 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio Supreme Court says North Canton needs reason to inspect rentals - Canton Repository",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTm9hVmlNbVprM2t2aWx4R1I0QkV3R05CQTlLS1g2UXdzUWhXdVZPRFc0SllTZ3ZWOW5RTldYQWxDbldOclJybjFUX0JzZzBWQkMzbGUyVDdoX1hBVmpnV3dEWmpwa0pVVUNhZ1NQdE8zSWlVMHhYbUFSMkZoWldSMG5uc2pyYW4yU2hYSl9CUHJGWnJKMldveFdLSUdKeGpZb0hkRFgzMjhfai0zVHpRWnROYWc1QzBFZDZJMDdRVXVTTl8wRFZNRmZ4Nk85ckZaZ0k4WlNENUNIYWlpWF9lZ2tobTc?oc=5",
+      "title": "Five Falcons earn All-Ohio honors - Tribune Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2lXMWxVUUZWbkZOVXE3anZlaHpLZ1JZLVlpbDVlcVlVS29iTGJIbl9JS19mZ25QcjZxWTdjVGdnMHhQT3RQbE5ReG5nQ1U5NDZMWWVQVlJDb2d4YUdqZHZPMEF3d0ktU2RYTHU2Q2EyckN5WlA5VVFoOWthaFlPMXowZVNrS05OazEtSVBaTWpzUQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
