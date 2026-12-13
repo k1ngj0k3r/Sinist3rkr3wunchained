@@ -1,11 +1,32 @@
 {
-  "updated": "2026-12-13T00:05:12.246969+00:00",
+  "updated": "2026-12-13T13:25:56.801257+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
+      "url": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -51,27 +72,6 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-      "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
       "category": "OHIO",
       "priority": "DEVELOPING",
       "title": "'They found out today': Chilling 911 audio released in Ohio shooting that claimed the lives of teen girls - TheGrio",
@@ -88,15 +88,22 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Matt Patricia resigns after 2 years as Ohio State defensive coordinator - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmNCWlR6RFRpdjQ1b3dZRTZhNEVXYXVkNGdHVW83aG80NDI4Znp1QmFfSmVTc2h6a3R5OTd0ZERuN0NCc0UyTXdCWS01Y2tnUWtJOUF1WHJBQ2FTUDZ6RFZQYi1ldU1JSE1IcXJra0QxSEowSjN0SVFFVURkTXRRQ3JXejdxNk1aTUpWYWx6cEN5NUNWMTRJ?oc=5",
+      "title": "Man wanted in north Columbus double homicide turns himself in - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbzNiOE1qeXVrcTlQZ3I5aktMOHR6M09wYTFoVUJlQTI1VFdPRnp0eDcwZDNXVVV2LTd2bk95Y05tSlZ2T2RrMThVWmh5b0Q4clo1ZkpEaGZQZ3EzakdONHItZkd0ZjhZSUYtOFVDQTk2MExIbmZLdENzMnpGbzJhdWlHQW45MFp1ZnhySWhUNWxHblBxQ0xRT1pBd0oxa2xVV28tTWowZmVVNFV6UHfSAbMBQVVfeXFMT1NtVEFuaWh4QUtOYUFhRzRmUXR3NVB4cjNjOW9iQk9qb19icXFIY1F3M3EwWGZ0N0dwSWE3ZWlUSV9GUFpBclNXM1NWNkIzNE53NWVzRDZkYnJ5VTNobGVrb29vYTRTMWgta3hETzNQeVM4OE1RNFRoZDFNWFI2a0NhWEJ5YU00N3Zmc0ZaM3dRQlhwdHVaNGF2NmwyZ1A5bF9EQm9hTEdwYVNJVTFGRVdfaGs?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Columbus shooting suspect claims self-defense of her daughter in killing of 2 kids, lawyer says - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbkZlcHVCTGdOeE05RDF0LVZCNS1reHRoX2E4Z0JGOUhDTDlybktsNFRHNDFKYWZEdUJ3RGhYYXpCeS1oQ0Q3UjhvYndNcU5SeVpnMzVMNENxallUTXJZd09VXzBKQXBUSXlhdExSTk5mUHp0WUhocE41aTZCN0ZxWkdSenAzSXdDekdMS0szMTExcS1BTUVIZG5aYmxxM3psMUtz0gGoAUFVX3lxTE9yemphbE1LaldGZlQydWh0dS1JSFVIQ2h0cllsOHZQSnlQOERkUVltWGw4dmRPcDk5b1g2ckQ0VFU1SmJKWEdFT0NucXV4UTU1T3hFRHJ6YkNsUTEybEJCSXYtWEUybG8xTHEzZXF4dVBzbHFaZE1QZTVZajA2WEkzazJzb3l0VHdhbzF0Z0JmQUtNd0VRRUlZZDJDSDk1ZkoxU2pGOEtzdA?oc=5",
+      "title": "Short North bar shooting leaves one dead - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSnpUamZWaXBDejJtSjl2Qm4yZHFFcHozUzFsWHBUYjRxVzFKTTE3RzhJbW82Q0ZiamdPRmh3d0VTQ0xUMmhXbnVHeWpfRU4yWlV5LXR5ZEczUUlpcUh2QjE2NXp3TUY5VXRtQm1COHZDWXppRFBWSkVDZUZXcXhnaDhQenMtRm83UXA5SEpMbi03RE1BNjRpTkZUYVNjeEMwTnVNdWhNX194WE5Nc3ZUOF9ZTzZEeXlIa0thQ2hYamNld0xyWEE?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Matt Patricia resigns after 2 years as Ohio State defensive coordinator - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmNCWlR6RFRpdjQ1b3dZRTZhNEVXYXVkNGdHVW83aG80NDI4Znp1QmFfSmVTc2h6a3R5OTd0ZERuN0NCc0UyTXdCWS01Y2tnUWtJOUF1WHJBQ2FTUDZ6RFZQYi1ldU1JSE1IcXJra0QxSEowSjN0SVFFVURkTXRRQ3JXejdxNk1aTUpWYWx6cEN5NUNWMTRJ?oc=5",
       "source": "Google News"
     },
     {
@@ -109,36 +116,43 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "10TV News at 7PM Saturday - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDRNQ01xRzFZckhfeFo5SGVraFRXZ2k2M2N5R2FoX3htTjc1TnF2VENsQVlFUE5ObGFuY1M3Rk5UZ2tXaW92THhqOEdxSG5JUExzYW11M1dkcXlsTThPaTdMZTNUV2htY1FZR2pCcXlsWlhHa0RjZ25ZMTEtZU8tSkhUM0NSNy1EV184YVpmZ3p5SkJVTjI1d0lXUEtvLTl2eS0zbW40NmdBRkk5VzlV?oc=5",
+      "title": "10TV News at 11PM Saturday - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM2VTaWxkR2ZuWENOSm5rbS1mTFZRc2kwYmN1UkxTM1pOdUdYbl9CWlJBcGw4dWJYQWxsT21GQm9YVk4tb3pEZnVUV0d6TWRSWk9ua2s0RTBvNkc0VGFUV0RkN19Qc3hicG04alRBbE5ORmMwcFZWem1FLXNIbkVrcHpQTVJxYUVNZFNCcUpRcUt2Z3NJZmtoSk5CSjg0TzY4THk5LW1NT0hjTk45TVBlaw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Breaking down the nationwide THC hemp ban | 13 Action News Big Story - WTVG",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTDVuUkhGc1h1T0Z5TWRaWGx5enBpZ3QzRU1sZmdVSl82bXJ1Yjl3V2F2MTA4TlE2Wko3SVhxOUlKLUVvaVpsTENSWEp1V2F4WkdiTE4tZjNjNXpyNXNnakN1UC1LTUxFWjV6UEg0S19GcE15RFBDeFVTekxzSzI0dnN0MS1EeTlmbjl5ZVdUbG9NYUhvVE82cFlMNnrSAbABQVVfeXFMTk0tb210Q0VDREl4Q2VrSlFpY0RmbUFwSktSV3l6VW12SEI3OWl3bVpITzRBdXVESG9mMFAxSHFDY1pXX0dKbDlZbWQ2RnhScUZMZzM4RGxwcWsxY290RDlzYndvTFlFenFra0FieWFSMnNtNXpydXBFT2NBWlJrOGp1MDN6bFVZWXRkWWdVOVNhNjNicHZfSmlzU2R4SjFlOHRrMDQ3bWNtSzhUN0tHblA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Short North bar announces closure after nearby fatal shooting - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUlBMXpwSElrdmo4OFctT0VtY1VrT2hNU3dsWUV3bk1RYUEtSDlCNjZFZEkyUjJQNk4zNTFYajhoV1RTTlpUd1ZzeHJYeHVxeUp3OHFaTC11czlvOWRTZG1MSDM3MlliY3VXLXRZbENSTTdxNkFrU0RxUmpjUTVialRxZ09sSzlsR3dxeVVNWUwyUl9MczdkRmpGSkV3eXM5RjlCRDF0c0tFRWhBSnfSAbMBQVVfeXFMTTFoU2JLTjZZN3I0Y1d4eXNobDIzSDRvTkxnc0FBVWVvOGVZcUFWSDBRdU5Nd3pPWldoandBazdSVkFMbWJySHQ1cUtOTW1xdVA0RWhKNEJTLUh2dlFNRXJrdHhDQld2QkNBWHVYZXhtOTQ5SzlxSzV4YzVyRjF5VDZtTl84X2ttbFhRbVhzSWQ5Q0ZOX0k4cHBYZll3SmY4c242TWFNSWMzWWllS19WOHVYV2s?oc=5",
+      "title": "Jeremiah Smith awarded 2026 Heisman Trophy after record-breaking season for Ohio State - CNN",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaHN1bTZYUWZqZS1KQ2RUODZlUF91aVZVVFVORzRvd05KX1RGQ0NaMUYzbUZramx3QzZ5MXlsd0xmbGJjbDVDMWd3Y09ld0JMV01sVlV2eUowODZXLVVUelpfOUgzb0M2QS1Wb2lNVWFBM0dpNnJLa1VzekNRN0dXeGVrbw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Imagination Library growing in Ohio - Delaware Gazette",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RRnhNdzZjT2FMUFBLWlZIQ1lHc1lzdE9fREt2dlFvaHNBZlloRXpHMUZNdnpVN0Q0T2dmUzNmYTNHVWZwcVdzNFlyalFDcHRaSzY2bHhiZ1BtVjdSZlk1cURnMnhObUw3NmNIOTJ6TmZOQjJibGE2N0lIYk1qZzg?oc=5",
+      "title": "Ohio State's Jeremiah Smith wins 2026 Heisman Trophy over Devon Dampier, Darian Mensah and Gio Lopez - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOci14T3FyTmdCUnpCV2tFdnd4OXVQQkRMV0x6cm9ON3dzb2lEODhGa3NlMVlMeFVmTkpCS3I2cW1NRHhfZkxHV3lUbXJVdEJBRHVmNkVUd0k5YjZ0bGVMTW1ZYkRJa1ZXUklzcjk3cGlEalpJNnY3b2V0QVpzMkFYbENkYTJIbXV0VllUWThFeDRjTGtBRXNHclJ4WGx3RUswNGpkMUdJQ2V2V2s0X3NHdkx4VVBSWGl1NUFNZkpDcmUtYjdSMFRzUnJ3MFB5Z1BNM05tcnBwQnVJZ2VKZTlTUlN1Q0ZPdlhvUGs1U0RGaER5MGdoQ3VBemVvbzVJQmhmN2p2WGJpc2c?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "This feels so embarrassing but I\u2019m actually desperate to have fun\ud83d\ude2d\ud83d\ude2d I hope this reaches Ohio or else I\u2019m gonna feel stupid #cleveland #lakewoodohio #ohiocity #nightlife - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxObU8xSEZUVlNTMGdDMjVYWGptOFg1cGZzR1NGNWlfeFNqQUhGekw5VWJGUVhqZ3ZlNC1xNlRTN2V3am1kTTZHLXluR2k1VEFzRllNNDNydVVGbjJzLS1saEtvNFBTMmxqVFU3SUthSWt4NmMybWZFNXY2VGRhek1LNVFkZmRCcThhZkdyVmkzNjNfVjc2NFJ1dlBOLXFPbEZ5R2ktbEtrR09iSUQxbW51TW1xd1JvYUZfdzQ3akc1MVNvMHlfdzRoVTVuZE5xMG9zZkNPSTNlNllwVDRWYndHcFBnc2s0T1JkNnUtSUhVcDN0WDkxMTZJQ3pLSDFBZDBEbGsxRFd5c2x5Tm93cUdSc1NEOXZJVnMwOTJvVFFKMzNDWm1rV0FfdjZZek90NE1uUFFFZjFralRBUmw1VXk1clphXzM0SVNo?oc=5",
+      "title": "Moreno says Ohio has the case for new Space Academy bid | Local - Springfield News-Sun",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPc09sd1dpUEZsa1dOVzN3UFd2akM2RkprM0paaU4zLTRXMExDUWwzeW9oZ2pPalBVQldKY0JiRW10V0pJMVZkeE5DbmY3OTdxcHIzRHNRc0hsaWlBWjM5WGttVklBYWhhSm1WTXNWa0NaUzZXWkw1Qm5KLVk4UnFyRS1lWHFhQlprTTRsUFJDM3E4Z0hfWHp6MTNRSHFZV3FtaUFQVzhqVkN3OVdoMEh3RktJUloxRmluc2MyaWJJbmYyeW0tdkV2dVU4eFE2b3hXUlJCSkstcnBZMEp2cEd1ODE0WkNybFNCNGFDU25OQ0x5cjNUZGZrZTFsODgyNlZWdVd4aU13SWhUQUFl?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio State Sweeps UConn With 4-1 Win to Close 2026 Home Schedule - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEdZQ0NJakhWYm4tdTZCRHFJbFRmUjNVVFJDbldJRlFMWF9fa3hjOUlLXzR0TWhBajZmNEIxNFNTZGdVM2FGZUtlWVo2d29JTWg2WHFJTEZ0M195QTdxX0hIOVJqUERqaFI2clgtSWxKdnNIUnN3RUlEME1aMGI5Wnh2OHhiVW1xNEhLYS1CZFJFcjVxUkx1bWxSM0FXLWVoQ1FQcDF2ZXdmQzZXZkU3dkE5S1pSUWcwT2R5aVdDR3Q2ekQtLUJ4dQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Three Ohio towns named top spots to recapture Christmas magic - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNXzJJQlRQN1hBQU1rbmkzQzZsOGh4cTZDMExzbzdlU1dMSHhiekJvaWphQWw1LTFjUEk5NVV5UDJpM0hYQndneWdSWWQ3NjRWcnhMdkFJNlBDS2ZZc1gwMFlYNm5OOHd6UmMtVU1LRW9feFdkekVYdlc0bjF6Y3o4WlhrWm5QN0xmM3lSXzNjUVEwZ9IBlwFBVV95cUxOMXJyMXBrNnFOWGNEY0VfT1huSHVFSm1EWXR3RjFlY01uUnVBNmE5VzVtSlpNNjhGWEhNQ0VvREZKb2hHVXlZYXN2RVdBbUY2a3N0NnpfcklyejdpTWI4WnRfeG5GamdMVndkWVktM2MxZjd5aEJVTm45Y1lWd2tqaC1mU0k5NGMzWENPVXVkeXVVYlhDXzhn?oc=5",
       "source": "Google News"
     },
     {
@@ -151,57 +165,50 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio Gov. Mike DeWine calls some data center companies 'arrogant'; lawmakers yet to pass data center bill - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNelI5UVllaXV5YV9sRFQ3RVVjLUpxcEpMalFBM3Fqci14dmtjUUhhdXMwWFdMUFlhRXE2SUFydDJjZkZwNEVVM2ZZVnhETUVDMk9MT2tIZFp0M3NLWXNrRXR6c1JXX1NkeWVXX1NHYzMtRk80U0VrZk5ENTIyS2Y3c3BVQzBaMkxQQUtqR01YUFhfd094REMzRzR4Q2RSUjMwRFA3ckdraEpZbzRmdmRVZWw2cGEybkNhR0V2emZZc092M1gzb0t2WjNLaXpuRF9zOXlud3ZFc0FGYWNQVU4xNHRWdVY0d2FidDVPUThLR0djcExDNk9FdThqM3pTN2xGQ0t0MVJCc1pTUzdLWWFHN3B5WEFJQQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "North Columbus business shuts down following deadly shooting - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN08yYWtlZkZLcl9KRVl1TXdCSWxXZ1lBaDJvSUloNXBzZEtoYkNFTkZzeWRnSTlmYjZtM2tpdElFWnlJc090VkN6NllUY2lQM2lCeS05YWdTVGthRm9ONERrclZHVDU1R2NwNGFaTU9fNnItZlppQV85b0pLcldDaUtSOHY0V0ZnUzhJUXV0Y2RGZDdMNzlQd3dUQkwyTmRfYkpzMzlLNzkyVzRvREpEcV9tSE9OU1RhWG41NHdLLU5HSVh2ZV9FSXpTWUhaa3c3TTFJTDZib1lJVWc?oc=5",
+      "title": "Winning Mega Millions numbers for the $50 million jackpot on Friday, Dec. 11, 2026: See all the prizes hit in Ohio - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUDFQdEpzNDlTSEVDWXhseThtbVBqWUhhLU5IelhlQWxuWlNIbDVEN0dWdWtYZjJLblpsSEJTaHpaNGJQd3JBNU5vbFdXV2hMTVVNSWd3Q0lxSTVFT0t6QjdvQUFqVzJEWFRoSzZ3OF9QWW9kNC1tQUVDYzUzc0tNTUppbWFRbUhlS2xoaUVab29naTcwQjRfRDBiSktjaXJ4bDZsaXNuX3g2b0ZIak5FM0dNNFdjUV9MeDd4VTEyU1IzSFpGRkljaDZFYnAyZml3NC10MjhXcUlVcDRvYkVTVlJTaFREUFVvaE9ZRjBWNWtzam13S3lTWGdDdHRsXzV2MjY5Vlk0WlZ4NFJJTmc?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio to delay enforcement of Medicaid work requirements for six months - Signal Cleveland",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWZ5cFVNOTRHRmJQNF91TDJpMDZtb1hLYVdoWVBFenVJRmEybVhfNnZPZWdZbWFjbjZYNGhuQ1gta09idXZ2Q2Y3aHpxWmVMTjlpZzI5ZTJUeWlHdG9OelZiLWlKeHp2ZGpLQ2tPS3NGX3FwUGdsUjU2VUxRVm1PWXlyUQ?oc=5",
+      "title": "Ohio among 18 states that make pitches to the Pentagon to host \u2018Next Great American Base\u2019 - Springfield News-Sun",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQXZJaC02eUtTazNoVzNvN1RHQk5TcWZwcE8xNXkweTNlNkstamtTWlJCMkdRNWNKbmt6RjY5SnpGTU42TzVxcnh0eVVFX3RWQWc4WXZ1dlFvX1g1b0JObGE5YzAtOHJQYnZIbzdXZ3VFNjhYVHJXZjZzREFPZktjT3BDdDJ1OUZ6OTBfaHdwNEJ2QXU2SHNidXBuSGt3YVA1QTZCZS1EelZQa3V3ZThZZFh5U29aUHBKQ0RDTXFFeEFzenBSNk90MDNXWTIwU0YwOGdJRHZOS0JjYUJORGJiSmRCblRlWTlERGdxRDNCWTlQZkpNY3pKMklMUTRGcFBFVnc4?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "All-Ohio: Fort Frye\u2019s Grady Hesson, Waterford\u2019s Hayden Jones named 1st team - Marietta Times",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNE52T012T3ZjU0dKWEliRWN0dVBaZV96T3dSSEVKdm9BSC1tMnhjLTdodWEzQWFhV3ZpSzFNLUZRRHI2UzdyMGU2NFpTM0xGX3BuQWtQU2E1enVUWXN6WmpzbjJYZEJFZE51VUFsR0M2dzRHam1iVk9HSnZLSWkwek9aeXdRQm16NHRIWC15UFN5aDhOb0p2SHFMVXRyVmRXMU9IZWcxSE56eWVoQ3dray0zUk53Nmpk?oc=5",
+      "title": "Columbus, let\u2019s break it down! \ud83d\uded2 I went to the new Mid-Ohio Market at Eastland off Refugee and Hamilton, and y\u2019all, look at my trunk! Everybody was so nice, and I literally walked out with so much food. When I went, they let me... - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQYm1JaHRjcks3WnhkZFlPOXdCNEw3NFpxTzB0aU1iU3p3U2Yzc0tHd0dZbzVVWEpCTmRrNjFpWktnWFdFYUUwNnZGYzVxUjZ1YmVud2d0eVBjNGJqVUotQXQ1djVZWGhRYTVBbTdPVkhjYnc4OUNyVWlRVEs2dlJGU3l6cXBPVmo5TUw2QnFHMVZNUHpHUUlmYmltRmExMHk5aEpCTTFyYVJwaG9XbXRPclYzR2dqd1RubUMwQUJPaEpUM3VqcHdqZ043Z05JcjVKRHJiVDdEZE9PX21RbUh3LWF1SFBTMnFXTGZBZ2hoLTVPZF8tbE1Pa0RaN2NlaGpJTDlOMTkzUzJSeEdDUjV3WTVhQU5RaHlCMXVJZEFuSHFHVXE1cU9La2h4MVkwYXF0T080YlhTRU1oNmMxemwwdHJsOXVDWDgwRHZ4ZlkzTW5GU0NHUXBlbkdhMl9wR1d0SUhhdERFMUJKRU1KU3I0MFNFblhhVnlJYm5ZdGJRTlI1dGhPZUFWVHpjeGNaUjk2czFWVnpGYw?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "DEVELOPING",
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "title": "What we know about the deadly Serbia factory blast",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
