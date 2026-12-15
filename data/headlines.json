@@ -1,18 +1,32 @@
 {
-  "updated": "2026-12-14T22:34:52.062804+00:00",
+  "updated": "2026-12-15T16:47:51.178038+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Why even AI's creators don't fully understand it",
-      "url": "https://www.bbc.co.uk/news/videos/cjn50d9k45z2o?at_medium=RSS&at_campaign=rss",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -25,57 +39,43 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "TV star Lee Majors hailed as 'true professional' after death at 87",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "DEVELOPING",
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "'Agency' is Merriam-Webster's word of the year - what does it mean?",
-      "url": "https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&at_campaign=rss",
+      "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+      "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "title": "Judge throws out classified leak case against former FBI boss James Comey",
+      "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Journey drummer Deen Castronovo dies aged 62",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "AI robotics company to triple workforce in new central Ohio expansion - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWmZSR0JEZmVobDBsQTA2YWNiQU9QZC1hc3ZBWEtnaUw5d3hmUWh1QW9LWFEyT1RRbWl1TVNWRlVScExxSFNWSnYzQjVBSFJ6UUt6cXQ3bi03Nk1IYTN0WDI2V2tUS3dDNlRleXk2M1pTYnM4X3ZkVTB6ZDEzd1QtckVtYjVtVE9MMC10ZjNwS0NQX3JrVXZFNmU0Q05rUGJHcmZ0ajF2ZXcxUDNZT0d0NUQzUUM?oc=5",
+      "title": "Central Ohio consulting firm adding 105 jobs in AI, data push - Columbus Business First - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTTk3YnZDS2oxeE90TF9aak5lelR6T0hkU0NneElHdURzMFFhc00wajFIc0IyWTNfNjJtOWRhV0FJYXVKa3NFZWJMR3B1SDV5amJROEh5d3BpdHdaMDZaWUlfd2FOcmRpYmc3RTdaaWtoQWhrcmpqR01sakR2ZFhnM3lHcXBjN0VscDcxMFVuMW5BX0UxdGxuby1GSVRpcFRzbVE?oc=5",
       "source": "Google News"
     },
     {
@@ -88,8 +88,64 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
+      "title": "Ohio Reports First Measles Death in Decades as US Cases Top 7,800 - Contagion Live",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXRFUGVnZXBXXzlJWjRwM2xubU1tUGxUOGt2OU9MUmxTcGtsMjhYWGFwWHFwd05jc2pYWG9tdXd1REcwdVh1SmI3V0Z4YWtOUjJwN0diOXhsckRhRXJzMTd2OUwtVmhqeGlFWllMc3RHYk5aWl80ejNXOVZjZGZWU2NWa3ZhRzFvZlRvM1FJT25LZ0tVVWxqRHRvbTY3Q1ZJT1E?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "3News from 7-9A - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRHpmcV9QdHVYcVVfaFRQdmYtNEIzV01ETDB5M0JYZGM4dnFNaW95Y0tvSkpkYVpsN3hyOWt0eUNrQjBrcnpaRjQxODVVVFhSdkpCeHlPclBZdml4UzhLdzFiRU1lSDN0VzRJYi1MclRWZ1dJTFhMSTJyVVZoUGJGUWZqb0txcnYxVzVqNUJpVlBraGZZSWItNjQ5UDBlWHRk?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
       "title": "LIST | County snow emergencies in northwest Ohio - wtol.com",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbGQyQ0N2bEhkM2RyaEZqaE1HdjYxUHk3dlU5RnlZeG94LTR4cFV6dTZJV1FfNENETW1lMVc3eWJSUktVYmtGdzBReFZfX1dkelVWMllUdlNTVjgwQ3JmX21GMVN4U2czX0ZoMzN2NEVhSzRJaWZhNkZIVHBYdkNXRndWcjNPR2hmNG9hbEZEalRNbzVvUzNCS2lObm4xWmZfd2M4azFTWnNoaDFLbFhPZThrVXYtd0RCRnp3cjVwRzNJUjNMdW5JZ3Q1RXBKQzQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio Division of Securities official talks smartphone safety measures - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTmdjYWh5WjlGMW9qUjY0cmZKMDdNMXNmZ0VnbkVRa1FUZm9aSTA5aXktUklYTER6YkJjbWlkcE8teE9Cek1DbGZfUVJEcm9lcVV1dFFpWUJWMXJqcThZUDczR20xSi1CcFc3Rnl4Y003UjQ3VkRmTEtkeTNKT3J3dVQ4N0V0ejdQNEFSZzJzc2VwVkU4QzJtTkFSNGlUNjNQOEtTZjkxQkt5Y1hieE03M3VTaXFCcTc4ZGdKN0t6Q3M4eGZXYnY3dHMwZGkxQ0c2ZFhaLUhDX19kdW1MR2tiY2kxODlYY3Q3TjhRTlhpbUdIRFBGZ2RDYjRxeldIc3M3?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Latest Ohio State football news confirms who the starting QB in 2027 will be for the Buckeyes - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNW9qYmswend6VlYxYlN0emxCN2E4andyeW1pWWFib2wxUm5IOXBxM3d6V2c5U1lIQURDWVk1ekR1TVhKWHNwZFhDYmxxN0JkeU5oeXdQSG5WeUFybVU0VGY4MTZBTlhSMEtPMjVqaHFBY29JZmVQeDZLajl4Tm5FYWpySUFQcE9zYW1ST0tON0kzV3gwYlF4ZTFFc0hhZw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ex-missionary from Ohio who admitted abusing 30 boys in Haiti faces sentencing in federal court - KX News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd1RCdm9qNWVVbFVEaDFRWVVXZFFEYTh3NF9sUTRUVzkxY2RFSTlGVEo2SHZzd1diSFY5enFZaW9vcmdHdW9EckVTamx4LTlyN1lHbHVQU3g2VlZFdmE3UEhLQWJTWlc5a0p3ZDhZZ2FwNW9ydk5tMXJUT3FfU1Fob3RYTmsyUm4xQ0RfS0hSMnBfMjZmSXZfVm10a0tzSkRtdEdiWW12ZUg3OHRuLUdaOEFNamp4SW4zUGpyMFhfbUMzLXR1SG1yUzlBemU3aGMzN25Kcmcza9IB3AFBVV95cUxPcjZ5STFXX1ZGajByaC1CTEFOZFYzUlNZY2N4dlc1OHlBQ3JscDFrc0JVbnhFdWtHNEJfTzlWUWloMkR0bGJVakkyUUVlZkh6WWJZUzlaVkZWeGxFM3VlM0lwWDV4bktycnQzcmprNW9pYkNMOVpVT293QUkyZWVHMnRubHA2WXZPRk9tclNoMERDWE5HV05McmMxcHd3UmdhUHE4STE0Y1RneE5ENHk2QTBRYklzdW9ZVEpnV0tXSWRoVFpiaTZ3TTlWWHBBZzBLRjF6WGROVC1JUXFn?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio Reports First Measles Death In Decades - WBZ NewsRadio 1030",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZzV1aGtiMzV3Wl9LSVczZElNWGhWY1dkYmdUNkM4blhFbks1V0FGeUg4QW1lQjBCOTBMOVlpVEhEOXNPUzh1V2pvSUNWMVAxYWZkSFpfa0xEWTVCcEZDN2dZLTl4QUpraDNpT2pnalptZW5JNE0zeV9TeEM4YVl4ZGo1dWVXSUR0enU0OHBvMWxScjZpY0FseG04VQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio\u2019s Recovery Houses Get State Rules at Last, and Scioto County Wrote the Bill - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTDIydGtPd0RGTHRqaGhVdkhVSV93VmlrQkNQWE1reHZKcEJucWFoeVNIcDNxQlJlNkQzS19ZVUFMaG40VW01S1NCeWlENlpRVmI3YjNfRG5KTVJ2ZkRSc3lXZGlORHhTaEYzOWstREFxVVRMLUNRSXBTTXhteGJYRzRZZEEwZEg4MnNLT0t3N1pGc2dkMEhXREZVSnlteTZKQlIxY0pqUkFvRjVqZmVmT2Y3YjVSVWZoYWhKWjl0N2pXck5fbzl6RTBzdjdEajFRNnBhV2hVSlg2eUdv?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP\u2019s Senate majority in final days - San Diego Union-Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcUxQaWhza3dwdW40ajZwVFl0eFdjR1Uxa3p0eTNaRWVadUxaVVBYa3pRQ3Y0MlJFbDNqczh2NVZ3NDM2QlNtc2NKU3EtWkd1a1JQQklSLUxXT1F0TFJvZEE4T2lsRWpaWXhQem56LURadHRDdWtrNXQxRHpjZ0ZyZWtWQ2oteU5I?oc=5",
       "source": "Google News"
     },
     {
@@ -100,94 +156,38 @@
       "source": "Google News"
     },
     {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio teenager dies of measles, marking first state virus death in decades - WLWT",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zemFpblMwZFNJYmVfMnVEWmxFZVBHSHFMWlpiWk9yS1A4TV83V2dfSWpQa0VTb29pOE1TdkZiSUJOOEk3QV9WRm92VnVtQ0VldWt4OW91SEw0eGlzTmNGcHdZNHdiSm80RS0xZl9sd1JYTU5nV1E?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Teen measles death confirmed in Ohio, state's 1st fatal case in decades - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMXoxMWJtY3lxYjNWZEdiVVlObkJwZUg3MEZmZ01sSzhIZm9kTGRjNVBiMjRWUS1iV2hzQzVoMEVrMFJEVjZUYTVUSU9US2E1RkxZTVViaExHTjJrZlZ3STlaX2xEbnBoV0RNWXdYZ0lzUXcxUzBqTWt0X1RHSGJxTHg1clo1cWZKZG5tdnplWQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "The fight against measles | 13 Action News Big Story - WTVG",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWJISDRTd2lpUjNaU3BLcDNXU0I2a1RXdGlxSjlIZGlIVlVDQWM0UVA0d29IRndxcFhidlRMMzRmSy1VTjZEZjJrc2NnaTJyVVlTdDIyY0QyYTRYdHVmSGloRHBjZkt1Tl9rd1BJQWVpanY0TXRfVlNBNFpRX1lqS1NWLW15MEJBZ3phN3NqRQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio reports first measles death in more than four decades - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTm9uWXJTeTlrWnhYUEt0T2g1Vmw3ZEF1eUVjY1JwRk9HSDYzNTJwVmUyam15OGtGWVJqV0U2cXZhZ2xReDRVcFJyUXA3ZUppQnlaeXlTS0V6QlBlU2FCTWIyMDNDWWxzZms0Z2QzMTB1YmlZbnJfUlR1OThpYkdQVnhZeW5objk4Tjg2V1dva1JOMkE1cGhZMGt0eU1MY2VxeURlSkppdl8?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio jobs program wants its money back after company\u2019s failure to deliver GMO salmon - The Statehouse News Bureau",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQczNoVGZrNEVvNF9uSGI5WjZFbnpKR0NpTG94NUhzZHc5Vm5KYThubWNWSlRmRm5TenpESGVFUERGaXN2WVhyakc3NDJVNW9UNVJocDdJdWlNcXg1WFdYd0JlVnNBalRBQ01pb1hWTWhldVd2TDZ5SG9LcTBwQWxQcXo0ZFVJWGsyQ2dGN051NmhVdk5aS2dWWGlYZElPS191OVNiSDJOTWJxUWc0VE9YNnpuWEp1YXVxdlFJd3lOckZUTHpjdkx6UWh0ekF4MTA2NHU2SzYtRXlpOGlrRThn?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio measles cases near 500 after teen\u2019s death: \u2018No child needs to die\u2019 - WKRN News 2",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeG9JZUppWktNSzR4UnU5a2JZS3NlRGowR0tKd281RWVSM0RtTC1GSWk3RkJOemxqYm50ZnZSdUpGbENVU0tGVldzTWhsa2R5bzNvWkVzZ3RTdXFDZlhJZVUycExvazdBVEdnWXcxZVZPWXNCNkgwbU9EbmJYM3Z1ekozUktPa0xqM3VYd0prRzZpamVHYzl4LUI1S0hkdk9WeDYwQzJB0gGrAUFVX3lxTE1qQ2FQb2tPNWhFMnNXbl9uejNrSWV5aVB0UkZfVTJ6YkQ2bXA4eHJtcVN4SW9Pc0Q5RTd4d2tEbEhRbjRkRDFiZ0N2cWVmTTBwd1FvQjhxUWpJYlVWNnBadFFQTk1YU1hMWkZvNzBFcmIxZktQNFlaUnpYYXJwNU9YZUNYUWJJSFh6YUhCb29FNDZITEpJU09ydDNnZDZOWnJHTmhpZ2U3NVUxSQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Campaign launches urging Ohio to sue to block Kroger-Giant Eagle merger - WOWK 13 News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaDNLUFpTR2ZndGF3Y1RTbEVRWVdQTVQ2YXZKMjIzSk1XZDF2WHAySHFlZXZiMVpmOEQ4akRkeWItN2NzVmk2dUNMY0hGWEJ4bEgtOHFTNHg1YWtFenNnYjNBMEVJcWE5ZXFrbk5lelgzXy05OFZUTGtrVHhhWE9wenlKZXNyTXdtSWNvSUZTc0hvZXVmN0MtMVZHYWhhYVA5aFHSAacBQVVfeXFMTjQzZ3dvdHNaLWI4Z3BCN1JmU2lyc05OR1Q3dWgtbWJNVVZrbE1vY3d1Q3Bha1BCTzF6cUx6eklCbWxzM2JaVndZVzZONTZlX3dGeHMyeFNPdlU4bmpVVVZkcDJidXpWNWFydWdwTEF2RzB4aGhlbU9ocks5LVV4YmotcnFLbkZjZFNfX25qUjBnak5xb19kU2RfdmJMekZzY2V0RUludUE?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Arsenic levels return to normal in water at 2 Ohio prisons, EPA says - FOX19 | Cincinnati",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV1pZbDF6UDZWXzlMQmVvMXBoa1lDMkxMRnNKcjlZLWxOUFVMaWVNVlR3RFpaOEpsSWZoS3g1YlhrSHNxY1RmQTJTakhHN2tlR0NTWkx6X1NGeWl0V05VSDNwSHRQbXRNWHU5QmJmelpFdTlqTVA5VzFTWnAtS0pLVmxDZlJPRjdzVEhENUNsbGxydjBySGtB0gGrAUFVX3lxTE1rTFZITUl4LVZaLVp0NUdQZlAxUVhKQ3VMV1FEdFVtakVLdkFuVmxibjR3VVNMQVFOOGtRNTQ2bXMwSGVNNm9heU05SjhibmlWNXM4dk9UOGV1NkhrRnBfMWFfZ3VOT296VTFRUGNCWjZOOVhZTkM5bmN4Q1pPZU5CNGtJZ3NyMG50bmsyVkJ2RTdjcFJNWGNTbFJoaUtGdDJzczF3WF9WZnRXUQ?oc=5",
-      "source": "Google News"
-    },
-    {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "DEVELOPING",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "DEVELOPING",
-      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
