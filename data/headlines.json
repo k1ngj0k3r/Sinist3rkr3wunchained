@@ -1,25 +1,46 @@
 {
-  "updated": "2026-12-15T16:47:51.178038+00:00",
+  "updated": "2026-12-16T08:03:18.082648+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "title": "'Some of them I do not like': Trump on G20 leaders",
+      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "DEVELOPING",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -32,8 +53,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -46,29 +67,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "US star Dionne Warwick, 86, announces retirement from performing",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
-      "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Judge throws out classified leak case against former FBI boss James Comey",
-      "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -81,8 +81,15 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "DeWine Vetoes Lowering Conceal Carry Age to 18 in Ohio - Columbus Underground",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTFlwOS12RUJhWkJFVTQzTkktNnNnNFhYY1Vyc2g0UDNIMlJnRlk5Y0ZyNlhRdHJ5S1NpVzk1Q1pnM0RaMVJaWTRBU05ZZnBGaXQxOXFHSWlfMDMzczhUVHh2WjZLTVB6OGtqa2NiZzVEbnZlSUtabVRkOU8zRTZ4bEwyUzhvN0ROcVdMamtRMUN1YjNJc1lJ?oc=5",
+      "title": "First snow of season puts Northeast Ohio road crews to the test amid salt concerns - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQdVJGQnFXQW5LOXloQjJscWZ4SE0zY3A3akpuWE5LTkptZGQ1VDlkazRfd1pEN19ab1MyOHoyeHItRUxWS0JiZjJBQm83WTB2SUE2ZVpEZnBNZGJFeFhPcW9fZ09OMENad0h3VEg1NU95YWRFcGVGaEs3dVl2T1NPa3JOSm5raXAyNHZjUTRDYzU5Y0psaWRBMEQ1SUc2cXlsa0ZEUTVJTUxVT3JJUmNyb0JGXzZaNGNrbmIzcXdTbUdvTUxDV1pFSlJtVTl1QUFIaVlWRllzc0x1U0hyWEc1c0pHaWVsQi1aY1Qwdmg5NzBJaXp4OVF2d3IzbTdlQzdxZm5acWF5OEV2bGxIZ3dVazJhdVhHanc?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio's HB 249 could affect drag entertainment - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQk5vU0hibDdPRTZ5dWwtS0xXanBGQmNCNFg0eDc3WU1GRTFPdjBEQ1pNQkdhSkozYm0xYjdOWjlNeXhFUFBwY3dNcGk1NnJpTXFmR291TVBEeklwZzVxMGUzRThKd3JLUkJFOEMzUHRDWkJoS01ab0xSVVFnS1NTckRIWkhGZkdIVG9TQVpfQnBlY29ZR3lTemM1TThtU1dV?oc=5",
       "source": "Google News"
     },
     {
@@ -95,8 +102,22 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "3News from 7-9A - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRHpmcV9QdHVYcVVfaFRQdmYtNEIzV01ETDB5M0JYZGM4dnFNaW95Y0tvSkpkYVpsN3hyOWt0eUNrQjBrcnpaRjQxODVVVFhSdkpCeHlPclBZdml4UzhLdzFiRU1lSDN0VzRJYi1MclRWZ1dJTFhMSTJyVVZoUGJGUWZqb0txcnYxVzVqNUJpVlBraGZZSWItNjQ5UDBlWHRk?oc=5",
+      "title": "NFIB Encouraged by Ohio\u2019s Record Business Filings - NFIB",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1BxV09TWUJfN2FObHJKSEN6WER1NVlEVkxPbE5BMDd4RVRrWjhWODMwV3ItOFdDR3lTWHA1cm9HUk9ObTZmcTJnRVBDWFZOMFFtVHN2TlQ3UDlSZDdna3c1d01qMDVpRDJza09NX21ULWFjY0FJY2pBQ3pkQUExWldjMTd0SURZOXdkeDg1cXhwcHM?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Light Snow Tonight Could Make Wednesday Morning Slick Across Southeast Ohio - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX3NwX2RhdUltYzdRdmgyekpORS00Zy1JdGFtVXVpckJEUWliXzZpMUJpNmRMYzNMY3RwZk45eWMyNUdVcF8xZGdXc2lUcHN6cWp0bGxlcnBPTUsyc0w5eXRySUFTS3lRcUc3RGlOUGVnczcwc2wwV2hpVlkyOGQ1RG5Ta3dVSlNjd1F6SlVKeXpXWFhFRkJseWtTcFQ4VFoyT3NVSVFqVnlTVXlVYnFHZ09xMU1qVFVYUkllLU1iUkZCMmVRZWtwV1BaR0pYMTR2Q0xaSzVKRQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out 'who they are' - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMG5OVFMwZ0pMQzh5UG5tTFN1cUZBaVgzMmZWTkhQbHBna2laZFN2aXZ3S3lHOVoxemd2MGszWXZYSVhNaXFjLUJkQWFLd0NHS2dvNUppNk5KY0w4ZC02NS16al9JdU5tWHE2c1pXbVVPZ1d1MTdTUWFtVEthcDNjM0lhNnNzUWJvcXJGOU9fSkFpSE1VQ3JPb21mcWM4MXp3MjFhdnZvWTQzWGfSAbABQVVfeXFMUFNwdEhCX3FJLTJlSUE1bERLMnY0dGVzVEtkZHdPMzBwQW9yLXU0VHljYTlvalloNm9IQkU5TU8xT3VpblloRmtkbGJweW1WcVMxMkNSYlhXamFleUlyRVBpMmtiVnFKZVlCY1BvSm9OTWlJUjc1MkFKcUN0Z1VtUV9tZ015NGZ4TzMwcWNLNFNuMTlGUkRqYU8xUlVNU2RfMXJtc3NkYi0zaFpxTW5VbjI?oc=5",
       "source": "Google News"
     },
     {
@@ -109,51 +130,30 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio Division of Securities official talks smartphone safety measures - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTmdjYWh5WjlGMW9qUjY0cmZKMDdNMXNmZ0VnbkVRa1FUZm9aSTA5aXktUklYTER6YkJjbWlkcE8teE9Cek1DbGZfUVJEcm9lcVV1dFFpWUJWMXJqcThZUDczR20xSi1CcFc3Rnl4Y003UjQ3VkRmTEtkeTNKT3J3dVQ4N0V0ejdQNEFSZzJzc2VwVkU4QzJtTkFSNGlUNjNQOEtTZjkxQkt5Y1hieE03M3VTaXFCcTc4ZGdKN0t6Q3M4eGZXYnY3dHMwZGkxQ0c2ZFhaLUhDX19kdW1MR2tiY2kxODlYY3Q3TjhRTlhpbUdIRFBGZ2RDYjRxeldIc3M3?oc=5",
+      "title": "People Of Hope Museum Arrives In Ohio Valley - Martins Ferry Times Leader",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjZCeEYwWFZhbElENG15WUtsejdSWDd5RXRPSWUtWEJUS2ZrdncxR19WYk1EelVwOTlSMVoyenJMT0xFbWJ3YVY4cGZDOHJLM3JpM2hKdU91cFFoQnVmZXV1eER1ZnpheXEyVkJNRWtBYWhBMjJwUUVab3psMTNFMzI1cTQtanNXeG9qYmZNMFp2OEVkc0RHb0dFV1hIZmNPZjg5OTh3?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Latest Ohio State football news confirms who the starting QB in 2027 will be for the Buckeyes - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNW9qYmswend6VlYxYlN0emxCN2E4andyeW1pWWFib2wxUm5IOXBxM3d6V2c5U1lIQURDWVk1ekR1TVhKWHNwZFhDYmxxN0JkeU5oeXdQSG5WeUFybVU0VGY4MTZBTlhSMEtPMjVqaHFBY29JZmVQeDZLajl4Tm5FYWpySUFQcE9zYW1ST0tON0kzV3gwYlF4ZTFFc0hhZw?oc=5",
+      "title": "High School Football: 4-star Trotwood recruit decommits from Ohio State - Dayton Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYUM4c1Q3VVNaMHZKSzZsWXc0cjJRc204aGNxd3RBbGJpWWlNLWhKVXc1QkxXYXF4NGN2OGl1NjlmcVB1bWNWUHlhZ25Nd2pSNHppRnRESHMzdFNsUTdfMjd5cEFSNHMyNjhDTlp2aE5rVW9POG9FTEV0NjctZzB1bEM5UWRETnhQbXQ5OWg1LWJUWlgydzdEenJycnhrclpRaXFta0ZvYVJ2bkVMV0QtaEk3Y2dnSFBxNlRDbWVKRHJlUzFpTkNuNkNVMlhSTXFlOE0tYXdLN05VWXBGdmc0Qzd3cWQ0M3hVaVFXT01HUS0?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ex-missionary from Ohio who admitted abusing 30 boys in Haiti faces sentencing in federal court - KX News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd1RCdm9qNWVVbFVEaDFRWVVXZFFEYTh3NF9sUTRUVzkxY2RFSTlGVEo2SHZzd1diSFY5enFZaW9vcmdHdW9EckVTamx4LTlyN1lHbHVQU3g2VlZFdmE3UEhLQWJTWlc5a0p3ZDhZZ2FwNW9ydk5tMXJUT3FfU1Fob3RYTmsyUm4xQ0RfS0hSMnBfMjZmSXZfVm10a0tzSkRtdEdiWW12ZUg3OHRuLUdaOEFNamp4SW4zUGpyMFhfbUMzLXR1SG1yUzlBemU3aGMzN25Kcmcza9IB3AFBVV95cUxPcjZ5STFXX1ZGajByaC1CTEFOZFYzUlNZY2N4dlc1OHlBQ3JscDFrc0JVbnhFdWtHNEJfTzlWUWloMkR0bGJVakkyUUVlZkh6WWJZUzlaVkZWeGxFM3VlM0lwWDV4bktycnQzcmprNW9pYkNMOVpVT293QUkyZWVHMnRubHA2WXZPRk9tclNoMERDWE5HV05McmMxcHd3UmdhUHE4STE0Y1RneE5ENHk2QTBRYklzdW9ZVEpnV0tXSWRoVFpiaTZ3TTlWWHBBZzBLRjF6WGROVC1JUXFn?oc=5",
+      "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP\u2019s Senate majority in final days - Durango Herald",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObWh0NzhwN2F1eWtJb0lKb0xiRmxvbXJOeUZCMzJBREZWMUVOWDIxNWNMQ2JMSU5id0hqd19NcVlEVXhnTF9ybWFEYTc1Y0RBZ3VNOFpQWENuZFFVUHJEbkM1WGZGZHE0QXNnNFg1eU1uVm4xOWJfNnRhcGRuMFZKNGRyU2I1a3BCZUFReUc5WkNJMDB0X1BWa0dWYS05V1BLSXY5cmtyVnQ0ejhhYVFyUlBzcUx6VnRtVFRGdVdpbzVadlA3a1BhQzVpQzJZVzB1cnJnX2FuQnJmbjkwUFhpSlZUNA?oc=5",
       "source": "Google News"
     },
     {
-      "category": "OHIO",
+      "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Ohio Reports First Measles Death In Decades - WBZ NewsRadio 1030",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZzV1aGtiMzV3Wl9LSVczZElNWGhWY1dkYmdUNkM4blhFbks1V0FGeUg4QW1lQjBCOTBMOVlpVEhEOXNPUzh1V2pvSUNWMVAxYWZkSFpfa0xEWTVCcEZDN2dZLTl4QUpraDNpT2pnalptZW5JNE0zeV9TeEM4YVl4ZGo1dWVXSUR0enU0OHBvMWxScjZpY0FseG04VQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio\u2019s Recovery Houses Get State Rules at Last, and Scioto County Wrote the Bill - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTDIydGtPd0RGTHRqaGhVdkhVSV93VmlrQkNQWE1reHZKcEJucWFoeVNIcDNxQlJlNkQzS19ZVUFMaG40VW01S1NCeWlENlpRVmI3YjNfRG5KTVJ2ZkRSc3lXZGlORHhTaEYzOWstREFxVVRMLUNRSXBTTXhteGJYRzRZZEEwZEg4MnNLT0t3N1pGc2dkMEhXREZVSnlteTZKQlIxY0pqUkFvRjVqZmVmT2Y3YjVSVWZoYWhKWjl0N2pXck5fbzl6RTBzdjdEajFRNnBhV2hVSlg2eUdv?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP\u2019s Senate majority in final days - San Diego Union-Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcUxQaWhza3dwdW40ajZwVFl0eFdjR1Uxa3p0eTNaRWVadUxaVVBYa3pRQ3Y0MlJFbDNqczh2NVZ3NDM2QlNtc2NKU3EtWkd1a1JQQklSLUxXT1F0TFJvZEE4T2lsRWpaWXhQem56LURadHRDdWtrNXQxRHpjZ0ZyZWtWQ2oteU5I?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Ohio reports first measles death in decades, in Wayne County - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa2VMUmtZVjFpWmZsMmdnOUVfYzFTUDVNRFJEdHRRZW40TjdmUHlNSWNqQWJTU0YtYkFEeFRYZ1dWZWRCT3N2TkJvRWFfdE9VLVh5bUxzYXBORVV6WmhRaDVWb0t3d1lydGlUd19lVmpzWFBodmZDTzg2b1VvZVgxaXN3aFFoT2dudXVabG1WRzN0TWgyQ003M2hn0gGfAUFVX3lxTE5EVFhyYzZ0Vjc2Zm9Ca21lMXdEUW1Yb3U3eWphdzM2Zk5rRmh1V1BGd3Fuek5NTl9DYldwMkZCWkJjV2dXRThqcWx2aURqQjJEbVd1TlppV2hDRHBmUG42ZHJ0Zzd5WTBvN2Q2X3pBb0EyXzJpLThQYmNveHNFNU13SUVhRzNOWUdXb21SMmNXQXo3VDA3YTFMWGFnaU9ZZw?oc=5",
-      "source": "Google News"
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
     },
     {
       "category": "WORLD",
@@ -165,29 +165,22 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
