@@ -1,88 +1,116 @@
 {
-  "updated": "2026-12-16T08:03:18.082648+00:00",
+  "updated": "2026-12-16T18:55:58.260663+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "'Some of them I do not like': Trump on G20 leaders",
-      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "DEVELOPING",
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+      "title": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r7zzyzd43o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "title": "Divisions over Ukraine overshadow Trump's G20 summit",
+      "url": "https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "title": "US soldier denies using secret information to win huge bet on Maduro operation",
+      "url": "https://www.bbc.co.uk/news/articles/crn4keqj112po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Central Ohio consulting firm adding 105 jobs in AI, data push - Columbus Business First - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTTk3YnZDS2oxeE90TF9aak5lelR6T0hkU0NneElHdURzMFFhc00wajFIc0IyWTNfNjJtOWRhV0FJYXVKa3NFZWJMR3B1SDV5amJROEh5d3BpdHdaMDZaWUlfd2FOcmRpYmc3RTdaaWtoQWhrcmpqR01sakR2ZFhnM3lHcXBjN0VscDcxMFVuMW5BX0UxdGxuby1GSVRpcFRzbVE?oc=5",
+      "priority": "DEVELOPING",
+      "title": "Ohio man wanted in fatal Short North shooting - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONUZBNG9XSXpZaTZ2WUdfMUllMjRLdlZBZ2JBZWNzbU9VaDhtOG8waGs2Q3ZGRUNwc2NBeFhMczRSMVR6RDF3c012MGJHYzVueFYtY21HYUwwM2w4LXNXQjM1Q3dQbEU1NnQwUTEzQU9hMUwwTzl2dExtNnV6c1VuSkFJX05zRDhibzIwdXpaRUNsRmVZVFBDbNIBngFBVV95cUxOYXFLc3RLRlo4TS1nMFpsMzVDS2Z0dHdoUUxRRXNBa29MTFBXeFUwQW9JYXZRLWJrYjJxSW9rTkNNeThiWGtaa3NrRU5wMTZJQTdjUTI1UnAwU183bkZyaVEybGNyTnlLWGQzWGU4aGdMVExmT3JRMzVwS1RZeV91M09oQTFlSUUzajgxMkFka3NBdmNwdFdneWlBcm9sZw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "First snow of season puts Northeast Ohio road crews to the test amid salt concerns - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQdVJGQnFXQW5LOXloQjJscWZ4SE0zY3A3akpuWE5LTkptZGQ1VDlkazRfd1pEN19ab1MyOHoyeHItRUxWS0JiZjJBQm83WTB2SUE2ZVpEZnBNZGJFeFhPcW9fZ09OMENad0h3VEg1NU95YWRFcGVGaEs3dVl2T1NPa3JOSm5raXAyNHZjUTRDYzU5Y0psaWRBMEQ1SUc2cXlsa0ZEUTVJTUxVT3JJUmNyb0JGXzZaNGNrbmIzcXdTbUdvTUxDV1pFSlJtVTl1QUFIaVlWRllzc0x1U0hyWEc1c0pHaWVsQi1aY1Qwdmg5NzBJaXp4OVF2d3IzbTdlQzdxZm5acWF5OEV2bGxIZ3dVazJhdVhHanc?oc=5",
+      "title": "11 bills that could be voted on today: Ohio lame duck session update - Dayton Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTVYwakRsaks0UGxsdnF3VmZZSG9QVlBlYTllbGlCcm9nVXYxQ3Y2dmJ1TWxCTHZlYTFsaDNCcEtQQUkydHJZbVZrLWVNNmFKZDlhdS0wZVFxaTNyZlYwdXg5M1VGX0Vna1ZfOU5CV0hMN1hkaHJyaTBKVlRBMHU3SnpaTFk5d0dwS2JEQ19id1drUXRjMFZfSzJidmxpMGRrb3ZpQS0zdUJHZkJ3aS1keXhhUzQwQ3B2aU8xRVpxNmhnOXRZbFVySnhTOHZ3T0JyUjdKTEt2WjJtdUZXUFVXMDR4Tmx6cVlITm5N?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Ohio secretary of state demands local election board resign after missing votes in legislative race - SFGATE",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWp2Nk1hZk9iSHV2VVBCX01lVGVyMThFZHBnbkhPdGsxSF85Q1poOUdzbmU1Q3BjMzVyTEpNNmJJZjVsRWZzS2JYemw5bXJSWU5GTWR0NTViSEp1UmRsc2FSc3NCQkFYRGUxNTZ0Q1BkWm9KUXo1cllrQ3ZkSHZOakhuc0VCSnNnZ0dPX3U2bmd3aWFmSWJBb2xUMTRqaFFzVFlTNE8xcw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "National Center for Choreography\u2013Akron to Hold Open Call for Northeast Ohio Choreographers for Small Moves, Big Picture - BroadwayWorld",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMU5ZQUxUWWxqUFc5eVpWVms2UU9FUFhISllTQlBmblM3YnBlWXR6X1RVbnRDcGdRWkRDbE1xZnB6QXlnLWJOdHhqWVpvTXo0MzctYjIweWNOZkV5YUNyd3ZEMWZiNHZDcnViYTZTUDU3R1dZejBnckRYUWppR1otamhybm52Q2ZwV04yU3Y0UmJNU0NERUkxeGszRHpZcDZ1QjFKQUk3dnpmZkxYaVRCbG1LTXl4NXlUNjluejZfMmZ3ZE4xSlRUbzRRTDl2OENudURaam1VS2hRd0pLbnppcmx5b3BXb2JEVzJzSy1YeXdyN3duUGJCY3lTQW8tTHRUY3RsVA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "RECAP | Northeast Ohio's first snowfall of the season: Road conditions, traffic impacts and more - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNXzNidk4yeWJib0g1LXRnbVZfQWxfZlRsU2k1Ykd3czU5ZkwtbTRaTFJyQ0Roa29wLXVYUVk1dldDWjBUQnBUejBvS1IxVEk0Wkp6S3BfY0x1MXY4UzRWSGd3M0JRbC1QaS11QnZXYXBCbTljUXpBY0gycVVNdkJqWi1nbzItZlBoNmJSdzNadkJ3RGhDNVhIVmlpbmdiUHJfRDdscXF3NnFBS2wxX2U2TjNkVG1ja1JOY01uVW5iUzNsX1dxSVF4TmlPWFFLeHd2YS1QbFlETWdqNmdTZlJ2bWJTVng1czlGLThPU2MxS3Rjem1PdVN6OVFyMHdCaXZnNldR?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio secretary of state demands Lucas County elections board resign after election failures - wtol.com",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSjdOUGdxZER2SXdBVmVjS3pWVk9mS0xZazl0MmpPLTZ1c1h4YmpGSXRfdU52c2IzSURHcGFhV2xiSHlGWEQtaGxlWFVpb0U0NlIyYUZnWW1lekhmYXk0MnRiTHNQX0NNa01ERDN1ZUxuaGI3eGNYal9ESFFmTXJBSldRVVRid21aajVZdjRIemsxZ1VGcmZ0cXRXcmxTRWczY001dEM3SlZ6ZDhFSTB0SlFLNS1nZkY2S2lxYlA4ZmhnNDJ5T0RzX29OdUJYYmpsTTZsRGJNNW52dllaMUxJRUQxVFRsbl9oMVUzOExfZFd3aVRkT2RVbDlMaHVuNmRfemc?oc=5",
       "source": "Google News"
     },
     {
@@ -95,92 +123,64 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio Reports First Measles Death in Decades as US Cases Top 7,800 - Contagion Live",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXRFUGVnZXBXXzlJWjRwM2xubU1tUGxUOGt2OU9MUmxTcGtsMjhYWGFwWHFwd05jc2pYWG9tdXd1REcwdVh1SmI3V0Z4YWtOUjJwN0diOXhsckRhRXJzMTd2OUwtVmhqeGlFWllMc3RHYk5aWl80ejNXOVZjZGZWU2NWa3ZhRzFvZlRvM1FJT25LZ0tVVWxqRHRvbTY3Q1ZJT1E?oc=5",
+      "title": "AI is speeding up cyberattacks: What it means for Ohio - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNEZDT05iVVRrcDFGMEt1ZWRBbnlwd0E3ZVdyU01CYzNEb0dGd1VhQ2c4VWJxNGdPRVljZ2NIN3UtU3hVRG16dVIyRjBXVEhucDV2Rlc3bUZxMmQzU3QxaXVETDBxMW5ESUhuNWhiSk1iYUd0Ny0yS1UzYmdnRWVNRjhtYl9SSndBLUgxNy1rX1ZRWEEtVjU3aTBuUktQbVFWNWxB0gGoAUFVX3lxTFBzZzZIOU0tWXpWdXpSR05IdzdkTlFPcEdSQWktZWl1T1FHTGN1aHhaTW1NT29DNDRtTV9rZ085SWpkWGdBbVR6eXFmZk1KczlnV1VWUW5CNVNPczhuRHJpaEwwUmFVSEQ1ckpKM3hldko5X2xKUjl2WVlIY2tTckNjRTV0VWxZekVKSUpBM25WeXVDOVRIbDNBOW5yNzAwYWtqVldjOUUzQw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "NFIB Encouraged by Ohio\u2019s Record Business Filings - NFIB",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1BxV09TWUJfN2FObHJKSEN6WER1NVlEVkxPbE5BMDd4RVRrWjhWODMwV3ItOFdDR3lTWHA1cm9HUk9ObTZmcTJnRVBDWFZOMFFtVHN2TlQ3UDlSZDdna3c1d01qMDVpRDJza09NX21ULWFjY0FJY2pBQ3pkQUExWldjMTd0SURZOXdkeDg1cXhwcHM?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Light Snow Tonight Could Make Wednesday Morning Slick Across Southeast Ohio - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX3NwX2RhdUltYzdRdmgyekpORS00Zy1JdGFtVXVpckJEUWliXzZpMUJpNmRMYzNMY3RwZk45eWMyNUdVcF8xZGdXc2lUcHN6cWp0bGxlcnBPTUsyc0w5eXRySUFTS3lRcUc3RGlOUGVnczcwc2wwV2hpVlkyOGQ1RG5Ta3dVSlNjd1F6SlVKeXpXWFhFRkJseWtTcFQ4VFoyT3NVSVFqVnlTVXlVYnFHZ09xMU1qVFVYUkllLU1iUkZCMmVRZWtwV1BaR0pYMTR2Q0xaSzVKRQ?oc=5",
+      "title": "BGSU professor discusses Sen. Brown swearing in, breaks down Ohio legislation signed into law - 10tv.com",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUS1ZZk1qWGVpdWFfblNMcFlwTFN0OUthODRXaXhPV3FkRS1oQmxFNm82b3NtZFRaRVZCa3p3QmpDTy0ybVZpZHB5cWFoZzZSVjZpdXBVV3FJaE9LVW1OT2ZoazJEYy16UmwzMXlMUmo2NTVILXJUb3ZQYkU1MV9FUjBzeGY1RVFkZTlJaTI4bURZRmJac2RWaXNaa3d2eVphcmRxVGxwTjVKZjVucWEzNzdiUWNwRlZoRHZjWXNtN1ZzSEJOR0xXVHg3N1lGVUg2SU9ubGFwSWhHSnktZjBpS1NDUmVCT1BGMjktVlozTmRTYmtWbVFxa194NkhpaWM?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out 'who they are' - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMG5OVFMwZ0pMQzh5UG5tTFN1cUZBaVgzMmZWTkhQbHBna2laZFN2aXZ3S3lHOVoxemd2MGszWXZYSVhNaXFjLUJkQWFLd0NHS2dvNUppNk5KY0w4ZC02NS16al9JdU5tWHE2c1pXbVVPZ1d1MTdTUWFtVEthcDNjM0lhNnNzUWJvcXJGOU9fSkFpSE1VQ3JPb21mcWM4MXp3MjFhdnZvWTQzWGfSAbABQVVfeXFMUFNwdEhCX3FJLTJlSUE1bERLMnY0dGVzVEtkZHdPMzBwQW9yLXU0VHljYTlvalloNm9IQkU5TU8xT3VpblloRmtkbGJweW1WcVMxMkNSYlhXamFleUlyRVBpMmtiVnFKZVlCY1BvSm9OTWlJUjc1MkFKcUN0Z1VtUV9tZ015NGZ4TzMwcWNLNFNuMTlGUkRqYU8xUlVNU2RfMXJtc3NkYi0zaFpxTW5VbjI?oc=5",
+      "title": "Ohio secretary of state demands local election board resign after missing votes in legislative race - WV News",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRkdsbVVpeElTNEZsLUN5VXB6bnNHc1Y5bFp3VEVNd0NmRDlSdUFZaXQ0bjMyNks3TFVnZEQtb1QyMWtLamdlbGQyb0FwQ0c2UzVCRFIyRmZ1d216NW5Qb1Z3Y0pqbjJtNDZHdzBnNENtUmRMU0ZmVDVBUXVPM0ZjTkswZVpxZDN3Vm4wa1FrNU1Fc0F5RHN5cDlQb2N6SlloZzhJSDRyMGZyUFg3ZWZFMDRGTGpHbHlyX3hRX0JvaFNQT09NcHkxS1R6MHBZS2FzWG53Yk9EWVI4OFNoNjVEYzFPeXZpMzFPS1hrdEhnVXd0R1RvaWVNM284dUVPVnBlR1JPaTJfdGFObnh2M2t2Q1ZB?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "LIST | County snow emergencies in northwest Ohio - wtol.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbGQyQ0N2bEhkM2RyaEZqaE1HdjYxUHk3dlU5RnlZeG94LTR4cFV6dTZJV1FfNENETW1lMVc3eWJSUktVYmtGdzBReFZfX1dkelVWMllUdlNTVjgwQ3JmX21GMVN4U2czX0ZoMzN2NEVhSzRJaWZhNkZIVHBYdkNXRndWcjNPR2hmNG9hbEZEalRNbzVvUzNCS2lObm4xWmZfd2M4azFTWnNoaDFLbFhPZThrVXYtd0RCRnp3cjVwRzNJUjNMdW5JZ3Q1RXBKQzQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "People Of Hope Museum Arrives In Ohio Valley - Martins Ferry Times Leader",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjZCeEYwWFZhbElENG15WUtsejdSWDd5RXRPSWUtWEJUS2ZrdncxR19WYk1EelVwOTlSMVoyenJMT0xFbWJ3YVY4cGZDOHJLM3JpM2hKdU91cFFoQnVmZXV1eER1ZnpheXEyVkJNRWtBYWhBMjJwUUVab3psMTNFMzI1cTQtanNXeG9qYmZNMFp2OEVkc0RHb0dFV1hIZmNPZjg5OTh3?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "High School Football: 4-star Trotwood recruit decommits from Ohio State - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYUM4c1Q3VVNaMHZKSzZsWXc0cjJRc204aGNxd3RBbGJpWWlNLWhKVXc1QkxXYXF4NGN2OGl1NjlmcVB1bWNWUHlhZ25Nd2pSNHppRnRESHMzdFNsUTdfMjd5cEFSNHMyNjhDTlp2aE5rVW9POG9FTEV0NjctZzB1bEM5UWRETnhQbXQ5OWg1LWJUWlgydzdEenJycnhrclpRaXFta0ZvYVJ2bkVMV0QtaEk3Y2dnSFBxNlRDbWVKRHJlUzFpTkNuNkNVMlhSTXFlOE0tYXdLN05VWXBGdmc0Qzd3cWQ0M3hVaVFXT01HUS0?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP\u2019s Senate majority in final days - Durango Herald",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObWh0NzhwN2F1eWtJb0lKb0xiRmxvbXJOeUZCMzJBREZWMUVOWDIxNWNMQ2JMSU5id0hqd19NcVlEVXhnTF9ybWFEYTc1Y0RBZ3VNOFpQWENuZFFVUHJEbkM1WGZGZHE0QXNnNFg1eU1uVm4xOWJfNnRhcGRuMFZKNGRyU2I1a3BCZUFReUc5WkNJMDB0X1BWa0dWYS05V1BLSXY5cmtyVnQ0ejhhYVFyUlBzcUx6VnRtVFRGdVdpbzVadlA3a1BhQzVpQzJZVzB1cnJnX2FuQnJmbjkwUFhpSlZUNA?oc=5",
+      "title": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out 'who they are' - The Killeen Daily Herald",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMEZQOWU2UTRHWURqd05nTDZWQ09wZERWMTNRVjRPLXZFb2FPclB6ZUIxckEwUlU0WjBzb1dpUWRXbXk5M3luZWptRVdNdWJJTXU5OFRBN1NyNHpLTk14aXlCcnNXcWNMU2YtUUF4OHJUX2pza05CU050NzZkRHY4UFJkbU02ZUUtUmlxZ1ZhMjdHYTVnZTdkRTV6ZVhIM0xldURtUWd0ZHlpT2FFMTFHekVWNTZpVW1BQ0RtNkVINW4tOXMtMXVTSHZ6YXZpUURKU3NKbUxVYTR1Sms5SktwYjFqRkRtdkdUUjV0QlBYeEtITDFrQUs3UzdLc0wxWnNtUWRCaGZqNXo?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "DEVELOPING",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
