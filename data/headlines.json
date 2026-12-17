@@ -1,39 +1,53 @@
 {
-  "updated": "2026-12-16T18:55:58.260663+00:00",
+  "updated": "2026-12-17T00:56:04.046015+00:00",
   "headlines": [
     {
       "category": "US",
-      "priority": "GENERAL",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
       "priority": "DEVELOPING",
-      "title": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
-      "url": "https://www.bbc.co.uk/news/articles/cw8r7zzyzd43o?at_medium=RSS&at_campaign=rss",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Meta launches changes for teens in US following $18bn settlement",
-      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Rapper Doechii responds to Gotye's lawsuit over Anxiety sample",
+      "url": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -46,30 +60,30 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Divisions over Ukraine overshadow Trump's G20 summit",
-      "url": "https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&at_campaign=rss",
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
-      "priority": "GENERAL",
-      "title": "US soldier denies using secret information to win huge bet on Maduro operation",
-      "url": "https://www.bbc.co.uk/news/articles/crn4keqj112po?at_medium=RSS&at_campaign=rss",
+      "priority": "DEVELOPING",
+      "title": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r7zzyzd43o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "category": "US",
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
+      "title": "Columbus police academy recruit terminated following felony arrest - WSYX",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWtBMUtuQjVBajF3T002VlpxTHpLREw4SnZEekJuckR4dlRKc3NIWVBuYmxVaUE2aXlDMnBJVldzTmZCbHdwS2Y3RTFNbGs2TklsVXViVnZWZUQ2amZPTzBNemlDWFlFWjEtSElETlpYcnp5SEo5WnhsQWs2dVlqYWxfSWZxSkxZRmhnVVB0Yng0U2lxc0otSUxaZTlUX3I2Q3dLMVYyS2tFblR4dWZKMHNQbDNYVnQySkxyWFhBZnRUUGpMNjFiQTZWODl6c3lZTTVfczNDNXkybTJI?oc=5",
+      "source": "Google News"
     },
     {
-      "category": "US",
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
+      "title": "Built on relationships: How Danis Construction is driving 180% growth in Central Ohio - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVU02NndxZEVpVHdjbTNwa243dmRVY29sZjF6TVJ5aHltZWRIeHR4cUNJYmxyV2xZMzZfVUQ3c1FwQzVDM0c4aFh6cTZuUS10aDZPZ2JYX0VlYmNKRWtMMHBUWlZ2YzY4V3V3VGRaTkJNNHRXX1A3WmhoZGZTSk01eXg2aGw1bGxiVjI5ZkJFMGQ4SjhoZWVvNGFrNExCYkhwb0tiNjRZZnI?oc=5",
+      "source": "Google News"
     },
     {
       "category": "OHIO",
@@ -80,73 +94,80 @@
     },
     {
       "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Search for gunmen continues after 12 wounded at outdoor Ohio festival - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHZHRU1EN2pqSkFqTHV2SEdyc3BrYXBSOTg2SmwzZ05rWkRhU00yaUNySjlPQjFWSms3eEFHbXZ4aWxDOVZHTElaTDlNVzZCWjFpczNyQjRCUjZIYWF6UW9mbVBSdE5BUUNieWJyZGVtbVlHOWdJcE9BTjJHQ2x5ODhGR3VJOEN6YW1qalB0WU5lekM2ZGfSAZsBQVVfeXFMTmJUbEZ1Q2szeXBOTnFvYnJoS1ZrTXdVSHhjblcxSVZZdjRrYm1uVGlNR2pmcWtuUUxneWtlbkhDZ0ZudzNHR2ZpRDB5WW9TQlhRamJlaTJTV1JIZjUwcVVKM2pzLU80VXI1NkQzVmlkZ0pwYXdPLXBnSDFyNk55QWd4dURELWRPX2VWbktUa2JLQVBBSVdBOXdIYjA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "11 bills that could be voted on today: Ohio lame duck session update - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTVYwakRsaks0UGxsdnF3VmZZSG9QVlBlYTllbGlCcm9nVXYxQ3Y2dmJ1TWxCTHZlYTFsaDNCcEtQQUkydHJZbVZrLWVNNmFKZDlhdS0wZVFxaTNyZlYwdXg5M1VGX0Vna1ZfOU5CV0hMN1hkaHJyaTBKVlRBMHU3SnpaTFk5d0dwS2JEQ19id1drUXRjMFZfSzJidmxpMGRrb3ZpQS0zdUJHZkJ3aS1keXhhUzQwQ3B2aU8xRVpxNmhnOXRZbFVySnhTOHZ3T0JyUjdKTEt2WjJtdUZXUFVXMDR4Tmx6cVlITm5N?oc=5",
+      "title": "\u2018A mess\u2019: Ohio data center regulation bill sputtering?: Ohio lame duck session update - Springfield News-Sun",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYjFTRXMzVWdyOGE0R1pBbFRhVGNTX1RxV1Bzb3owbFRwTWJvMXBkQVExXzVmYUljZmpYUjlaSGFxeU80MXM5V3hmWkpWbkxJbVJwUW5SRGc1WDJVdXc0ai1iT2JDa0JZM1ZpRGdiUU8xNE9oQzdoNUFxWWVFU2hZVEYwazVaeUgtRUVHOUFVX2IwRWRIRFBmZktlem5jMzQyaDR4NTFDaFJhN1JodXVta213aDV3NmljWktsVmdrenE3amlWUFR4d1BPZFF4X3RiWDlEQm9ZYUYyV04wTmduXzU3Zml1bVhmcVk3RjY0WnBRS2lmb2dxOFl5T3ctYkJK?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "3News at 6:30P - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSHBGc1F0aVFUNUM1WWcyMHc5Sl9UR2FXYThNc3VyUG9vT3B6UDB3SVFPcTFOUm0xOHM3dk52c0hyRkN5RlNGelZxVThSV1hqRW9hSTVHaUM2bGxUZ1gzS3dnSHc0SzdlZG0wYnNtUkgycW5hRXRwRndNbGRlUnFrcTBOR0x1XzRLbG1aR0hRd0VOc2FIWjNPSlU5ZTk5Zw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Ohio secretary of state demands local election board resign after missing votes in legislative race - SFGATE",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWp2Nk1hZk9iSHV2VVBCX01lVGVyMThFZHBnbkhPdGsxSF85Q1poOUdzbmU1Q3BjMzVyTEpNNmJJZjVsRWZzS2JYemw5bXJSWU5GTWR0NTViSEp1UmRsc2FSc3NCQkFYRGUxNTZ0Q1BkWm9KUXo1cllrQ3ZkSHZOakhuc0VCSnNnZ0dPX3U2bmd3aWFmSWJBb2xUMTRqaFFzVFlTNE8xcw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "National Center for Choreography\u2013Akron to Hold Open Call for Northeast Ohio Choreographers for Small Moves, Big Picture - BroadwayWorld",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMU5ZQUxUWWxqUFc5eVpWVms2UU9FUFhISllTQlBmblM3YnBlWXR6X1RVbnRDcGdRWkRDbE1xZnB6QXlnLWJOdHhqWVpvTXo0MzctYjIweWNOZkV5YUNyd3ZEMWZiNHZDcnViYTZTUDU3R1dZejBnckRYUWppR1otamhybm52Q2ZwV04yU3Y0UmJNU0NERUkxeGszRHpZcDZ1QjFKQUk3dnpmZkxYaVRCbG1LTXl4NXlUNjluejZfMmZ3ZE4xSlRUbzRRTDl2OENudURaam1VS2hRd0pLbnppcmx5b3BXb2JEVzJzSy1YeXdyN3duUGJCY3lTQW8tTHRUY3RsVA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "RECAP | Northeast Ohio's first snowfall of the season: Road conditions, traffic impacts and more - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNXzNidk4yeWJib0g1LXRnbVZfQWxfZlRsU2k1Ykd3czU5ZkwtbTRaTFJyQ0Roa29wLXVYUVk1dldDWjBUQnBUejBvS1IxVEk0Wkp6S3BfY0x1MXY4UzRWSGd3M0JRbC1QaS11QnZXYXBCbTljUXpBY0gycVVNdkJqWi1nbzItZlBoNmJSdzNadkJ3RGhDNVhIVmlpbmdiUHJfRDdscXF3NnFBS2wxX2U2TjNkVG1ja1JOY01uVW5iUzNsX1dxSVF4TmlPWFFLeHd2YS1QbFlETWdqNmdTZlJ2bWJTVng1czlGLThPU2MxS3Rjem1PdVN6OVFyMHdCaXZnNldR?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio secretary of state demands Lucas County elections board resign after election failures - wtol.com",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSjdOUGdxZER2SXdBVmVjS3pWVk9mS0xZazl0MmpPLTZ1c1h4YmpGSXRfdU52c2IzSURHcGFhV2xiSHlGWEQtaGxlWFVpb0U0NlIyYUZnWW1lekhmYXk0MnRiTHNQX0NNa01ERDN1ZUxuaGI3eGNYal9ESFFmTXJBSldRVVRid21aajVZdjRIemsxZ1VGcmZ0cXRXcmxTRWczY001dEM3SlZ6ZDhFSTB0SlFLNS1nZkY2S2lxYlA4ZmhnNDJ5T0RzX29OdUJYYmpsTTZsRGJNNW52dllaMUxJRUQxVFRsbl9oMVUzOExfZFd3aVRkT2RVbDlMaHVuNmRfemc?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio's HB 249 could affect drag entertainment - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQk5vU0hibDdPRTZ5dWwtS0xXanBGQmNCNFg0eDc3WU1GRTFPdjBEQ1pNQkdhSkozYm0xYjdOWjlNeXhFUFBwY3dNcGk1NnJpTXFmR291TVBEeklwZzVxMGUzRThKd3JLUkJFOEMzUHRDWkJoS01ab0xSVVFnS1NTckRIWkhGZkdIVG9TQVpfQnBlY29ZR3lTemM1TThtU1dV?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "AI is speeding up cyberattacks: What it means for Ohio - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNEZDT05iVVRrcDFGMEt1ZWRBbnlwd0E3ZVdyU01CYzNEb0dGd1VhQ2c4VWJxNGdPRVljZ2NIN3UtU3hVRG16dVIyRjBXVEhucDV2Rlc3bUZxMmQzU3QxaXVETDBxMW5ESUhuNWhiSk1iYUd0Ny0yS1UzYmdnRWVNRjhtYl9SSndBLUgxNy1rX1ZRWEEtVjU3aTBuUktQbVFWNWxB0gGoAUFVX3lxTFBzZzZIOU0tWXpWdXpSR05IdzdkTlFPcEdSQWktZWl1T1FHTGN1aHhaTW1NT29DNDRtTV9rZ085SWpkWGdBbVR6eXFmZk1KczlnV1VWUW5CNVNPczhuRHJpaEwwUmFVSEQ1ckpKM3hldko5X2xKUjl2WVlIY2tTckNjRTV0VWxZekVKSUpBM25WeXVDOVRIbDNBOW5yNzAwYWtqVldjOUUzQw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "BGSU professor discusses Sen. Brown swearing in, breaks down Ohio legislation signed into law - 10tv.com",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUS1ZZk1qWGVpdWFfblNMcFlwTFN0OUthODRXaXhPV3FkRS1oQmxFNm82b3NtZFRaRVZCa3p3QmpDTy0ybVZpZHB5cWFoZzZSVjZpdXBVV3FJaE9LVW1OT2ZoazJEYy16UmwzMXlMUmo2NTVILXJUb3ZQYkU1MV9FUjBzeGY1RVFkZTlJaTI4bURZRmJac2RWaXNaa3d2eVphcmRxVGxwTjVKZjVucWEzNzdiUWNwRlZoRHZjWXNtN1ZzSEJOR0xXVHg3N1lGVUg2SU9ubGFwSWhHSnktZjBpS1NDUmVCT1BGMjktVlozTmRTYmtWbVFxa194NkhpaWM?oc=5",
+      "title": "Ohio lawmaker calls for more domestic violence shelter funding after News 5 investigation - News 5 Cleveland WEWS",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV290ejJhN0RERTFFOGVYU055T3B3UzNacDRxRG92QnRWWkxSYjR5YjBBTnBySmhBQnp5OHo2U0JUcno0ZU93LXI4dlo1SW95bXdHdzYyWHlZLURLcDl0RDRBd3NPMDJaOGplMDhvR21FdXEyMk56SFFZN01IZUdNVkJwX0lMXzdMb3M5dE8tS0hlaWQ3ajFsdkwxd3FCM0pCYU9Qb3lka25RdGlrOEVZUHlGTUl6V0VrU3ZZNlhQQ3hEaGhIS0swa0Nka29tVTBUa1RTd3NWVmxnaW9Da2UtZWJpUmphQQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Ohio secretary of state demands local election board resign after missing votes in legislative race - WV News",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRkdsbVVpeElTNEZsLUN5VXB6bnNHc1Y5bFp3VEVNd0NmRDlSdUFZaXQ0bjMyNks3TFVnZEQtb1QyMWtLamdlbGQyb0FwQ0c2UzVCRFIyRmZ1d216NW5Qb1Z3Y0pqbjJtNDZHdzBnNENtUmRMU0ZmVDVBUXVPM0ZjTkswZVpxZDN3Vm4wa1FrNU1Fc0F5RHN5cDlQb2N6SlloZzhJSDRyMGZyUFg3ZWZFMDRGTGpHbHlyX3hRX0JvaFNQT09NcHkxS1R6MHBZS2FzWG53Yk9EWVI4OFNoNjVEYzFPeXZpMzFPS1hrdEhnVXd0R1RvaWVNM284dUVPVnBlR1JPaTJfdGFObnh2M2t2Q1ZB?oc=5",
+      "title": "Ohio secretary of state demands local election board resign after missing votes in legislative race - Hartford Courant",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZUkdSX0xvUWRaU3RseHNZSlBkUFY4TjFHbDdaeEZGUVVHUks3RUh4M3c1MXZiQ3NhRGx4WEVELTl1dG5vRV9XQThaTC1rbmxOd3hGY0RiXzRna1loUTNUSHRGblRUeURPUWNIUEp5NzlvZHQ5X0dtak5mUkh6dw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out 'who they are' - The Killeen Daily Herald",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMEZQOWU2UTRHWURqd05nTDZWQ09wZERWMTNRVjRPLXZFb2FPclB6ZUIxckEwUlU0WjBzb1dpUWRXbXk5M3luZWptRVdNdWJJTXU5OFRBN1NyNHpLTk14aXlCcnNXcWNMU2YtUUF4OHJUX2pza05CU050NzZkRHY4UFJkbU02ZUUtUmlxZ1ZhMjdHYTVnZTdkRTV6ZVhIM0xldURtUWd0ZHlpT2FFMTFHekVWNTZpVW1BQ0RtNkVINW4tOXMtMXVTSHZ6YXZpUURKU3NKbUxVYTR1Sms5SktwYjFqRkRtdkdUUjV0QlBYeEtITDFrQUs3UzdLc0wxWnNtUWRCaGZqNXo?oc=5",
+      "title": "Sen. Sherrod Brown wins Senate Ag Chair election - Ohio's Country Journal",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FX0d4dURHTlg5V3NjakxGSXRQcWdJdVp1ZVJTOFNqWkp2RXM3Q29yLXY3bmRTLXU2Q0lTblp6ak12NG01Wk5wWUtvMFZFRDRaclJnaVl2YjEyX29Ya3UwcExnWE0xM01ZYlIzOVJKOVdfUVhxelVCX1hxZTc?oc=5",
       "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Wooster City Schools modular project on schedule and under budget - Your Ohio News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1Y2UlJhcFR0cVN6WEFVTkxoYVg3YUcxNFNsWlh1U09WOU11Z1NQYlhLR2N1WnFDd3lldWxSeE4ySVB3U1lDNHp2QW5sUGU0aVZkeVN3THNwaENxYXBoNWQ3OW1CbnBxeWJKSWwyUDFhVFRMZ3VBeHRoOUpLa2dnOVI4ZlBIaXlfMUN1NW1hcV9aWTgwX2N2Zk9wbUlWM1dCVEp0YklmSUJlRzVtMHVZRGxlQWJodw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio's Aspen's Law moves closer to passage, bringing tougher penalties for reckless school zone driving - WCPO 9 News",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVExWcnYyRWNuaXVEZW5VQjNRRndyaHNYYkRBTkxlRHZaNEFtSzBxaXU1bGNWN2lWUjlQZ2dwZWZhdTIwVjExdV9zckQ2SmdaQnM2WVB4YTh4UzlXcGN6Q1liVV9nU01jZlg1Zm5OZjhjd0JiVXQ1ajJKNndKTFpjeW14dGNHY0tWNURLcjVjTHBsQ1NMblpNZ1I3bHFQTlUwTlhCM180aU4tdzBLN244d2NWXzZ3Tnpxb0FJTE9jaGx6ZXhWMXUwZXczaGNFY1pxM2g1T3NuZGFFSUE?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio Gov. Mike DeWine signs Ten Commandments bill, vetoes bill that would have changed AG's duties - Ohio Capital Journal",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdjl4cHBWV2lUclh0eTdvOXRaVFJnMFJoSHdYemFpZWNMWkh4eFlJbE1DRE5icFVsNlUzQXpCeXRiemcxbnNEQmxPUmw4SEpxb3d5N2E0ZFV0YmRHeEdYdF8wTlZha0xvczV1T3FBdnVtMzJvRDhwRDFpVUlWNERHWmlJZHhXaXpFUkFzdUpTb2VvSnBaRVk3UlRkVHZ4UDc0a3JNN3haZXJ3clU4SUNfWUVjM25IWGhsV0pwVHBqN0lucWU3eS1vX0dzaUR0b3ZkQ0p3?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Ohio Woman Once Charged Over Fetus Disposal Loses Most of Suit - Bloomberg Law News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19lR0I5TzhGd3RxenhQTHNjY280bXFIM2o5NlRVUXpDWmNtREJULU1Vb1BVV0taVl9kQWMybXI4R1BFZTdRVGoyWWlSczN4X2xsRjJUY3EtTlptYzBrX1RZQS1Pd0hyUG0tOW40Zi0ySGg1Y3A3d2xkVExNdXRZYzk1NVRQTVpwWjJqRXAwcm1IT0U5Q1liZk9QbElOcm5pamthMVRfSEJ3NFBOME5vbU9WYWs?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
     },
     {
       "category": "WORLD",
@@ -158,22 +179,8 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
       "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
       "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "DEVELOPING",
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -181,6 +188,13 @@
       "priority": "GENERAL",
       "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
       "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "DEVELOPING",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
