@@ -1,39 +1,46 @@
 {
-  "updated": "2026-12-17T14:25:55.996778+00:00",
+  "updated": "2026-12-17T19:44:17.879460+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "title": "Here's what's next for Trump after the House overrides his Epstein veto",
+      "url": "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "title": "US population grows at lowest rate since records began, as more people leave than enter",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
       "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -65,11 +72,25 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
+      "title": "Columbus schools approve closures, budget cuts - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdXpCeVZTaGFOLWJaOUJZSGZaVTNQazBOcnZOdmsxQkRCeGdqdDBCeHNFbHRMQTl5U0RfY0F5clc0T2xVSE5GdFJOSWdZSXFRNEhfdHZ3WTlVanJPeDhMek5kNUhNQ3Q5akdqU0xfMGZDbDdKMWtubXQ2a0Zod0VuamFIUVQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Path Robotics to invest $150M, add 750 Columbus-area jobs - Ohio Tech News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeW9fM3UzWTMzVngwZENMNVN2WjZEWkFTM3BWcm1VaVZydmxUN3JlWm5fb0c0VmVBSHZqRFB4YUV0OGlWaTRxZFl5Z0prWkV5RXdXRUQydjVtN3dxN3JTUHpDZTBGX204M3AzZHZmb3VfUHVNM3VJS1FCeVhxS2tvYTRPdnIycmFMT2NVcnF3?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Emergency power outage affects delivery from Columbus USPS Processing and Distribution Center - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcFFYZ1N3bFVxOTdZLWFPZmxRTUFQM1NNS0hLVDFZWF9CNzJrNHNCT01WV2FPYzc3N0NTWDZBQXpHTFMtR3p1Y0Ruc3NOdVEwU3ZfX2xTMVVJXzdzUFpTajI0Z0lsMm1mM1VDZnVIQXdkSDFyY0Ftc0pZUU9qa0x5WEltOEZnZ283eE5MZXhIenlkaHRpbW9WWVVTY1BDU2FXVjBXNTRraDV1bUVkbjBqdkR2cW1aNFFXdW5DTmo5LXZpNW1fZFJ1aGtqVkQ2clF5WnB2cjZnbGloeF8wUDBaZFBBdFhuOWk5eXkzVg?oc=5",
+      "source": "Google News"
     },
     {
       "category": "OHIO",
@@ -80,23 +101,23 @@
     },
     {
       "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Steven Brickner Obituary (1949 - 2026) - Columbus Grove, OH - The Lima News - Legacy | Obituary",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMTEtWlNQc1gyLVoycDd2MXhFWE9FZ0VJYzhjN1EwYmg3VXFhbGVNNU4xcTBUUlNnc25HckRvQ2ZRQVl5YXh2czkxVC03VXEwY25yY2ZzMF9Sa0FabXJuZjVfTzlIMS1Lak1hRFV4amVGZTh4ZmNkajRWTGNDWWNTLWswdzQzYlFaQUdXTHpSRFg?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "\"Quick-Take\" eminent domain provisions defeated in Lame Duck session - Ohio's Country Journal",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHMta1JqUzBMQUw0SlZlTmQ2eVpQMTlmWnFydE8yaXZsei1jSW9YVTVSX1lBT05LQktVZUJoWVpQR2pySHlMeVU4ZGRzUjhMaGRNaVlpNE1iMDFQVEtfbmdMSWsxYldvdVFSV1RfbXlyMDRKTkpfVmt4LWZsTjJRWUlka1lQck9kSWVqVlhibndJbUc0Vmc?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Search for gunmen continues after 12 wounded at outdoor Ohio festival - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHZHRU1EN2pqSkFqTHV2SEdyc3BrYXBSOTg2SmwzZ05rWkRhU00yaUNySjlPQjFWSms3eEFHbXZ4aWxDOVZHTElaTDlNVzZCWjFpczNyQjRCUjZIYWF6UW9mbVBSdE5BUUNieWJyZGVtbVlHOWdJcE9BTjJHQ2x5ODhGR3VJOEN6YW1qalB0WU5lekM2ZGfSAZsBQVVfeXFMTmJUbEZ1Q2szeXBOTnFvYnJoS1ZrTXdVSHhjblcxSVZZdjRrYm1uVGlNR2pmcWtuUUxneWtlbkhDZ0ZudzNHR2ZpRDB5WW9TQlhRamJlaTJTV1JIZjUwcVVKM2pzLU80VXI1NkQzVmlkZ0pwYXdPLXBnSDFyNk55QWd4dURELWRPX2VWbktUa2JLQVBBSVdBOXdIYjA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Cold, Frosty Start in Ohio Gives Way to Rain and Snow Later Thursday - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVWtrWmRmb09IRmluVXd5dHRWc05JYW5xMnpmem9vMzZMcVdkckh2YzBfdVNvU0xteGpzRGptQi1mX0hkb05uZlRGMmdQSXVRdDdNSTlnYWtGNnN5TGN5Z1lCZjNaWmpLZzE3MGdvbmNKUVFOZzNsNmhId2hZa3gtRGNDOHEtQ0NITERGd0prVHUteW5NWHpXN2t3Mk1TdlZoWV9Oa1NiVnJmNmotRVotMzJPT3M0R1B5d3NyaDVQRFd5VnozejBUekhtd0M?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "3News from 7-9A - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOazk2YjZWbkZZOGxDSHpCd0pEUzJTUWhPeXZBUmNCRUNsYXlqWHB1RmRmTTZuY3hkdG9XaHhWd1BuSVo3d0I2UXBzOF9qT25nNGctNWR6enJGSm1LMGhqaldrMElxQ3pSdHdUMkY3TmJWR0o4aVF5YlNGWkZVdFAzcGlDVW02d2l3Q0xmbjZlZ0g0bUU1NWN6WnFtTFhSM1E3?oc=5",
+      "title": "3 killed in south Columbus crash - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHdXdVSUtIYjhOMkU2X1VZd0xoMDNQYU95d0d4V2FOTll5eXZkUVgzRENnWl9VcGowQ2Z3R0tRVHBkQXpCRjlUTC14bUdEZzBDa1pSVlZOSHZSZXlJV3hrSWNPWUVrR0pnZG8yYUg5dkFDamkzM0F1blJn?oc=5",
       "source": "Google News"
     },
     {
@@ -109,8 +130,43 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Ohio lawmaker calls for more domestic violence shelter funding after News 5 investigation - News 5 Cleveland WEWS",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV290ejJhN0RERTFFOGVYU055T3B3UzNacDRxRG92QnRWWkxSYjR5YjBBTnBySmhBQnp5OHo2U0JUcno0ZU93LXI4dlo1SW95bXdHdzYyWHlZLURLcDl0RDRBd3NPMDJaOGplMDhvR21FdXEyMk56SFFZN01IZUdNVkJwX0lMXzdMb3M5dE8tS0hlaWQ3ajFsdkwxd3FCM0pCYU9Qb3lka25RdGlrOEVZUHlGTUl6V0VrU3ZZNlhQQ3hEaGhIS0swa0Nka29tVTBUa1RTd3NWVmxnaW9Da2UtZWJpUmphQQ?oc=5",
+      "title": "Ohio resolution could roll back rule preventing unvaccinated kids from attending school amid outbreaks - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFA5TGMxNmhZMk16ZDRYYVJnNG1aN2xkTjZvOHdhWjQ5Wk5rcldHbEtfZWgwbEhrT2xObkt0Z3BnU05fay1KNTJjSVlsNjRZb1Z4VUI2RVFfQWwxR1ktcEhBeVNaMVR3MzZFS2h0aWZucEswY2x4bmN6MTVHX1llc3Y1OXVlVFhGazBfSXZpQ0xvT1BQREhwTlVERGVIS2pMR095R3h2SnPSAa4BQVVfeXFMUE44SHJlcmZTaFZ1WUlrXzhWV01sZUtpTGpHNXEwM1FUNFpGdHZwU0FhQlVaMEZ2UzNid18zbW1TdkZaUUNKTmVUTTJ6dDZKdVNaVlg5c3FFTWFpbTlIV2hGWXJqSkY2bjB1aWMybkpuX0pjLU5YZHRHMU11WmZBZk5DWHlLSnpMaTFQNHRLMXRVOExpSGRQaW5nSnVIdnpmTC1zb2p3bm1JS1k4RjhB?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Nonprofit, city executives and two former TV reporters join Walsh\u2019s treasurer team - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRUU2TVlKczNLelEwdmpENGFzdVZQdGUtWUw2b3dSa0kyN2Q0VnVqZzQzVzZPT3pFOE1ZT3djVE1KOVhlQzQxQkhPaHpmNGZBN2dTLVBQcGQ0cnJEZnBROGRUTjhOd2t3VmFMZHVBSTdoTXh0ZGlkOFdOMHNKR1p3ZVpJQjZSUjAwVmFKYWJSQkdVTTdreGtPellCY1RtX0ZzUE0xTHR5OA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "RECAP | Northeast Ohio's first snowfall of the season: Road conditions, traffic impacts and more - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNXzNidk4yeWJib0g1LXRnbVZfQWxfZlRsU2k1Ykd3czU5ZkwtbTRaTFJyQ0Roa29wLXVYUVk1dldDWjBUQnBUejBvS1IxVEk0Wkp6S3BfY0x1MXY4UzRWSGd3M0JRbC1QaS11QnZXYXBCbTljUXpBY0gycVVNdkJqWi1nbzItZlBoNmJSdzNadkJ3RGhDNVhIVmlpbmdiUHJfRDdscXF3NnFBS2wxX2U2TjNkVG1ja1JOY01uVW5iUzNsX1dxSVF4TmlPWFFLeHd2YS1QbFlETWdqNmdTZlJ2bWJTVng1czlGLThPU2MxS3Rjem1PdVN6OVFyMHdCaXZnNldR?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "A weakened Matt Huffman fails in his bid to overturn Mike DeWine\u2019s vetoes: Today in Ohio - Cleveland.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXdfMkF0NXVZOGlQUnI3MXZRamlNNXNOMDJsRFVmRXlFazR5a0U4UERrTmlQM0NNS0lna2FCY3hfdzNTekplWVkyOHlPOWxMMVdPd0tjTnBnREtjbGVZSm14Zk92U2FQeGZGNy1xVzhITlBDaTQwamN2bWcxOW0xSllXODAyWUVWNF9LcnItOTBDRnBIYktGTnNpM2U4clcwV2l4RmVUUkZvOWt3NnlDeG1TeXZVaXZSZEZPRWVCRGZScGVEMTlPWXhR0gHeAUFVX3lxTFBtNUxBLWU3NllFTUF6WldsdmdJR3JxRWdpbXZiNjFLeWJieHBxMmV0SjBwU2Y2eGd2aW9GSjhqcDlQeWc0NF9FY3N4Q1lucmRWZmZIek93d0RYMm5FS2xYbW1Ld1E1ZjdZUWk1TWFpUTNtSzNZWGR0Rk9aVjRUdi1EVHRrdjFDamEtbk4xdmhhbGsyR1dSYkRvMHdaT013UDJLNGpKZ1JPQ01XTjFkbzYtZkdoVmY1dXVmZWc0QW8taHdSZG5maGZreG9ZTlYxa05MOFFSRTRVRVVXTThqdw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Shuffle\u2019s Favorite Northeast Ohio music of 2026 - 91.7 WVXU",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0Y5aFZFWC1ldE54QVo4MFE4M0szMEstOVNxQkt3RlpFdi0yZlJraXVvaE1HS2RzcGducjRkRmw1Wk5KMEpQMGdHNV8xRjNxaU1IT1IwUGEwZ0dhdUlpUmhDaXQyUE1rVV9XRlBHa3EzaVBQUHZUY1EzVjFCamNYTUhoa2plaVRsaHdnN0htVlJqZw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio's HB 249 could affect drag entertainment - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQk5vU0hibDdPRTZ5dWwtS0xXanBGQmNCNFg0eDc3WU1GRTFPdjBEQ1pNQkdhSkozYm0xYjdOWjlNeXhFUFBwY3dNcGk1NnJpTXFmR291TVBEeklwZzVxMGUzRThKd3JLUkJFOEMzUHRDWkJoS01ab0xSVVFnS1NTckRIWkhGZkdIVG9TQVpfQnBlY29ZR3lTemM1TThtU1dV?oc=5",
       "source": "Google News"
     },
     {
@@ -119,41 +175,6 @@
       "title": "Ohio lawmakers approve state\u2019s first data center regulations - Springfield News-Sun",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRVlBel9LQWRpb1hQQ1c2ZXM2VFNZbkxZci02b2ZiSjNqYVd6TDlxWTBWM01XLXZla18xUDR3R2p3MGg2OFN4WExNd0stZW83TzV3b0RNQzdxQVFkc3RUSDhLVTlSaEhKcm1KTXhIMWh3Nm5sWTlWQktmU3BCdlhMcWlCV2tHSzVjTll3RDc2NUhrZWVEcDZ3VC1zSEVnWTlXR0ZNUDlsUTZuaFRRa0dvNW9ISFI0UVhuSEVTSHozY0E3dG1kQXlfRWdqdlZVNWNyczBzNk9KSW53ZWE3d2syV0tjNWx3Zw?oc=5",
       "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio bill that regulates data centers, locks in tax breaks off to DeWine - 91.7 WVXU",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa3RnVzU3aEVadk5uN0ZVcVFnWkJ3UUJwSWtNVkR2Zlh4SWpOYWFidXZjSk1xN015QlVicFNYS3k0dXV6bFJTZXNqOW1jb3NFSEcxT04ybzVvZkx2d2xmdkFVX09ELTk1bnFISzJDV3lHNENERFdlUVdyUnhHNlBOME1jUVlOQmdkcVEyZE5taloxS3JpOG5rUzY0cWtKYkpVWTRrdkt3MnZqR2tScVZPLUs2MA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Butler County health officials urge vaccination as measles cases rise in Ohio - Journal-News.com",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaFo4QXNUeEpRU0NmYXVHZ3U1Q085T0xvZ1dZaGhoM2tKN19DSEJ4LUVGNG1RZVRlZ0JtVi03R3p4TjJuS2dSTEZmUUQ2SEFoOTgtbmQ1elgxQVNNMmpYUWRYcUxZTW8yRGF4WG54U3N3aVZQMWpjQWljcXF0aVJFVVZFSXZwQjlTbDZIek5kdm9DY0Q0MHVVVDk1V1dBRXo2YmxzRWs2U2JRTGt2RDd2WTN4MlBJN1hwSUliU1M3bFAzY3hfTUkzUFVBTW44YWFNbm5ULWVsWTRVV0QtNHdfVDJXX2JjVVNjWmw3ODhuSlVtWkd6?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio lawmakers lower learner permit age, up practice driving hours: Ohio lame duck session update - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORTFpMF9QYTltQUYxOWJob1JWV1pVTkNaa19RaHpSMHJyWUdNOEZ2aFZmZk5teS1UV0FEX3N6N2VIa1E1THEwTG42aEpHZFljRkRXUURobUd6M1ZuWlA0QkVheHA0UXZnMEl5RXY0cHdUMTRRSE9rN1czVWR0enEzamNpNHU0NmJmYWxnNzZ0WThuVlZN?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio Turns Bitter Cold Overnight Before Thursday\u2019s Rain and Snow Moves In - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdVNLOVNNRllrMnhBb0xjaDdZT0JKZmxJY3hHMC1kcTJsdUFDRUpsdUw1cVRVVG5zZENZZ1pGdUY5WU0wam15ZlFNRDdCcXl2YkFoa2ExVGhiUjd5aEZJNk9tWnJZMElRUWNEdlM4Z1g2TlNNZ1NoVzJiWHJPa253ZHRiUExMNlhyRDQ2dUdfUksyTWYzWXB4dDNFc292SlJTOXJqOWsxY1RGRjJUd243bUlRRS1aRlZqNWI5MzZjLTYyYW1pQzBFZHF2Yko3WFlkTFNkSA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
     },
     {
       "category": "WORLD",
@@ -165,22 +186,29 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+      "title": "Sicily to offer \u20ac500 a month to stop young people leaving",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
