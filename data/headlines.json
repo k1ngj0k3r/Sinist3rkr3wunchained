@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-18T12:40:52.998355+00:00",
+  "updated": "2026-12-18T18:06:24.869380+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "US man who faced nine execution dates told by judge he can walk free from court",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -18,8 +25,15 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "'An astonishing moment' - Congress overrides Trump's veto on Epstein files bill",
-      "url": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -58,24 +72,17 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
-      "priority": "DEVELOPING",
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "TikTok fined \u20ac1.9bn and told to stop 'addictive features'",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
       "category": "OHIO",
       "priority": "DEVELOPING",
       "title": "Ohio Crime News: Juvenile male dies in apartment shooting in Columbus; here\u2019s what we know about the suspe - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcU1EWWlqeHRST0Y4VEVZNW55alVJQk5Xd3RTc1VTamt5S1Y3T3hvU2VrSWFHS2RDb0M4UlFYMkh1RWhHb2UwRHVqN0ZBTWxaV1RYOW5OZUY2bTk4Sk1wV3l4MDBvYlpiajU1SFlkcVZZNnpCV2ExeU84RnhJNUVZaEtySkRWUVN2TENIS0xaNkNnX1FVR1cxbVppcklPVjlfN3RrNXBFM1ZBU0FNbjZvUzgwaWd1eVVYcm1rM1Y4aFltUUh6a3ZzQkFwVEhWenhVWUU3R1JTenZFeVJWSkN0cVN3elA3QWQzSE5aQllubWgySzF3Sm93Wm14eXXSAYICQVVfeXFMT0l6dDFySUZnMHJnYmpFSmVGUXcxWUlyVFhhdFo0ZTgxNHRWWm05dko5dldERGVkTzN6Rms3b2NYSXFlQVdmZFpzTzNScm1qWUxzWjRiWEtEYjl4STUtOWUwLVB1UC1XR1plOUdRRGdTbHhSN1hXSXJpVUN5eUluS2RHMVdoNUgtNU9LY29ZLXVkZmZPa1VwOUFIWnBtcC0wZnY0TEJKLUdYQnBOR09ZTThPQklybUU0WmM2OVc4Y0M4b2RnMlA5UkV1LUZYOHc3Q09CbG9tTFh5aHhTZTJyU0dxR3IxZ2oxY3dfa3pNYjhibjBpcFJLU0ttaWFOOHAtbXpR?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Columbus schools approve closures, budget cuts - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdXpCeVZTaGFOLWJaOUJZSGZaVTNQazBOcnZOdmsxQkRCeGdqdDBCeHNFbHRMQTl5U0RfY0F5clc0T2xVSE5GdFJOSWdZSXFRNEhfdHZ3WTlVanJPeDhMek5kNUhNQ3Q5akdqU0xfMGZDbDdKMWtubXQ2a0Zod0VuamFIUVQ?oc=5",
       "source": "Google News"
     },
     {
@@ -95,13 +102,6 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Columbus schools approve closures, budget cuts - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdXpCeVZTaGFOLWJaOUJZSGZaVTNQazBOcnZOdmsxQkRCeGdqdDBCeHNFbHRMQTl5U0RfY0F5clc0T2xVSE5GdFJOSWdZSXFRNEhfdHZ3WTlVanJPeDhMek5kNUhNQ3Q5akdqU0xfMGZDbDdKMWtubXQ2a0Zod0VuamFIUVQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
       "title": "Investor behind $50M deal plans to keep buying in Central Ohio - Columbus Business First - The Business Journals",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXpoNzFIVDJEd1ctVUpxVTdDdGVZajdiQkhPSVo2ODlJN1JWMEZ5cnlkeUpDMllpbVhISng4a2J3Nzg0SVNaUHhpZGtONWRuN3V5bWZsaG9MbWFjOWt4ajRWczd2NXpMUkhBOUxTRHJJQnZUZFk5emh6SFUweDVrVFFOVkJOLVNOc3dIR0RJTkY0bXBXZ3RxNVUxa09LdGNUMlE4?oc=5",
       "source": "Google News"
@@ -116,7 +116,7 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Police: Juvenile killed in west Columbus apartment shooting - 10TV",
+      "title": "Police identify teen killed in west Columbus apartment shooting - 10tv.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQkJ3MWJnaUlNcVpBdGdnTDdtYW9hYndMc0E5azFvR2oycml3d2FUUzNaVUxFeldUUWVsN21UQldQRlJRSUtBeTdGZlAxOFdSUld2RWtCdWtsZU1OeEZGZ1FOSmNHVnJzRWFiMVFHb2tMX0MwTXNaNXZET3UwQUtFNkNUcVJOTGJSNmtpSXZXVkhCcHh5SDhQT3RVbGpRUU5tbEM5aWh6T2tUY2pFSklDNUR1Szk2RWszWHBCSVFIVEphSE1tcGJPWWJNS3RSYWZzSVp3OWJ1ekY?oc=5",
       "source": "Google News"
     },
@@ -136,30 +136,16 @@
     },
     {
       "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Steven Brickner Obituary (1949 - 2026) - Columbus Grove, OH - The Lima News - Legacy | Obituary",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMTEtWlNQc1gyLVoycDd2MXhFWE9FZ0VJYzhjN1EwYmg3VXFhbGVNNU4xcTBUUlNnc25HckRvQ2ZRQVl5YXh2czkxVC03VXEwY25yY2ZzMF9Sa0FabXJuZjVfTzlIMS1Lak1hRFV4amVGZTh4ZmNkajRWTGNDWWNTLWswdzQzYlFaQUdXTHpSRFg?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Mail delivery from Columbus USPS Processing and Distribution Center set to resume after power outage - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcFFYZ1N3bFVxOTdZLWFPZmxRTUFQM1NNS0hLVDFZWF9CNzJrNHNCT01WV2FPYzc3N0NTWDZBQXpHTFMtR3p1Y0Ruc3NOdVEwU3ZfX2xTMVVJXzdzUFpTajI0Z0lsMm1mM1VDZnVIQXdkSDFyY0Ftc0pZUU9qa0x5WEltOEZnZ283eE5MZXhIenlkaHRpbW9WWVVTY1BDU2FXVjBXNTRraDV1bUVkbjBqdkR2cW1aNFFXdW5DTmo5LXZpNW1fZFJ1aGtqVkQ2clF5WnB2cjZnbGloeF8wUDBaZFBBdFhuOWk5eXkzVg?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "3News from 7-9A - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMk1KWHVlYngxOThCOHBralgxVXhhQklTRDVtUEctalVHVUw4RGVzZHRvZTJ1VDNtYks3THUxV3Jwd2FJc2hHdW1OeG5DdHNtaFByQzloT184QmZoVWZLOC1vNnRJcVJlTVlCWHVZNnJ2eS05TnpDVVJIS2RpaHI2a29jWG5DMVVlQ0g0SkJxZVZNUk5GdGQxVnI5aGQ1S1Vq?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio AG: Reporting process reason for unreported rape kits - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeWxYNHBGSHJ0aEw1SGMwWWN3MVQyOGJHR0l3Z2FwdWpqaFZHTklzTEZSTWt1X2RxUTh4ampfd2ZQVVV2WFZQWWlwYzFwbC1icWpPc1ZQeFlDdXhLMXdLYmR2ME9pRGt3S3M3aGhRWV80b2daaThXUFlHd0R0NUxDZEhJTWpVWDRSNVVJT014akNFNVhWaTU3VnhoTQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio Secretary of State fires Lucas County board member Kurt Young - WTVG",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRi1DZEhfWDJ5SnN2SkliQmZ0MnZUaC02dFdWWnlMZE1LY181MkJScDJqQlVmWlZvN2U4WEhzVW15eFQzUVRNLWVmSVZ4MGhfaHlaZm1KTS1vUWRKc1liNTMwWWdEYTV0ZmdHTFNfSmlJaGhPUnpPVWZuTzd3NnoxcGRNMlV6cEc3SGtrbTFSN1VmVkNJSU1YNVVWRGhGMnFpeDM2MUtR?oc=5",
+      "title": "Central Ohio defense attorney breaks down Weinland Park shooting indictment - 10tv.com",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObXB2ZWktYXRKaEJsdVNjZDNfRnFqR0swUGFIYzd5czJQZV9KSnpMT1FVYVpDSi1wb0QtZUlORW5nU3BsVWFGS2syUXhyRzNlbTh6RmZCMmR1d0g1VUxWTUVmNGFiTHNXMDlzTk0tM3pfMHB3ZWc4VUljVWJGWjFUMkh3YzBsVTAxMl9fcWVZODBHaXZBQzdrZUVDN21ZVWhBRDlFWDdxd3NzUUh2SUJySkVUV1Y4aDJNLXhIeGxFbVg0RGtZTFdsRm9LRWUtZjRlVGRuSXB0Z3JCVEtzbm1paFdvSDFVTlM1elE?oc=5",
       "source": "Google News"
     },
     {
@@ -172,15 +158,8 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio inmate shares story of crime to help protect youth amid GTA VI release - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjdZaF90OHp0bEJXTWNPM25hSF9oSExWbEExb0FhejBnZWl6dVI3S0gyUUtQUFRrdFo2V0RpN2hnejltTkRFdG00RVNKbmxlNHR4QTdkS2lZT1ZuXzdrM2VjU19QUXZVTlFDSWl6RnBzTENvOUJlVTE4YXZhWXQxTGN3RmtMY3Z6SnkwZE1SZmNIbElfZjlBN2kyX1Q5ZVBxd1NFM2dsYWpSakdzb0xSNWpYdEZfaWdrUHE3MTFrWlE2VnMxQlRYb2JhVi1iVzVqUmlVLUtnVU9FV191WUE?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "What does Ohio\u2019s ban on \u2018female nipples\u2019 mean for people who\u2019ve had top surgery? - Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YeDRpQnJsWkRIaV9RVTl6QjIyWko5LXFJallDbXVyajV3WURKR2d4Z3FVbTAzUUI1bXVYcVp1OERFbUQ1SFNpRjBraTlaeWVkRDVyVEFYTkpnbW1pTEFGV0pSMnN0MVpQbDdidFJXUHZvbFVIYlNURW1xWQ?oc=5",
+      "title": "Ohio AG: Reporting process reason for unreported rape kits - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0NMRGJwcHU4YmRGWVVNYVdkcWZNQUI3VE5CZWZyWVd3a3VPU3NUbGVZcGV5QlVEV2tsRm9FX25ULUdkakNmYWk0NDAtVkg0M0VYX1VaWmlwQzhhelNsbGhuZkpla3ZVYjZqclZhNE5fZzR5bG9YTFY1THp1a2ZSSGwyOVF1RmxlZHJjUDZpWmZVaFlGNlNScDZSc01QWkRSd0lacVlmazJnV0NxUXJzNGg5Q0VjUTdV?oc=5",
       "source": "Google News"
     },
     {
@@ -193,23 +172,65 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Guns, data centers, DEI, & more lame duck actions at the Ohio Statehouse this week - 91.7 WVXU",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQlU2S1VoRnhTY2tnWlRQdDhKZlRDUzEtNUNUbDk2ei1aUzBUMW1qTUczVHUwTWQ1TWstLVIwUkp4WlVyVGtqa1NZUWZlS255MmF5SWptNHA2aTYwdnNfX0IzWXBxUmtmYXJpUHlEdFpENnhZSHVDbURZNUZ2ZEl4TVgtZWk1a1FnQV9BM21RZ0xVdi1rSE1Yd29vd2dvczdXRlA2Ump0UDNFbkNKT0VOUldSeWNEWmQyamc?oc=5",
+      "title": "Duke Energy reduces proposed rate hike in Ohio, Indiana governor rips 13% proposed increase for Hoosiers - FOX19 | Cincinnati",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDVTSFpsYlV6UkVmRWdlSFFNQVZveU9wdVpySWpwVUNGakZJbnBEWUc2blJDak1BcU9jT3BxVXFVSVZKY2JJQmc5SU1UemJVTUxCVm81Qll0SVRyVUNvRUtwdjhaa0lFeExiaHdSX2ExZFd3LUlxMUNqUkh3Q3JTenFBbGhNTlI2X0VQTkN1VHlYd1Y4a1pTcHNfUHp3ZGFPc09VbllBOFBCd0tYT3ZTUUw1MDJyeEZRV3RqU2hn?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio Supreme Court reverses local case ruling - Sandusky Register",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSl8tQmVaSFQ2cDczc2ZBWk41YXNJSzg1WElpMF9KZU1vTXVMZzdPOV9kNHBhNnZMRlEzRnRDOGdiVUJVX1dGOGN2NmprcHBsU0YzUmVFZmd4M2U3ckdZRXlkQ3Bkczd1dmtZUTVpNDNITmVleXI4WlRET2VNTmxZY29QMXgtLWVPVlJpVno4bE9Cdw?oc=5",
+      "title": "Ohio secretary of state demands resignation of local board over uncounted ballots that flipped legislative seat - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1pjNHplUTZTcUxObXFUNDdIUHJQVlFXVzh2SExoZ1dXWTVxQ01aNUpkMEJicU4xMDRNRDV0MkhWTWlkaEdTcnNqeTRmcFoydEl4N3NUMlJyNURBZWk1X1U1SEsycHk1UnV2LVFqR3VfVXRKX0R1ZUVjVW44ZjdyMloxeG05bUxja3hLWVZsREQtdnFESW9mSnlTeGViZlZqTF92RjF4RTVoX19mZ1MtaUZUaXJ2TXM1VkM5ODZCWQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio drug overdose deaths fell 15% over 12 months, outpacing national rate - WHIO TV",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS2MyMUJmTXlNRnFiUVc5ckRtUFM0cnBjY1g1cUFWUXA4dmh5VXhPUExVRDNnVTZfa19zOHlxcUI1YVcxalRwS0YtUjFLUFJtUXVPY0tsM05iXzdwaEtmWWlBLTV3YjJNUWlUX2JSRmNVakU3Skk0b2tIaFNWQk9uR2NaYmQyZ05aUnhjcDU2VjhCbFlCRUsxdUhXSUtDMElRNF81OG5fZ0l5UVU2U205Mm51emdxcVJaVVpNYk4wbkFMSGRyUU5qNnlxeUfSAeABQVVfeXFMUHVjUnItSHdna1I5SmctUTV5cC1RRWRRZXBkNDY3RTFGMmEzRVVHNDBlckp5MURYV1dkMjNYQ0hCWGR3OXh0cjl3NDNpV0NnRjZiY1ZDVERpbnFRWEdBMFN4emhuaERBZmNtcnpEZF9vbTU5TmJwRl9CdVlkcmJqTlRsVU1EdlpWejk2ZExoQ3c0NGN6RWpuUFhuRlhLQm81VzlndmRTa1FxQnRQTFAxNkxUUkVWdzFZSi0tcmZuTzU2eTBmbE1XS25MRUQxaE44YjB4RURVUWtGS2k1ZW1YcGw?oc=5",
+      "title": "Ohio inmate shares story of crime to help protect youth amid GTA VI release - 10tv.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjdZaF90OHp0bEJXTWNPM25hSF9oSExWbEExb0FhejBnZWl6dVI3S0gyUUtQUFRrdFo2V0RpN2hnejltTkRFdG00RVNKbmxlNHR4QTdkS2lZT1ZuXzdrM2VjU19QUXZVTlFDSWl6RnBzTENvOUJlVTE4YXZhWXQxTGN3RmtMY3Z6SnkwZE1SZmNIbElfZjlBN2kyX1Q5ZVBxd1NFM2dsYWpSakdzb0xSNWpYdEZfaWdrUHE3MTFrWlE2VnMxQlRYb2JhVi1iVzVqUmlVLUtnVU9FV191WUE?oc=5",
       "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Salvation Army Red Kettle donations down 20% across Northern Ohio as need grows - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNV2lSVDNYYk56Z1A4VWJZMUR1Qi12VGRkQnNJNFczMFlCWTl1WkdsbUFtODI4Sm9kRVZRaTRWSEZOeXFxeXZKbXEyaFFhOFc0dWpyQUFSUXUzeTV4V0FlNzVYU2k2c1JrdUpVeWx0RXNEd0xaM3Y4dDhHYVhyMU9TVmJ6eHRfQWNkMmo4N1luMlNNcVF4UXJQN3FwbkxudjJ3cXk3dDBpVVZkQ1YzWU1LUVY0M3huUm45UGhhY3BNUzV4U0lfRWZiejBvLThCQ1lzb3RMVFNJSnM2RFJkZU1xQjBfZm5wb21Dc0RsQVJNTVRvbldJYzZkbA?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Brightening the spirits of Ohio's incarcerated people on Christmas card at a time - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzZKMFBZb2JBOUMwU00xSWFzQVhHLXdHTXA5RTFGR0kybzRhLXI4UjlQUnRXT3A3TVdna3BGWWRHdW5mN0QwdkFvZjFZYlktVmJUOTBSeU9RdUxHSmhQcDRJajZpbDE5ZHYzUUE3cFdoQnhQekMtY3JyMktJUENqUU42aXdOQTAwd1ZuZThJNGk4d1BpODVVNjlGZ0dLV0Z2TWlXWXp3V2swSkstcS12aklpcXZsU1I1cWc?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio Republican lawmakers pass bill protecting parents who reject their children\u2019s gender identity - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYjZDeVRwUnN1eTVld2NxUnRMdzhVTGoxanRiNDBNTW1QTWtWMUZPWjJjOUR2U3RhRnRnMU51Y3VCeHRtN0NubHdjUjBnYVp4clN6ZTFSRTREN0gwcnFacTBtZTdrQ1JsSHZFRDZaTHEyYlpVQ2o0dkY0Z0dhZlZfeVRGNm1vQVpDRUhSc3Y4WFdlMnZycGV6YzRrTnFoLUdRWFFBTkdYanFzTEZkWndaS3FmVUptdVgwTVJOQmNpczdva0h6ZVQ5T3F1OUVLX1AwWmRsLVBYWDctZXZZaDF5bG95VGtwRERoVHdkb2laandmV0c5bUF0OS1EeGFSZW91Zmc?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
     },
     {
       "category": "WORLD",
@@ -221,29 +242,8 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
       "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
