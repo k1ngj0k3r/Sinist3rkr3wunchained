@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-19T17:38:33.250880+00:00",
+  "updated": "2026-12-19T21:15:26.325508+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -65,38 +72,10 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
       "category": "OHIO",
       "priority": "GENERAL",
       "title": "Columbus Division of Fire battles 2 structure fires on city's northeast side - 10TV",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLXJWZEd3X1dqckY1UXBfbWl2M2lFTUVjNUhWSlY0SndaalhMYVhVeC1QM1hPeE5NWkFMSFJ6TDhyN0FfUHR1U0FiaDhPUFFjdE81cmc2WDI0VUVwRUM5NGQzUWQ1UWRqcFVxSXA0eXZpdXBwVUh6amJiSkM1eTVmdlRxSURWMFk4NXM2MTlHMGI4R2JZaUFpcXBNZHFsOEVlZnl4Z2QzRGxrSWdOZTYxa00wV19abW9XWVM4S2VXRm9SWkx3Sm5Db3hUaGt3Y01qZzM0R3B2M2J6UTFwV2ZTVw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio State hires LSU's Blake Baker as defensive coordinator - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFh5blRwZU1nMU9FNThjUWVjTkdqWmh3RkZTTzdocjQ2X0xxQnRIWlRhcmxvRGhxNU4wTUd5MERBYlJ0RTA2YUdrU0llLTZMOEhVVkEyMGR6Sm5MdzVaWjFmMm9lNm4tRkxnak96S29TcVVlWTdCV08tWlVhbVROdzVDTmRELWprWndLSU9Qb1h4cThWRWMyS0VEMi11VkpXdTNjVFZwUVliLVlzQkJaWlNzYw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Mom pleads not guilty to murder in fatal shooting of 2 girls outside Ohio school - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmlsSDZKb2U5WlY0dmc4N2M2ejliemF4T3JHbmNOSjNCbVVsc2l1eFlfblp1WTZPLXZMYVBWS20yVTBoNWR3NEpuUUlmYWlfVTlCRXlQdGZwWWZleHI0VTNvZHhHcEZxdnZwa1ZWbzZDa3RXSzVQRWZ1cXVsSVRDdmhHYnVuSExlWWtja0pseEtSRlQ5M3RoMGc1VXUtY3VJcVHSAacBQVVfeXFMUGhYRDhmbzVJOXp2OTdkYzliNEx3SzAwVnpFbHFwSm1xYkdKa0hCa2VNVFFzdWhuZGNnWXV2enBDNjR2REEtZFJXWFdWcTlFTWc5SElWWmktdTVfMHBNdFlNTHNuODVFNkxCNVlEQWJxc3h4R3JTcWNhZHJKcmFiR1hrMWtpUVoyNXQ1V2V1RW9MZDNvcnNrZUFWeGRoVS1yUmpueDdQRVE?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Ohio mom charged with killing 2 girls in fight with daughter is accused of firing at one who was running away - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNEFma1BIamlpSkNlNDh2SkJKM0NLVENyS3ZTdzMzaHJKWE9BdmJFZEMyRHR2b2ZjcnZZbWhzeUNYeEUtc0VqenRCV0pPclZNOFN3a3VCWUY1LW5sT19EZjdFbV9CdE1UNThnTlR0bTBOVTJLeTFOVXhxZVQzR2gtek5RQ0lvd1Z1V3lxc20wMktRbWR4LUx0QlB2NzRvRlhKX2JodW9RSnVsVGVQamwtY1M5d1N5ZE9UWUE?oc=5",
       "source": "Google News"
     },
     {
@@ -109,15 +88,36 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
+      "title": "Ohio mom charged with killing 2 girls in fight with daughter is accused of firing at one who was running away - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNEFma1BIamlpSkNlNDh2SkJKM0NLVENyS3ZTdzMzaHJKWE9BdmJFZEMyRHR2b2ZjcnZZbWhzeUNYeEUtc0VqenRCV0pPclZNOFN3a3VCWUY1LW5sT19EZjdFbV9CdE1UNThnTlR0bTBOVTJLeTFOVXhxZVQzR2gtek5RQ0lvd1Z1V3lxc20wMktRbWR4LUx0QlB2NzRvRlhKX2JodW9RSnVsVGVQamwtY1M5d1N5ZE9UWUE?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio State hires LSU's Blake Baker as defensive coordinator - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFh5blRwZU1nMU9FNThjUWVjTkdqWmh3RkZTTzdocjQ2X0xxQnRIWlRhcmxvRGhxNU4wTUd5MERBYlJ0RTA2YUdrU0llLTZMOEhVVkEyMGR6Sm5MdzVaWjFmMm9lNm4tRkxnak96S29TcVVlWTdCV08tWlVhbVROdzVDTmRELWprWndLSU9Qb1h4cThWRWMyS0VEMi11VkpXdTNjVFZwUVliLVlzQkJaWlNzYw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
       "title": "Ohio woman ordered held on $1M bond in fatal shootings of 2 girls who were fighting her daughter - The Independent",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByTTRKTGNXWF9UY3JCMWlUMUNBUXk2UjMxTzN3X1NkVmw5VmZjSVlsZmZRa0Ezb1d2elZwaGtwWTNxMVVXUWpUbkdkSGdKdEtHR3NOTkdOVzNTQUNrQVZ1bE51bExUU0NVSGk1XzFudw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Mom pleads not guilty to murder in fatal shooting of 2 girls outside Ohio school - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmlsSDZKb2U5WlY0dmc4N2M2ejliemF4T3JHbmNOSjNCbVVsc2l1eFlfblp1WTZPLXZMYVBWS20yVTBoNWR3NEpuUUlmYWlfVTlCRXlQdGZwWWZleHI0VTNvZHhHcEZxdnZwa1ZWbzZDa3RXSzVQRWZ1cXVsSVRDdmhHYnVuSExlWWtja0pseEtSRlQ5M3RoMGc1VXUtY3VJcVHSAacBQVVfeXFMUGhYRDhmbzVJOXp2OTdkYzliNEx3SzAwVnpFbHFwSm1xYkdKa0hCa2VNVFFzdWhuZGNnWXV2enBDNjR2REEtZFJXWFdWcTlFTWc5SElWWmktdTVfMHBNdFlNTHNuODVFNkxCNVlEQWJxc3h4R3JTcWNhZHJKcmFiR1hrMWtpUVoyNXQ1V2V1RW9MZDNvcnNrZUFWeGRoVS1yUmpueDdQRVE?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Vext Buys Columbus Site and Closes $2.4 Million Mortgage; Seventh Ohio Dispensary on Track to Open in Q1 2027 - StockTitan",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONWVDQ3JwZzdUTXFFam5NTGxmR1pucURXalhOLWJPVVJRNjI1QU9rZFhJeFlNblpGN0U0UFBiNl9pMk5VVmNmV1p2M3MtaWU2d3dSNDFLQnZXZ3JoOTlPNzhod0UxWE5leWU5bk1BLTRMSllUV1dLa2VUUU1GRWZKb3RqRUF4U0UySU8tY3ZqNDhmUXg0UXZSUGdFbkhuSjRLZldHaWE2TjdTcFpKbTg2anFKWDRjZnFGN3NGR0dxUDFZZw?oc=5",
+      "title": "2 attempts to compel Ohio libraries to move sexual orientation, gender material fail in lame-duck - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUUVsMG1VSXF6OHlHT2VUQWVNcE9vRWxIS0ptZVR0NGpmVk5oZ2VpVHFNb0w0cTlzYWdaSFUzd1dvckN6N2dZVTNLZWFJSXlXTEdKSUZuSEpndzhhaE41UmRxeWdCOU9rdHhEZGFNZmtYdzN2MUM3Zmp4dHRkMmRnbGFKSC1JakhrM2t0a1ZzblpYRWUxNThLQTd1bGppZ1RnZUNtMmZsdGJQa05WeTJCUGFZWXlYNFdVcDdCRnFEWVFNcVFGNVFjRVlCQUxzeXRpMW1NaVJKdFpZYVFkdFNCU2Z6OEJ1OU00?oc=5",
       "source": "Google News"
     },
     {
@@ -125,13 +125,6 @@
       "priority": "GENERAL",
       "title": "Mike Dewey reflects on a career of changes and goodbyes - Your Ohio News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLU1Zb29UVjJMTVV5Wld5UmtwZURMa2lKRXlKUHhTQUJMVXFQbHlXYWxRN2tUYW9hcTladDl5dEY0bllsMlJBcHZMUXBVcmY1V3BCa2dzY1hhWUFTelRlVmRrSnZSY2x1QmtKckRacUJMVktGeUpqTUFFQ2xyeXBsV3YwbGFabXQxTWJDRUpqYXpjNG9ORWFj?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio \u2018house of horrors\u2019: How 16 \u2018almost feral\u2019 kids were kept hidden in plain sight for years - WRGA Rome's Newstalk",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGVRcHNUZUJsekx0eFpMTThwUXZaS25DbFNvNmRZVEpIbm4zUzUxUjJOcDFkVFJkU3ZiS1NmVjhueXNWb2xFUHJUUXRCalBqbTM0MVdNSkhmMTA2b21QTVdyTUU3OHFZdW4yUUdFVHpSQjdBZHRjNGhuWENJR0VOQjBjNlRzR05mVEJ2emY4NURZcjg0YVY5clNxdmJuenkwQk5qM0VDUGIzSE9wa0ZldTJGcUlBQkZoZUFfOG1xbDNCMjQ?oc=5",
       "source": "Google News"
     },
     {
@@ -151,15 +144,29 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "'A huge win for Ohio': Sierah's Law changes would expand public access to offender database - WTOL",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWmc2bU5lcS00VFNmajRYUzNXVGVSc1pNVjB6RGJjd1BnTUJIRDRQcUxncUUtMDdFblBFRXY5Y2RpT3prS1dSc3hlWVJWejNDaFI2S05IQWZXNVBQenIzTnlYTS1Sa3ZVRHEzQzFwZ3RYcnFyakhqWmZwSS04TnZubDRRTHluZlpwUmMyN0ZYd29pSjJxa0R3UElWVDhXWVUxdEF0Sk9pdE1OM2hoOGtOX0lPZ0hkUy0wQkJsWHIzZGpXdUNXTzBFeVNuZzFKTmxkOUxJanF6cTVPNzZQV3YyQVFNeXQxX2JS?oc=5",
+      "title": "Ohio \u2018house of horrors\u2019: How 16 \u2018almost feral\u2019 kids were kept hidden in plain sight for years - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EUThqM0o5WmlUWVpyYThxQXZsdHdJSElPX0dCZDFKT0NPTWdzVUNFejhfYWdBUnBMdmZXUTRIWW5NalVFdXBKbDg5RWRpYVQ0YWZ0ZW5OXzNzU0kxVXJJcGFDS1ZfMU5tQV8wVWFfMXJPNmN0ZVN2bXhvX2w?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Pedestrian identified after being hit by truck on State Route 11: OSHP - WKBN.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXgwMThoNVpNc0dVNG5Tem43T3EzNnVQTzJWRXQtVTBUXzFnUmtSSjEyUVFFd1BrN0hiVW5MSV90NDVpUEVMZEF2TlVGeXFEbzR3MVdLMzFHQzRSZ21STzl5a3g3WkZxbUoteUR6eFNDMEtsQTZuTFZ0Qm1nQ2N0LV92SE9lR2FkMUo4SndEdXphTm9ZemNqY09OOGtQTTFpMURsLW9IX3YtNGd5WDZaLW02NmtRcTB5eUVLRGVGRlBFZ9IBxwFBVV95cUxNcGQ2eHY2YVBaV1BadGYxdk9FTWd4UC1fSThjMUtnYlVLaVNMa0Vybkh4YlFkdlVuVzFVRlBfWnZybkxYdXBfa0JmaWtRUEtZNEpGY1ZTeFJwTEhVVldVQUFxQU1Ja2xpN1JFbkpfMk8ySTNNaGtIVmh1YkxEUHB0WGNsLWxUcHJIRHVOUjFEUzc0eTFJNFhJYWJVRVZILTdwU1BVXzJEM3VhRF8zenNkUE5DVl9ZWThkSTZTaWdQQ0tlQTFyOEc4?oc=5",
+      "title": "Winning Mega Millions numbers for the $70 million jackpot on Friday, Dec. 18, 2026: See all the prizes hit in Ohio - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSVZwRlk0T2xCNDhHSkdMV2xDeTVTNWJNYndvMXl4V25CZUdMVlV1RVptc2Vvb0xSSHRNM0x5MkJqLVFOOTlIMnlCRDRHZThPbXl1N29aZ0VERGtCVzNNdzE5OFd4aDdFd1JFX3VzS2diOFZaemRRbmpxT3YxOE1Ta3lWbzNoQlFPSWZtX1BpellHNjRkVlAyMU45cnpNYW1ZaV9TMU5QQnYwcWE3WDJreFE2TFR4MkdZRTgtLWY5aXh5ME12S1kzWXF2MzgwNW1HdUd5Y3F1Z3h6bE9GdEhuYllEVDlKV1dHVkpYZGhQOWJKVnZpcnpWZnBJUXJxWkdld08za1dYRUYtRzYwbVE?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Slovakian man\u2019s search for family leads him to Eastern Ohio - Martins Ferry Times Leader",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXljOEtMSWdwUFo0UWE0VW1xR3p5ZHRvWkZFVVhkNzNKd3piS3Q4ZFdQUVdsOV9ydU1qNi1qajZCX2VOak90VWRKUWF4ejg0OEc5SUNlWmVuY1MtRFlQM0llSVhfYzM2M2tYM2VjUGlXYTJGdkhtTFZOSTNiUDVHNkd3a1o5Wm5aSXRXZWVaZncxcFI2OVpXZzNtSkdnV2g1TUFRaFJ1ekhEa0RvUHNVbWxaLVN2dDgw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "'A huge win for Ohio': Sierah's Law changes would expand public access to offender database - WTOL",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWmc2bU5lcS00VFNmajRYUzNXVGVSc1pNVjB6RGJjd1BnTUJIRDRQcUxncUUtMDdFblBFRXY5Y2RpT3prS1dSc3hlWVJWejNDaFI2S05IQWZXNVBQenIzTnlYTS1Sa3ZVRHEzQzFwZ3RYcnFyakhqWmZwSS04TnZubDRRTHluZlpwUmMyN0ZYd29pSjJxa0R3UElWVDhXWVUxdEF0Sk9pdE1OM2hoOGtOX0lPZ0hkUy0wQkJsWHIzZGpXdUNXTzBFeVNuZzFKTmxkOUxJanF6cTVPNzZQV3YyQVFNeXQxX2JS?oc=5",
       "source": "Google News"
     },
     {
@@ -172,22 +179,8 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Slovakian man\u2019s search for family leads him to Eastern Ohio - Martins Ferry Times Leader",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXljOEtMSWdwUFo0UWE0VW1xR3p5ZHRvWkZFVVhkNzNKd3piS3Q4ZFdQUVdsOV9ydU1qNi1qajZCX2VOak90VWRKUWF4ejg0OEc5SUNlWmVuY1MtRFlQM0llSVhfYzM2M2tYM2VjUGlXYTJGdkhtTFZOSTNiUDVHNkd3a1o5Wm5aSXRXZWVaZncxcFI2OVpXZzNtSkdnV2g1TUFRaFJ1ekhEa0RvUHNVbWxaLVN2dDgw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Man charged after SWAT response, bomb threat at north Toledo apartment - WTOL",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOREo4MF9IT3dpZDFKODNic0ptM2JjZlU2d29naFU5SjdJMEdqVHNGb043dkpzRTNnYTRTMnRhV1JIYTRENUFRNWNYVUVLck1sQnJTeUhhMDg4emlpZXF2ZGF0RjFsaUYzdXVkWnpOelVHdkJ5bVpOd2hOU1lRSnZYamtNNE4yV0pnaFBwdWRZR1VXcXNqRHJ6ajF2cnBtZm1TUE56S3M4UjB5MVFqNTVMX2wtaFJwN0lOYTFjZElCQkx1TU1mWFBGWnJyNU1BSkpYNFdHY0F6aTZtaGhiZ204QmNNci1heGtZdV9yLVJNX0ZVNnR2OWFaTUdGbDVqdlhjVHVMcFJRSQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Gov. Mike DeWine reflects on his time in office, policy decisions and what's next - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOEFNdDBOS2FKYnRMcFRBWlNXQUJpQ0FJeUJNTzFLOFZKUUVwTWs2UGVwZ0dGQVExU3BCV2xpZHFtVTJ6OXlES1ZZQi1fSWlTQkZSdDhhSXhydldrdTFvdU84dHk0T1RLb280RWJPREptQW13SHdJaTcwWmN1UThrTjFwbHZLUEFlU0JYeUduVERxNnRfZ3k3Zl8zOW9HNFB3SHZ6aW4zQzRjSVZPR2JYb2xhcjlmWlg3aXFfVERmRS1MNGY1MG9Dc0ZTM2pBSGtlMjR3aWVqMTFoMjdnV1d6S2FLTWloMTRvdWpZdlNhVTFDUDVUek1nV3RfaUN6bU0?oc=5",
+      "title": "Gov. DeWine looks back on political career ahead of final day as governor - FOX19 | Cincinnati",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3l2ajl6dkpWZ2IzN0V5b0IzNWlYcFNhWHR2bU1rRzlYWkltbWVjZlFhUkF0WFJYTVM5dHpYOS1qSm0tWmJMOHJtd2NIWmk4REQtMllGaFNJUkszandlVnpSWU10Z1U3M09mNGZ0SFRTQXlXMElFT1ppRUpYdEZLNVc4eGhTWTFCMk0yVkdvSmxIaHV0cXc4WDdpSXlpZ9IBsgFBVV95cUxNbGpERVlUZFJvUlNFcUtrS01PcXpBaERXLVVmNVJFcnQ5a0xoM0tGa0F5dDRzbmJGa2I3VTRkNndiUmJMMjUtS0hGSFpKbU05LXFWR09RY0FRdUtsZHliZXp2Mnd3cC1KTXBxTjNyU2pHUTBGT2tOLWFreWNrX3F6QkJjREtWV2hPLTIwcWtMdTRQYzl0ZWZuTUIxcTVIQWZNRk9EY01iY0xPZlpDcDZJMXhR?oc=5",
       "source": "Google News"
     },
     {
@@ -207,15 +200,8 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -223,6 +209,13 @@
       "priority": "GENERAL",
       "title": "US says thousands of Somali refugees could be deported",
       "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Fiji extends state of disaster as El Ni\u00f1o fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
