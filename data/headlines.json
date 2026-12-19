@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-18T21:57:08.904985+00:00",
+  "updated": "2026-12-19T01:16:08.899405+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -24,8 +31,8 @@
     },
     {
       "category": "US",
-      "priority": "DEVELOPING",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "priority": "GENERAL",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -46,6 +53,13 @@
     {
       "category": "US",
       "priority": "GENERAL",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
@@ -55,20 +69,6 @@
       "priority": "GENERAL",
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "DEVELOPING",
-      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "DEVELOPING",
-      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -94,6 +94,13 @@
     },
     {
       "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Ohio woman ordered held on $1M bond in fatal shootings of 2 girls who were fighting her daughter - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByTTRKTGNXWF9UY3JCMWlUMUNBUXk2UjMxTzN3X1NkVmw5VmZjSVlsZmZRa0Ezb1d2elZwaGtwWTNxMVVXUWpUbkdkSGdKdEtHR3NOTkdOVzNTQUNrQVZ1bE51bExUU0NVSGk1XzFudw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
       "priority": "GENERAL",
       "title": "Investor behind $50M deal plans to keep buying in Central Ohio - Columbus Business First - The Business Journals",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXpoNzFIVDJEd1ctVUpxVTdDdGVZajdiQkhPSVo2ODlJN1JWMEZ5cnlkeUpDMllpbVhISng4a2J3Nzg0SVNaUHhpZGtONWRuN3V5bWZsaG9MbWFjOWt4ajRWczd2NXpMUkhBOUxTRHJJQnZUZFk5emh6SFUweDVrVFFOVkJOLVNOc3dIR0RJTkY0bXBXZ3RxNVUxa09LdGNUMlE4?oc=5",
@@ -109,8 +116,22 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
+      "title": "3News at 6:30P - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYVZMdGVrbmxtUGNsTHRrM05hNngyNDBOeVFkOF90LTBydE1oSHdUalliWmZZRG15ampfX1lycnRBV3NMQkFLai1CUGVwQWp1TUUybE9zWkRubElQdXYwTTB4VWQ5cERXbWdPZzhla0hZTHlKbHJ1QkpjUTVLU0k0SHl5REN6c0pfbkNCRnFvWG9SaFR6Mi1GdVdnYXVwZw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
       "title": "Bill updating Sierah\u2019s Law heads to Ohio governor\u2019s desk - NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORTRseXlTQ19mYXA2Zmd1MjlPY1VCM1I1TTdwdE9ONk14ZUNLVHZIWkNLT0pCTFlUVWdRVm8yZUs2YWhDNkRYaGtqYklmYnJoZ1JwbktxUWZFcktGZVpKR0pVWWhTODRoV0MyeTVPVmwzbkdYSjZNNG1WMXhjeHRyM0pRanRla3RQRGhCTGI0eWxDVENHTWxlakduNklYWFJIMTliSXo2Mjk4SDZFU3pqRWlsQk4?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Gov. Mike DeWine reflects on his time in office, policy decisions and what's next - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOEFNdDBOS2FKYnRMcFRBWlNXQUJpQ0FJeUJNTzFLOFZKUUVwTWs2UGVwZ0dGQVExU3BCV2xpZHFtVTJ6OXlES1ZZQi1fSWlTQkZSdDhhSXhydldrdTFvdU84dHk0T1RLb280RWJPREptQW13SHdJaTcwWmN1UThrTjFwbHZLUEFlU0JYeUduVERxNnRfZ3k3Zl8zOW9HNFB3SHZ6aW4zQzRjSVZPR2JYb2xhcjlmWlg3aXFfVERmRS1MNGY1MG9Dc0ZTM2pBSGtlMjR3aWVqMTFoMjdnV1d6S2FLTWloMTRvdWpZdlNhVTFDUDVUek1nV3RfaUN6bU0?oc=5",
       "source": "Google News"
     },
     {
@@ -123,8 +144,29 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Ohio woman ordered held on $1M bond in fatal shootings of 2 girls who were fighting her daughter - The Killeen Daily Herald",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdEdtekx5NUQ2ampwS0laM1FCLUx5aGREeUZwb1MzN0taY1AwVWg1UFQwUDJMMEhDU2VIenQ2X2lzcER3TUJ0THJvMy1TZEpzWVhFX2NoaVROMUJxUmNBV3dFLTZwdUVMajlHRV9xbjhKRmtCQWQxZTVwVmZyOFl3TlRrX1FNY1pOTFFCWFNQVllvNXkwUk9rbmZ1Q3EzV3hIeTFaeF9TNjBlcWV3YXdlc2JLRTVBZlZGMVBqZmdhNS1oY2VGZjR0aWxUX05TeGhJOEt5VjNVTTVrMWxaOWNUNm9xR2s0cDI4YURz?oc=5",
+      "title": "Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says - The Killeen Daily Herald",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdW9LMzlQVEhJaFRnQWtEdkJ2VV9MZ0xuTjh0T0YxMFQtZWJJWDlRd2tZd3IzTFl4SWgwNVM1WmszcThmak5nM0t3VElhQzBwWHRLVEFuOFJRWEtRNVA2a0F4WGRIclczcjVvNjhONlpzV2IzSDdGTmVCUUxuTjJYdFYtSy12cnRiSHBjM1BYY1BraWc1ZUdGR19nX25BdDMwSXltcmVTcXM2dy1wclc3ZzN3WXJMVWJUTUs3ZGw5S2xOMVJCRGowYmgwWjNHYTF5YWxKR2xWN3pObDJQV2swQklXbHNERl9ZeGJxYQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio lawmakers approve new tool to track tax revenues, expenditures for 6K governing bodies - Dayton Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMkFnTVlwNjdVcTFiWnZXUmFRYXN3TVBURnkzY2pVRXNHSTdUUmFhTzVCeHZtU0dOd2FROFNMNmR6SlhEZ29icmh4Sk9IQm01dVVrMnFOUDQ2TGF5UXVtYlc2S1dzcGtPdHBPZ1dsejh0WGkxRWtwRkdOVWIweFJ6QWxoZWZtZ3RMc1VnV3hYcUxlY3QtWk9qaTVjSTZPdG4yZi1XcEUtbjhEMUhEX3VMZkhuQllRWmVYNndYOWtnMUloYW5qR2NOUVBLNHo4QXZBWW1SM3JRQ1A1Q3FtV1RlbGZMd295UjBrbGtYbnMtV3ZqT2IxYWZybUpmWXhCYTNUdnB3c1pOOEJ5UQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Gov. DeWine looks back on political career ahead of final day as governor - FOX19 | Cincinnati",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3l2ajl6dkpWZ2IzN0V5b0IzNWlYcFNhWHR2bU1rRzlYWkltbWVjZlFhUkF0WFJYTVM5dHpYOS1qSm0tWmJMOHJtd2NIWmk4REQtMllGaFNJUkszandlVnpSWU10Z1U3M09mNGZ0SFRTQXlXMElFT1ppRUpYdEZLNVc4eGhTWTFCMk0yVkdvSmxIaHV0cXc4WDdpSXlpZ9IBsgFBVV95cUxNbGpERVlUZFJvUlNFcUtrS01PcXpBaERXLVVmNVJFcnQ5a0xoM0tGa0F5dDRzbmJGa2I3VTRkNndiUmJMMjUtS0hGSFpKbU05LXFWR09RY0FRdUtsZHliZXp2Mnd3cC1KTXBxTjNyU2pHUTBGT2tOLWFreWNrX3F6QkJjREtWV2hPLTIwcWtMdTRQYzl0ZWZuTUIxcTVIQWZNRk9EY01iY0xPZlpDcDZJMXhR?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says - dailyrecordnews.com",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaks0TmhMTDdKQWtYTVpmM2pkR00zRGVvcXMwVDdvZzBZMWZCQlA3bVZwV0xrRjNjczlTclllNmlmSGZPOWVfZW94ZG0yc0E4Y2hfbW9pS1dwdzhlbHNBT1RENEQwXzZCRm5KR0FlRmZFRFUxcVctNXU1aDdJNmxVd2Y0eXByclZfbUdBM3o0bVBKNjBDSWQ4em5YS1FpSDlTeVhrNldEQ0ktRmtVWEZ5dmNRcUtnejh2Mm44RmY3LXNES1ZqcFptTFRPSzNpTU8xRk5LX3B2QS1Ta2NVNVV5ZVNMUkIxQ3BRdzdmclRKc2ZKWXU2MExiSzRCTQ?oc=5",
       "source": "Google News"
     },
     {
@@ -137,44 +179,16 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio AG: Reporting process reason for unreported rape kits - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0NMRGJwcHU4YmRGWVVNYVdkcWZNQUI3VE5CZWZyWVd3a3VPU3NUbGVZcGV5QlVEV2tsRm9FX25ULUdkakNmYWk0NDAtVkg0M0VYX1VaWmlwQzhhelNsbGhuZkpla3ZVYjZqclZhNE5fZzR5bG9YTFY1THp1a2ZSSGwyOVF1RmxlZHJjUDZpWmZVaFlGNlNScDZSc01QWkRSd0lacVlmazJnV0NxUXJzNGg5Q0VjUTdV?oc=5",
+      "title": "'It was meant to be': Ohio bride hears late mom's heartbeat at wedding - kens5.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV0xzdnVSb2l2TFJFVUxnVnJWaHFpajZNQ2ljWUtlbHlfczVNbTZkZlBHVEtGY0hjd09lMXRhNTZFa3h6cldrekMtTlpWNHpSd1pFc0ZMMFBBUXczRWNGRFE0RDVJMkNHM3RudDZiY1JTMTVVSGh5SVRLckhtZDNpYjEwZDdjNWdQb01sd1llUFZHSU5YaWxIR2R1dG00TmwyTWQ4NzdQeVRIYmxMdWUtZWc1LU1lVDcwNTl2SUNHM2ZremFSbHVqVHg4SkNtV2xnZ3c?oc=5",
       "source": "Google News"
     },
     {
-      "category": "OHIO",
+      "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Duke Energy reduces proposed rate hike in Ohio, Indiana governor rips 13% proposed increase for Hoosiers - FOX19 | Cincinnati",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDVTSFpsYlV6UkVmRWdlSFFNQVZveU9wdVpySWpwVUNGakZJbnBEWUc2blJDak1BcU9jT3BxVXFVSVZKY2JJQmc5SU1UemJVTUxCVm81Qll0SVRyVUNvRUtwdjhaa0lFeExiaHdSX2ExZFd3LUlxMUNqUkh3Q3JTenFBbGhNTlI2X0VQTkN1VHlYd1Y4a1pTcHNfUHp3ZGFPc09VbllBOFBCd0tYT3ZTUUw1MDJyeEZRV3RqU2hn?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "After ruling in unclaimed funds case, Ohio moves to send $600 million to Browns - Cleveland.com",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYjFXYjdWeE5La0xkTGl0cDRXWEliMTJaeUtkMXIxemtmNGtTZGllQ3gzUUpsRUk2TXQyNmtfVmoxRG1YakNNZ19nUFFWM1RDYjI5amZ0WG1veENBMEYzclppeU9wZlAweTdqZ3NIcEZZUGlieDd0Z2hLTmIzcU9RdDJRS2lhRjlKNy1vcWt5XzNGQXRxenBpZVJPTVVFUnhwRktFOS1OZkpqMHVsMTlxRktiQy1qSjB3VHBKY3JhWUh6YmtvOEdWTk40ZnRTS0I5ZVFxUk5abE9ZQl94OEJxckNFUjNWb216SXJyVEFB?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Ohio resolution could roll back rule preventing unvaccinated kids from attending school amid outbreaks - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFA5TGMxNmhZMk16ZDRYYVJnNG1aN2xkTjZvOHdhWjQ5Wk5rcldHbEtfZWgwbEhrT2xObkt0Z3BnU05fay1KNTJjSVlsNjRZb1Z4VUI2RVFfQWwxR1ktcEhBeVNaMVR3MzZFS2h0aWZucEswY2x4bmN6MTVHX1llc3Y1OXVlVFhGazBfSXZpQ0xvT1BQREhwTlVERGVIS2pMR095R3h2SnPSAa4BQVVfeXFMUE44SHJlcmZTaFZ1WUlrXzhWV01sZUtpTGpHNXEwM1FUNFpGdHZwU0FhQlVaMEZ2UzNid18zbW1TdkZaUUNKTmVUTTJ6dDZKdVNaVlg5c3FFTWFpbTlIV2hGWXJqSkY2bjB1aWMybkpuX0pjLU5YZHRHMU11WmZBZk5DWHlLSnpMaTFQNHRLMXRVOExpSGRQaW5nSnVIdnpmTC1zb2p3bm1JS1k4RjhB?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio secretary of state demands resignation of local board over uncounted ballots that flipped legislative seat - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1pjNHplUTZTcUxObXFUNDdIUHJQVlFXVzh2SExoZ1dXWTVxQ01aNUpkMEJicU4xMDRNRDV0MkhWTWlkaEdTcnNqeTRmcFoydEl4N3NUMlJyNURBZWk1X1U1SEsycHk1UnV2LVFqR3VfVXRKX0R1ZUVjVW44ZjdyMloxeG05bUxja3hLWVZsREQtdnFESW9mSnlTeGViZlZqTF92RjF4RTVoX19mZ1MtaUZUaXJ2TXM1VkM5ODZCWQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Salvation Army Red Kettle donations down 20% across Northern Ohio as need grows - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNV2lSVDNYYk56Z1A4VWJZMUR1Qi12VGRkQnNJNFczMFlCWTl1WkdsbUFtODI4Sm9kRVZRaTRWSEZOeXFxeXZKbXEyaFFhOFc0dWpyQUFSUXUzeTV4V0FlNzVYU2k2c1JrdUpVeWx0RXNEd0xaM3Y4dDhHYVhyMU9TVmJ6eHRfQWNkMmo4N1luMlNNcVF4UXJQN3FwbkxudjJ3cXk3dDBpVVZkQ1YzWU1LUVY0M3huUm45UGhhY3BNUzV4U0lfRWZiejBvLThCQ1lzb3RMVFNJSnM2RFJkZU1xQjBfZm5wb21Dc0RsQVJNTVRvbldJYzZkbA?oc=5",
-      "source": "Google News"
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
     },
     {
       "category": "WORLD",
@@ -188,13 +202,6 @@
       "priority": "GENERAL",
       "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
       "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
