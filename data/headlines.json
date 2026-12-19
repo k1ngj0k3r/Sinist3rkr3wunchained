@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:13:54.628055+00:00",
+  "updated": "2026-12-19T17:38:33.250880+00:00",
   "headlines": [
     {
       "category": "US",
@@ -74,7 +74,7 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Columbus Division of Fire battles 2 structure fires on city's northeast side - 10tv.com",
+      "title": "Columbus Division of Fire battles 2 structure fires on city's northeast side - 10TV",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLXJWZEd3X1dqckY1UXBfbWl2M2lFTUVjNUhWSlY0SndaalhMYVhVeC1QM1hPeE5NWkFMSFJ6TDhyN0FfUHR1U0FiaDhPUFFjdE81cmc2WDI0VUVwRUM5NGQzUWQ1UWRqcFVxSXA0eXZpdXBwVUh6amJiSkM1eTVmdlRxSURWMFk4NXM2MTlHMGI4R2JZaUFpcXBNZHFsOEVlZnl4Z2QzRGxrSWdOZTYxa00wV19abW9XWVM4S2VXRm9SWkx3Sm5Db3hUaGt3Y01qZzM0R3B2M2J6UTFwV2ZTVw?oc=5",
       "source": "Google News"
     },
@@ -116,13 +116,6 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Columbus schools approve closures, budget cuts - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbUhNclBXUlZ5UVFwd1VxQ2VkUjNGck9qdXpDVFJlQ0Y2R1BlS2VWZ0dsSERsWFlVNEZKN2hvc195N2RfSEw5dXJNVDlGRGc1VURqV1lBNnFyeTNTM1Q5SDVQU0RRV1hqRWZ1SXFFUnpid1RWOWRhUmFaUU5BVW9CU0d5NEphdTA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
       "title": "Vext Buys Columbus Site and Closes $2.4 Million Mortgage; Seventh Ohio Dispensary on Track to Open in Q1 2027 - StockTitan",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONWVDQ3JwZzdUTXFFam5NTGxmR1pucURXalhOLWJPVVJRNjI1QU9rZFhJeFlNblpGN0U0UFBiNl9pMk5VVmNmV1p2M3MtaWU2d3dSNDFLQnZXZ3JoOTlPNzhod0UxWE5leWU5bk1BLTRMSllUV1dLa2VUUU1GRWZKb3RqRUF4U0UySU8tY3ZqNDhmUXg0UXZSUGdFbkhuSjRLZldHaWE2TjdTcFpKbTg2anFKWDRjZnFGN3NGR0dxUDFZZw?oc=5",
       "source": "Google News"
@@ -130,8 +123,15 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Oak Glen stays in the fight against Ohio small-school power - The Review",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzRrZy1ROVl5RkFhOThsbmtFOUx1Ml9OWjVvVWExRVhJbzVMeHByWDkwbGs5c2lyZTBiU2hqdEtDNXByaTVaMUoteTZGdTF2UzN5UTVjZUdxTF9ycDE0WDJOVUpxRGx2cjgzVVF0VkFtczlkM3NFcUY0RVFJSnJ1cjdXc3U1LWowWW4xZXpxRHdZa0RjSGlNR0RIaFhGNHRKaTQ0T3VYdkRPcGgtX3BTalVJWm0wbXlV?oc=5",
+      "title": "Mike Dewey reflects on a career of changes and goodbyes - Your Ohio News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLU1Zb29UVjJMTVV5Wld5UmtwZURMa2lKRXlKUHhTQUJMVXFQbHlXYWxRN2tUYW9hcTladDl5dEY0bllsMlJBcHZMUXBVcmY1V3BCa2dzY1hhWUFTelRlVmRrSnZSY2x1QmtKckRacUJMVktGeUpqTUFFQ2xyeXBsV3YwbGFabXQxTWJDRUpqYXpjNG9ORWFj?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio \u2018house of horrors\u2019: How 16 \u2018almost feral\u2019 kids were kept hidden in plain sight for years - WRGA Rome's Newstalk",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGVRcHNUZUJsekx0eFpMTThwUXZaS25DbFNvNmRZVEpIbm4zUzUxUjJOcDFkVFJkU3ZiS1NmVjhueXNWb2xFUHJUUXRCalBqbTM0MVdNSkhmMTA2b21QTVdyTUU3OHFZdW4yUUdFVHpSQjdBZHRjNGhuWENJR0VOQjBjNlRzR05mVEJ2emY4NURZcjg0YVY5clNxdmJuenkwQk5qM0VDUGIzSE9wa0ZldTJGcUlBQkZoZUFfOG1xbDNCMjQ?oc=5",
       "source": "Google News"
     },
     {
@@ -139,6 +139,13 @@
       "priority": "GENERAL",
       "title": "Martins Ferry\u2019s Giana Chirpas Signs With Ohio U. For Softball - Martins Ferry Times Leader",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMW41ZjV3eDFLMUJQdDNxckZwdnJQRURKZURCZzFzcUlBVWVybWxGMk1NVXVWWVpzeDZ4SGkxM0xkV0taYm5zcXlJeHVUbTRQWmF4NnJ5S2pjVmY0LTE5YTM0cHJ2R3ZGeUt3eUF3ZTVueE9oRTNHM0wxNWVZeE52Ung4R2wxdmJBTWRERndOSlhSX084aUtWbTgwX3RRc09oMDE0Sy1yd1hYT013MU1xdV95cGpCS1JENE1RNWV4TQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Oak Glen stays in the fight against Ohio small-school power - The Review",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzRrZy1ROVl5RkFhOThsbmtFOUx1Ml9OWjVvVWExRVhJbzVMeHByWDkwbGs5c2lyZTBiU2hqdEtDNXByaTVaMUoteTZGdTF2UzN5UTVjZUdxTF9ycDE0WDJOVUpxRGx2cjgzVVF0VkFtczlkM3NFcUY0RVFJSnJ1cjdXc3U1LWowWW4xZXpxRHdZa0RjSGlNR0RIaFhGNHRKaTQ0T3VYdkRPcGgtX3BTalVJWm0wbXlV?oc=5",
       "source": "Google News"
     },
     {
@@ -157,37 +164,9 @@
     },
     {
       "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Gov. DeWine looks back on political career ahead of final day as governor - FOX19 | Cincinnati",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3l2ajl6dkpWZ2IzN0V5b0IzNWlYcFNhWHR2bU1rRzlYWkltbWVjZlFhUkF0WFJYTVM5dHpYOS1qSm0tWmJMOHJtd2NIWmk4REQtMllGaFNJUkszandlVnpSWU10Z1U3M09mNGZ0SFRTQXlXMElFT1ppRUpYdEZLNVc4eGhTWTFCMk0yVkdvSmxIaHV0cXc4WDdpSXlpZ9IBsgFBVV95cUxNbGpERVlUZFJvUlNFcUtrS01PcXpBaERXLVVmNVJFcnQ5a0xoM0tGa0F5dDRzbmJGa2I3VTRkNndiUmJMMjUtS0hGSFpKbU05LXFWR09RY0FRdUtsZHliZXp2Mnd3cC1KTXBxTjNyU2pHUTBGT2tOLWFreWNrX3F6QkJjREtWV2hPLTIwcWtMdTRQYzl0ZWZuTUIxcTVIQWZNRk9EY01iY0xPZlpDcDZJMXhR?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio House Sends Philip Wigal\u2019s Law to Governor, Strengthening Ohio\u2019s Move Over Law - Ashland County Pictures",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYUExZnFfNjRTdWVNYU1aTVZDNGc2b3h4bU1tTVJmOUhReS1nQVFlRUVqSzBpSFZqQnpFaU0zMlM4NU1vVmFQUmxUR3VCbDNSRC01VEdkNnJvNzFoTHRrek9vVDVvSFJIY0hRQXdXNzdOcnV1VGd1aGZEemkxcUhzLXBfY2l6RkhORTUybWVHQXU2NlJHd2NlYURBQ2l4Rk9iblNYSm5FWURqb2RfMkVmX1ZNOHhRZw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "'It was meant to be': Ohio bride hears late mom's heartbeat at wedding - kens5.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV0xzdnVSb2l2TFJFVUxnVnJWaHFpajZNQ2ljWUtlbHlfczVNbTZkZlBHVEtGY0hjd09lMXRhNTZFa3h6cldrekMtTlpWNHpSd1pFc0ZMMFBBUXczRWNGRFE0RDVJMkNHM3RudDZiY1JTMTVVSGh5SVRLckhtZDNpYjEwZDdjNWdQb01sd1llUFZHSU5YaWxIR2R1dG00TmwyTWQ4NzdQeVRIYmxMdWUtZWc1LU1lVDcwNTl2SUNHM2ZremFSbHVqVHg4SkNtV2xnZ3c?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says - 10tv.com",
+      "title": "Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says - 10TV",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUEFDSllMcF80MEZNMFdqazNnZ2h5dWdzYlN4YlZYSzBpV3dtNFJ3V2xsTkFyVHJ6dk9JWkxaSHM0bnpFSC1ZMzRha19FMWxFbmU1dGpYXzVqZU01U0NwaHlMZ3FCQy1mY3pUdjVrT0w5eVJnbXZibTRWc08ydXFrTDZWWlVvd245TnFXMDBKN1M5cWMyRnE4WDhQempsVlctdTFkQUtPSXZ5b3oyVHIyTUpZblExR05xR01BSURkLVF4ak15UHdOcDBDVzNQRGpWSDFlQTBteUxjd0FVWmxnbzRFelVDSG5MelJ0cDJTam5jRXhiMDVMM09B?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "2 attempts to compel Ohio libraries to move sexual orientation, gender material fail in lame duck - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONGRIWnRndy14am5QR2xWcTlYbFNCT1dOb3RNVktOdFNyZlVxX216YXFLZl8tcGV6dHZXal9LcXhPRzRrWllqX1FLUzJXUkNxb1p5QWoyZ0FFYXQxWmRKRFpyZGduanBKR05FQk84S1ZWc0tweDVvMndUZmtudEZId2t0ZmRnazBWV2ZVUXVQcU9rdVVCMFJzYnM2c0hwWXVpNE50cU5ZdnZKQzJUQ0xJSGh6ckFhN1B3bEpLb2tuMnR2S0xJcl9YNW1MN1NhZTlDemozRnNKX3ljSWJCYVVPbjdXTWd6cmZ4SXZFUE96aDJvcU5ERlItUHF2cVNJN0E?oc=5",
       "source": "Google News"
     },
     {
@@ -198,17 +177,31 @@
       "source": "Google News"
     },
     {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Man charged after SWAT response, bomb threat at north Toledo apartment - WTOL",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOREo4MF9IT3dpZDFKODNic0ptM2JjZlU2d29naFU5SjdJMEdqVHNGb043dkpzRTNnYTRTMnRhV1JIYTRENUFRNWNYVUVLck1sQnJTeUhhMDg4emlpZXF2ZGF0RjFsaUYzdXVkWnpOelVHdkJ5bVpOd2hOU1lRSnZYamtNNE4yV0pnaFBwdWRZR1VXcXNqRHJ6ajF2cnBtZm1TUE56S3M4UjB5MVFqNTVMX2wtaFJwN0lOYTFjZElCQkx1TU1mWFBGWnJyNU1BSkpYNFdHY0F6aTZtaGhiZ204QmNNci1heGtZdV9yLVJNX0ZVNnR2OWFaTUdGbDVqdlhjVHVMcFJRSQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Gov. Mike DeWine reflects on his time in office, policy decisions and what's next - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOEFNdDBOS2FKYnRMcFRBWlNXQUJpQ0FJeUJNTzFLOFZKUUVwTWs2UGVwZ0dGQVExU3BCV2xpZHFtVTJ6OXlES1ZZQi1fSWlTQkZSdDhhSXhydldrdTFvdU84dHk0T1RLb280RWJPREptQW13SHdJaTcwWmN1UThrTjFwbHZLUEFlU0JYeUduVERxNnRfZ3k3Zl8zOW9HNFB3SHZ6aW4zQzRjSVZPR2JYb2xhcjlmWlg3aXFfVERmRS1MNGY1MG9Dc0ZTM2pBSGtlMjR3aWVqMTFoMjdnV1d6S2FLTWloMTRvdWpZdlNhVTFDUDVUek1nV3RfaUN6bU0?oc=5",
+      "source": "Google News"
+    },
+    {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "US says thousands of Somali refugees could be deported",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -221,15 +214,15 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Fiji extends state of disaster as El Ni\u00f1o fuels severe drought",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
