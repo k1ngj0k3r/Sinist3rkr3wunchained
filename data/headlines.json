@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:16:08.899405+00:00",
+  "updated": "2026-12-19T06:18:51.970855+00:00",
   "headlines": [
     {
       "category": "US",
@@ -39,6 +39,13 @@
     {
       "category": "US",
       "priority": "GENERAL",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
       "title": "US man who faced nine execution dates told by judge he can walk free from court",
       "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
@@ -65,17 +72,17 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
       "category": "OHIO",
       "priority": "GENERAL",
       "title": "Ohio State hires LSU's Blake Baker as defensive coordinator - Spectrum News",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFh5blRwZU1nMU9FNThjUWVjTkdqWmh3RkZTTzdocjQ2X0xxQnRIWlRhcmxvRGhxNU4wTUd5MERBYlJ0RTA2YUdrU0llLTZMOEhVVkEyMGR6Sm5MdzVaWjFmMm9lNm4tRkxnak96S29TcVVlWTdCV08tWlVhbVROdzVDTmRELWprWndLSU9Qb1h4cThWRWMyS0VEMi11VkpXdTNjVFZwUVliLVlzQkJaWlNzYw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Ohio mom charged with killing 2 girls in fight with daughter is accused of firing at one who was running away - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNEFma1BIamlpSkNlNDh2SkJKM0NLVENyS3ZTdzMzaHJKWE9BdmJFZEMyRHR2b2ZjcnZZbWhzeUNYeEUtc0VqenRCV0pPclZNOFN3a3VCWUY1LW5sT19EZjdFbV9CdE1UNThnTlR0bTBOVTJLeTFOVXhxZVQzR2gtek5RQ0lvd1Z1V3lxc20wMktRbWR4LUx0QlB2NzRvRlhKX2JodW9RSnVsVGVQamwtY1M5d1N5ZE9UWUE?oc=5",
       "source": "Google News"
     },
     {
@@ -94,16 +101,16 @@
     },
     {
       "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Ohio woman ordered held on $1M bond in fatal shootings of 2 girls who were fighting her daughter - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByTTRKTGNXWF9UY3JCMWlUMUNBUXk2UjMxTzN3X1NkVmw5VmZjSVlsZmZRa0Ezb1d2elZwaGtwWTNxMVVXUWpUbkdkSGdKdEtHR3NOTkdOVzNTQUNrQVZ1bE51bExUU0NVSGk1XzFudw?oc=5",
+      "priority": "GENERAL",
+      "title": "Investor behind $50M deal plans to keep buying in Central Ohio - Columbus Business First - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXpoNzFIVDJEd1ctVUpxVTdDdGVZajdiQkhPSVo2ODlJN1JWMEZ5cnlkeUpDMllpbVhISng4a2J3Nzg0SVNaUHhpZGtONWRuN3V5bWZsaG9MbWFjOWt4ajRWczd2NXpMUkhBOUxTRHJJQnZUZFk5emh6SFUweDVrVFFOVkJOLVNOc3dIR0RJTkY0bXBXZ3RxNVUxa09LdGNUMlE4?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Investor behind $50M deal plans to keep buying in Central Ohio - Columbus Business First - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXpoNzFIVDJEd1ctVUpxVTdDdGVZajdiQkhPSVo2ODlJN1JWMEZ5cnlkeUpDMllpbVhISng4a2J3Nzg0SVNaUHhpZGtONWRuN3V5bWZsaG9MbWFjOWt4ajRWczd2NXpMUkhBOUxTRHJJQnZUZFk5emh6SFUweDVrVFFOVkJOLVNOc3dIR0RJTkY0bXBXZ3RxNVUxa09LdGNUMlE4?oc=5",
+      "priority": "DEVELOPING",
+      "title": "Ohio woman ordered held on $1M bond in fatal shootings of 2 girls who were fighting her daughter - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByTTRKTGNXWF9UY3JCMWlUMUNBUXk2UjMxTzN3X1NkVmw5VmZjSVlsZmZRa0Ezb1d2elZwaGtwWTNxMVVXUWpUbkdkSGdKdEtHR3NOTkdOVzNTQUNrQVZ1bE51bExUU0NVSGk1XzFudw?oc=5",
       "source": "Google News"
     },
     {
@@ -116,22 +123,8 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "3News at 6:30P - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYVZMdGVrbmxtUGNsTHRrM05hNngyNDBOeVFkOF90LTBydE1oSHdUalliWmZZRG15ampfX1lycnRBV3NMQkFLai1CUGVwQWp1TUUybE9zWkRubElQdXYwTTB4VWQ5cERXbWdPZzhla0hZTHlKbHJ1QkpjUTVLU0k0SHl5REN6c0pfbkNCRnFvWG9SaFR6Mi1GdVdnYXVwZw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Bill updating Sierah\u2019s Law heads to Ohio governor\u2019s desk - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORTRseXlTQ19mYXA2Zmd1MjlPY1VCM1I1TTdwdE9ONk14ZUNLVHZIWkNLT0pCTFlUVWdRVm8yZUs2YWhDNkRYaGtqYklmYnJoZ1JwbktxUWZFcktGZVpKR0pVWWhTODRoV0MyeTVPVmwzbkdYSjZNNG1WMXhjeHRyM0pRanRla3RQRGhCTGI0eWxDVENHTWxlakduNklYWFJIMTliSXo2Mjk4SDZFU3pqRWlsQk4?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Gov. Mike DeWine reflects on his time in office, policy decisions and what's next - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOEFNdDBOS2FKYnRMcFRBWlNXQUJpQ0FJeUJNTzFLOFZKUUVwTWs2UGVwZ0dGQVExU3BCV2xpZHFtVTJ6OXlES1ZZQi1fSWlTQkZSdDhhSXhydldrdTFvdU84dHk0T1RLb280RWJPREptQW13SHdJaTcwWmN1UThrTjFwbHZLUEFlU0JYeUduVERxNnRfZ3k3Zl8zOW9HNFB3SHZ6aW4zQzRjSVZPR2JYb2xhcjlmWlg3aXFfVERmRS1MNGY1MG9Dc0ZTM2pBSGtlMjR3aWVqMTFoMjdnV1d6S2FLTWloMTRvdWpZdlNhVTFDUDVUek1nV3RfaUN6bU0?oc=5",
+      "title": "Northeast Ohio weather forecast: Enjoyable and dry weekend on the way - WKYC",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSl9zVHhnZTdxZWVUVVJqc3hURl9FeVIwLUJBdkRVUE5OaWU0Vkk2T25hQVFjNVIzTVdxOGpoMU9ERUJrZDV4UDc3QXE1aFlrWWw4UWNHRzlwcnRoenJDM0YtMm54T0xkQWVKRGU4dk8wTnFpM0RxMFJLcGw5cGpDWGxwZFhteDlrSEpjMjQzWFoxdU5FaTVlelVsLUl5UGxwN2R6YmVZZ3oxOWJBRXBUV2JTY0xFeDBmdVpabVM1cFBoamFkVTU5WnJjbW1OU3oxOVZxblRpLUF6M3V4eXJDX3NkdWI0bzQ?oc=5",
       "source": "Google News"
     },
     {
@@ -144,15 +137,43 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says - The Killeen Daily Herald",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdW9LMzlQVEhJaFRnQWtEdkJ2VV9MZ0xuTjh0T0YxMFQtZWJJWDlRd2tZd3IzTFl4SWgwNVM1WmszcThmak5nM0t3VElhQzBwWHRLVEFuOFJRWEtRNVA2a0F4WGRIclczcjVvNjhONlpzV2IzSDdGTmVCUUxuTjJYdFYtSy12cnRiSHBjM1BYY1BraWc1ZUdGR19nX25BdDMwSXltcmVTcXM2dy1wclc3ZzN3WXJMVWJUTUs3ZGw5S2xOMVJCRGowYmgwWjNHYTF5YWxKR2xWN3pObDJQV2swQklXbHNERl9ZeGJxYQ?oc=5",
+      "title": "Ohio woman ordered held on $1M bond in fatal shootings of 2 girls who were fighting her daughter - WPXI",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSF9HNDNlcnVtMTBYZjBSVTdyV2RPY3hwSmZ0Z1haa0E4R0hsSmVKSzVXWF9jeUpNQUR6TTF0bkR3MEN5ZzlQQ0cwUnZpUEFJaTljZ1k0T0FjODBYVnVSaTFYOFZpclZfcGJ6WDI4aVlBNnlmb29FaE5QYnlXVHBrTTlGMFR2R29p0gGcAUFVX3lxTE1POGJQd3NmY2k0WUNGb0hLV1RjaFNSaXdWMHhvYTAxRFpBdzhPQ1J5VnF0eElFNWlMcDh6cU4yLWFHeXdsMHAweERpZzIwbV8wVkMyOGJTR0FZZjZJbnVtRjd5VUZUZ3hmV3VqZUtKUjVNbXhVSFJPUlFRcDB6R2RfWXJBSEVqX2ZzVXJlUjJvbkpEYnAyMGVDbUhxOQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio lawmakers approve new tool to track tax revenues, expenditures for 6K governing bodies - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMkFnTVlwNjdVcTFiWnZXUmFRYXN3TVBURnkzY2pVRXNHSTdUUmFhTzVCeHZtU0dOd2FROFNMNmR6SlhEZ29icmh4Sk9IQm01dVVrMnFOUDQ2TGF5UXVtYlc2S1dzcGtPdHBPZ1dsejh0WGkxRWtwRkdOVWIweFJ6QWxoZWZtZ3RMc1VnV3hYcUxlY3QtWk9qaTVjSTZPdG4yZi1XcEUtbjhEMUhEX3VMZkhuQllRWmVYNndYOWtnMUloYW5qR2NOUVBLNHo4QXZBWW1SM3JRQ1A1Q3FtV1RlbGZMd295UjBrbGtYbnMtV3ZqT2IxYWZybUpmWXhCYTNUdnB3c1pOOEJ5UQ?oc=5",
+      "title": "Martins Ferry\u2019s Giana Chirpas Signs With Ohio U. For Softball - Martins Ferry Times Leader",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMW41ZjV3eDFLMUJQdDNxckZwdnJQRURKZURCZzFzcUlBVWVybWxGMk1NVXVWWVpzeDZ4SGkxM0xkV0taYm5zcXlJeHVUbTRQWmF4NnJ5S2pjVmY0LTE5YTM0cHJ2R3ZGeUt3eUF3ZTVueE9oRTNHM0wxNWVZeE52Ung4R2wxdmJBTWRERndOSlhSX084aUtWbTgwX3RRc09oMDE0Sy1yd1hYT013MU1xdV95cGpCS1JENE1RNWV4TQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Pedestrian identified after being hit by truck on State Route 11: OSHP - WKBN.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXgwMThoNVpNc0dVNG5Tem43T3EzNnVQTzJWRXQtVTBUXzFnUmtSSjEyUVFFd1BrN0hiVW5MSV90NDVpUEVMZEF2TlVGeXFEbzR3MVdLMzFHQzRSZ21STzl5a3g3WkZxbUoteUR6eFNDMEtsQTZuTFZ0Qm1nQ2N0LV92SE9lR2FkMUo4SndEdXphTm9ZemNqY09OOGtQTTFpMURsLW9IX3YtNGd5WDZaLW02NmtRcTB5eUVLRGVGRlBFZ9IBxwFBVV95cUxNcGQ2eHY2YVBaV1BadGYxdk9FTWd4UC1fSThjMUtnYlVLaVNMa0Vybkh4YlFkdlVuVzFVRlBfWnZybkxYdXBfa0JmaWtRUEtZNEpGY1ZTeFJwTEhVVldVQUFxQU1Ja2xpN1JFbkpfMk8ySTNNaGtIVmh1YkxEUHB0WGNsLWxUcHJIRHVOUjFEUzc0eTFJNFhJYWJVRVZILTdwU1BVXzJEM3VhRF8zenNkUE5DVl9ZWThkSTZTaWdQQ0tlQTFyOEc4?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Gov. Mike DeWine reflects on his time in office, policy decisions and what's next - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOEFNdDBOS2FKYnRMcFRBWlNXQUJpQ0FJeUJNTzFLOFZKUUVwTWs2UGVwZ0dGQVExU3BCV2xpZHFtVTJ6OXlES1ZZQi1fSWlTQkZSdDhhSXhydldrdTFvdU84dHk0T1RLb280RWJPREptQW13SHdJaTcwWmN1UThrTjFwbHZLUEFlU0JYeUduVERxNnRfZ3k3Zl8zOW9HNFB3SHZ6aW4zQzRjSVZPR2JYb2xhcjlmWlg3aXFfVERmRS1MNGY1MG9Dc0ZTM2pBSGtlMjR3aWVqMTFoMjdnV1d6S2FLTWloMTRvdWpZdlNhVTFDUDVUek1nV3RfaUN6bU0?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Mom Pleads Not Guilty In Fatal Shooting Of 2 Girls In Ohio - WGY",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORkZyNHVjRk1qRGpiUWpWbzBMMFV4MlRHSTBOb0pvb3pmTmpVSnFnNmdGRlpWdUswTVN6QjhqRGtQOGJnZEVQazB5Wl8yUWVrYzZ5M1ZtY1hNdnBDWWxWb3BncjJCVFpXNnM5MEMwS1B3SzVvMWRQVzY5RmwtUDlNY1M0M3c5STZMSXBiblNNV05FeUZ2MFBteDdDWHJ6RlE5TmxZ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "'A huge win for Ohio': Sierah's Law changes would expand public access to offender database - WTOL",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWmc2bU5lcS00VFNmajRYUzNXVGVSc1pNVjB6RGJjd1BnTUJIRDRQcUxncUUtMDdFblBFRXY5Y2RpT3prS1dSc3hlWVJWejNDaFI2S05IQWZXNVBQenIzTnlYTS1Sa3ZVRHEzQzFwZ3RYcnFyakhqWmZwSS04TnZubDRRTHluZlpwUmMyN0ZYd29pSjJxa0R3UElWVDhXWVUxdEF0Sk9pdE1OM2hoOGtOX0lPZ0hkUy0wQkJsWHIzZGpXdUNXTzBFeVNuZzFKTmxkOUxJanF6cTVPNzZQV3YyQVFNeXQxX2JS?oc=5",
       "source": "Google News"
     },
     {
@@ -164,37 +185,23 @@
     },
     {
       "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says - dailyrecordnews.com",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaks0TmhMTDdKQWtYTVpmM2pkR00zRGVvcXMwVDdvZzBZMWZCQlA3bVZwV0xrRjNjczlTclllNmlmSGZPOWVfZW94ZG0yc0E4Y2hfbW9pS1dwdzhlbHNBT1RENEQwXzZCRm5KR0FlRmZFRFUxcVctNXU1aDdJNmxVd2Y0eXByclZfbUdBM3o0bVBKNjBDSWQ4em5YS1FpSDlTeVhrNldEQ0ktRmtVWEZ5dmNRcUtnejh2Mm44RmY3LXNES1ZqcFptTFRPSzNpTU8xRk5LX3B2QS1Ta2NVNVV5ZVNMUkIxQ3BRdzdmclRKc2ZKWXU2MExiSzRCTQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Ohio woman ordered held on $1M bond in fatal shootings of 2 girls who were fighting her daughter - WKMG",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ0Q3YS1LU0pUQXBDNTkwX1pNeEZBWEt2eDBnQVFvNktiaHBuSmpTWm5fUG9tRmdSVVFKT0FWZ2dwSUhORllpN015WWlkU0ZTYTJJUk5DTkFIVWdtdXNFXzVfR2dMNklEenBxRU9aUkI5SFZyOHdGU3ZiVC11QkNtY3JHTlhJQ1hOcXUyTEtDWTllNloyeWF2dUVDM0Q5MXdMS2Flb0NCWlZnaHFfczRMZWJfM1M3Z0FDWjVWZThoaFZiUnVvZnFJRHB6TzVrUXZodzhfRHViWHhCT0JGanNBMm5YY3k?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "'It was meant to be': Ohio bride hears late mom's heartbeat at wedding - kens5.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV0xzdnVSb2l2TFJFVUxnVnJWaHFpajZNQ2ljWUtlbHlfczVNbTZkZlBHVEtGY0hjd09lMXRhNTZFa3h6cldrekMtTlpWNHpSd1pFc0ZMMFBBUXczRWNGRFE0RDVJMkNHM3RudDZiY1JTMTVVSGh5SVRLckhtZDNpYjEwZDdjNWdQb01sd1llUFZHSU5YaWxIR2R1dG00TmwyTWQ4NzdQeVRIYmxMdWUtZWc1LU1lVDcwNTl2SUNHM2ZremFSbHVqVHg4SkNtV2xnZ3c?oc=5",
+      "title": "Ohio House Sends Philip Wigal\u2019s Law to Governor, Strengthening Ohio\u2019s Move Over Law - Ashland County Pictures",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYUExZnFfNjRTdWVNYU1aTVZDNGc2b3h4bU1tTVJmOUhReS1nQVFlRUVqSzBpSFZqQnpFaU0zMlM4NU1vVmFQUmxUR3VCbDNSRC01VEdkNnJvNzFoTHRrek9vVDVvSFJIY0hRQXdXNzdOcnV1VGd1aGZEemkxcUhzLXBfY2l6RkhORTUybWVHQXU2NlJHd2NlYURBQ2l4Rk9iblNYSm5FWURqb2RfMkVmX1ZNOHhRZw?oc=5",
       "source": "Google News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -207,15 +214,15 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "title": "Fiji extends state of disaster as El Ni\u00f1o fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
