@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-21T15:12:26.606369+00:00",
+  "updated": "2026-12-21T22:38:00.296672+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -11,22 +46,15 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-      "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
       "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -44,32 +72,11 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Watch: A look back at Frankie Valli's life and biggest hits",
-      "url": "https://www.bbc.co.uk/news/videos/c9144zv6ej3xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
+      "title": "Rally House building \u2018premier location\u2019 near Ohio State - Columbus Business First - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYlhzbkZCcjRtU3JCNkpFUFpJb1Y5UUgtUjdTSnlpMkxuUS1TQjJ3N1R2bVU5QjJERk54STlQUUc2MWY4bWxPOGxrOWF0TFNsRklKUmlRM1FNSDJvQ1ZmaURxV0pFdzlFY2NLUE4ySkZRc1NuZ01BUUt3ZEhUNk9SV1N4dGJoX2pjLS0zYklwemVIWUFrVW1vLXdxRXRzTjc4dnlubGNyZE9WV2s?oc=5",
+      "source": "Google News"
     },
     {
       "category": "OHIO",
@@ -88,6 +95,13 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
+      "title": "Advocates say landlord protections in last-minute bill hurt Ohio renters - Ideastream",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTVo2TE96S0dyb19icUtGYWNYN3JNdzNSZ3RCV1NtUnF1b1N0NUpvekcxYmo4M2pOcFZzNkZfSWxiLWdqMVF1ZW52TkJmbEFPNGdzSHQySFJkZFE5NTh6eU1qYjZTc2k3OTBKbHhzZjI2TDgwTHdvamQ2aDFmbUh5T3o4MlN2ZmdWZHE0dzZ2M1NFNldrc1NwWUxMM0NaSHFWUnhOVWNLdWprOXFCZUtB?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
       "title": "Ohio joins 13-state federal complaint against regional grid operator PJM - Ohio Capital Journal",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM1p4Yk5HWHZMY0JacWVPWWZ5M2JiTWdzemg3UVh6RlpzQy1xWDB3QVdfdUlNQ1hwMHExaEpJUzZhYnlSTzEtbnFrZVN1eUQxNUpaRXl4anlES3czeU1GZUY3MkphcGFhSW1zQ1psYWExNVBNNGp2bzRDc1JFZWxNcjFPVUoyM2MyclBjM2pscEw2bUdJb3RMYXhqMGNGVUgzOTdfSVk0UWhwUXU5cnJLcGktbzJDdw?oc=5",
       "source": "Google News"
@@ -95,92 +109,85 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "The Big Picture - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2VqaTJockNWZGswLTR4R1J3T0NQX2FvaTRFN1JjXzRVbDhFUzhTaEZ2Tzg4Q3RES09Jb1RKeWoyUnpXd0Y3ZDMwTFBUV2hJVlZHWmFwcFdoQmpndmVJcXRsSnhZRngtUlo1amZEakUyc1dTLTVpVVVsLVowei0wVlJwdnZVT19JazZnbGFUZVdSZmNfNlZOYkEyeVVMNWNGQVE?oc=5",
+      "title": "Ohio State Fair opens 2027 poster contest with AI ban after last winner drew backlash - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWmk0bGtKT2RsNi1HS2RsbmE4VFlUUTJ3OXUxdmF0M195bzRzTU92STAzaVNtcG5NMm1BRFdKSFI0dVdHU09zSWVfVTBFMUNlNTJxRmxzRVplUmdDTG1ialdZWjhEbmpIRXVRZFdiXzRKOE5xS3djTFl4My1UVUlkOEhuRzc0OW1UdkRrN2Q1VnpBLVNvZWJZRGwxdkV3YkJIV3g5Z1RtWkJDWTFyamx4TkdZaTdwcEdkcFB3WW9EOWVqWVZEX2hoUFZSNFExZw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio Supreme Court rules cities can't ban flavored tobacco, vaping products - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNFhHM3hCV0lLbmMwNDg0T0RoSUJlYU55MUFib2NOM1pxRHRZcEZUV0JQREttVXk4b2FVTVc1c2F3OW5jVFVkSmpDelN3SVF3R3F5ajFaTVNCcDlGYTJDeHdRdE8yUzVuR1ZpQ0tfSXZHNE5nSHpqVXRrQWZ0N0FtQVJwbWhHUmVqM0VTTEJJemtXSURZd1k2bmM5ZkN3djdUS25NVnozN0lDZ1B3aF9JejJid3hFLU83RGZDUmRaNGFkZFJQNlBMTWhsU20?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "East Palestine, Ohio, resident weighs in on fears following train derailment, chemical spill - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRWp4SExST1lBSVNmWTdRc2dpVEl5cjNmRHpxeFpsUVBEbWJCQ05CeUY3b2hPdjNuRHR3dkk3NGoxbzZ0N1h0Nmd5Q1dCM3FVT1d2VDk4LWhkRW1pcEtoT0Y3WE1zdF9JTjIyMlAzWkVrbVAwSWNPeU1ValdtS29xLUR4XzNMUF9pd21KNTVzOHEtbjlnb1hPekdLamlXekg00gGmAUFVX3lxTE9UUTQ4YldkUDc0dlpaUGgyMEVBc1hZWE1Mc2RpS0hGS1lqNElhbC0xZFZoSmhGR1pmdXZEVjZBMm01akNCMlFFWHVJS01pR2NQYm53eUhESW1XMWRIVnBPTThsR1kyTTRHbTV3QnhkRGllbkxRNlotM3VoWm1QXzFwUzNFdGNTMjJhVWNLTzkzdXJxd2hBNHI4eWdpWWN3a0NZUkd6QWc?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Central Ohio woman arrested after alleged road rage shooting in Summit County - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYXNsUDhzZnNlNmE0N0lwUlRfVGt3Tk5aZERsUzZRd3Q2ZnZPdWx6YVFaR2VNREFTUlNVdnZES0Exc3ROdVBOb2Q0WHcxaWd2SHNfOHd2SmdnN3JOWjFMYXhnWUJtc0RSemJQYzNvQVdaRGZHTmJxZ2x0NDV5aGNqNFVreFFzbEMtaUhsWl9GRWpOZ1A2eTNwS0VRSXozQ2lUMDhFMkM3eldCR3d2SWpKSVMyV29vMmRtWXhwQjlwZGxHamVnMFhDTFA0ZnY5S2dqYWkzZ1R0SQ?oc=5",
+      "title": "BREAKING: LSU safeties coach Jake Olsen leaves for Ohio State - On3",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeHpwQzBwWXVXMFpPYVNQcUdIakozTk9KVVpfTkxuRlprTzRodWgyR3pTdHc1eWtzblFyckZNSXdzN25MY1BSNDdyYnJQcWRIVFFQcmdVQTZ0ZFR1NnV1WUVmVVdXb2w4eEJMZXlMMkFYNnVfTG5pT0xIUDVleTl6YXJxQnY5eXhPMDlyTHJPTGxhNmZxbmJIQ2xhSmNYbENhUDQ5V09n?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth - Martins Ferry Times Leader",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMnBXR2xIS1FyM1Z2M2dKSFZvd2ZzQTRpUGxaN09aVk5ydFB6ZGdZOEUxNGJWd0g2WUlGa1lva2lsQjY3NkY5UE1XeEt6UlZBaVJVQ2E5NE1DVUJkeUxVMkxIQWIxbVAxd0ZaUW1yREdkZHNRZnFEalFEOTVEZU0zdjdCa2lnb1F1ZkxVeTFmWjdXeWFkeGV1TVd5T3RpVlY4RDlmeHJWWVo1MDVXZ0VVa2hfanprVWRmSFpxZXcxcVNFWW5uS2pWb1pESloxcm00NFlkOTVESHNZVUtYVlBPZnc5SnJpQQ?oc=5",
+      "title": "Three big changes are coming to Ohio schools, Dayton is already seeing results - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmVnR2NSMzh4b3oxcUxxYnJvSkhDNkpXVUlRbUZMcXlHS0luNGpqTW9sUkVqQU1BVm0yRHk3a1pORUxkbVhVanAzR1hHVWxmeWhaczdXXzE5ZFFYcmVReWpEOGNaS0FrSXlPb0dvOUhRUHd3SDdFSENNTE1GWVhISkVfX1p2TmwtSFVKQ0VqTzFIRjBsRE50aXUtTmg5Y183aUpRV0tNd3A?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Struthers City Council opposes suggested changes to library system - WKBN.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc3VlR0I5aFFKUF9reTRScDFjZGJKYXg0a0hlVktxdXpfVGF4Q1Nuc2VhZFA4anlPS1ZjZzVJSWpKMmNEOTVaUktlbE96MzVHQ1pHcU1KYW9vemVlYTVwUDc5eWtKdWJVTVE4WVJTNnZCTElvanRycWl1TU5uX2R0V3UyVEI3MDBvRmdSckJkbnhMTzRxbWNxLUxZRU5SYXZZMnRBUjBIWnByeEVGREJRN0ZqcURZRXNDY2pJ0gHAAUFVX3lxTFBjSGZ0SzkzdEZDN21paUFQal9DTUl5Z2lPVXBMLWNPSS1SZ2RWVURoRmhYdTNwbGtFdjlRakRWRjNDeTBmZjdHbUxXeUpGajR5b0k0RklDZlJ3T0x6ZUtnMWVWR2p3RE1rSWt6MnRvY1A4ekwwTGlOc21VSEpWQ3Qza19paEg5RGs0TmNaRnZDTlNYZnVnNHd1RGxsTTFfMmZtUk5reFNwcjJsZHNfOEVCdVBjUHQ3SnBrY21vcUp6cA?oc=5",
+      "title": "Ohio Joins Federal Complaint Against Grid Operator PJM - Business Journal Daily",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQampqeVhFVHdQcHdubm9sWDE0dFBLY3dhSnN4ZnNKblhmRjhjMG9zaVl6OXJlejFZN3JTV3g4dUM0UzhJcXQ5V2Z0X2tIbTVBRFRZUEMwZksxd2pqS0N0MXQ5bWlfMnMxeDNkSm1jREhuUjk1a0tlOV9vRTlWMjk4bk56cXEzaTZoeGVneVZreTZVZw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "The Reporting Project's 2026 year in review - The Reporting Project - Covering Licking County, Ohio - The Reporting Project",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXA2dm5vbTR3MW9GU2djM0QtNGsxWU1ObHFmakk5dlVTbDJuQU5SS2tkVVd6UzVaUThRanIyUENMWk4yN210VlppeVBxd1FVRVBYdVNVRW9KeXo1NGFNWGF0R3Vaekt2M3RxdHQ3akpTZU9zUTFnZjBRbVZFR1Rqb3hHWm4zUQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Ohio mother charged in deadly shootings of 2 girls fired at 1 who ran away, prosecutor says - LiveNOW from FOX",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZUpVbjFKVVZ5Z0Q3UWN2Y3VCRmFpMzdIaUlhRXRQNW9ncktqV0pfUEFCS2tfN2JMaG9zUFhVcHpxN3pxeF9lMlEtU0wtaXc2Y1BlTUZNNlVJZHRWN0VCbGtSRXpQTGIyZEZGYnpQQ3JMU0F6MzhkZjMxak5uQ0FGVnFRNS1lSmFIbHctblhPX3Q5eUNvX3pJanpkRGVIY2ZoOGtCS1B6a0tPMjUzU1HSAbMBQVVfeXFMUEhCRGkxMUloZ2ZITjFteUZzTkdaT3Z4Q2RPVUFyQmNYMXNEaU5hNTk2QTF3bDBoRUdpSFNiRkZUSFY0ZzY0Z2lySERYRVVZTk1KVnJkZUN0ZkhaU19kQnBfM1RxVmZiNkNVbXZnaElLdDVOV1ZOaW1icU9STkZnRmVtSDdMWTVBM0I2aGpSVlYzRnh1MVdkcmhFVC1fOXpCcUZfQ3NwWXpZbTh2am9PWE1lMGM?oc=5",
+      "title": "10TV News at 6PM Saturday - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1FLQm1JYW1tZGNTRjBMdmxseE9vLVFKT2UxbUR5emVDTGp3NUsxYzZVeGt6MVdMRjJJc3A2NmRIUkI2VzNmRXlqdFVSMmtIb0tsV24zemNfNVhOQnlRN0dRb1BTMF9qS2JiUlNDWXB3YU1jY2hSbHR3NjFxNnNWcGZnVk1aWWNJeVlRd1FORFhGcC1CRnpTQ1E3aGRpRXQzRXFoSEI0dUY5Tkh2dDhz?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "This week on the roads: Ohio 726 closure, I-75 lane closures, Ohio 73 turn-lane addition and resurfacing, and more - Springfield News-Sun",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQME9raFBNRUhkOUVJTzNheW1zQ2kzemNMUmtBTzhCUmZoZVFHMmY0V3hLWkdTdnA0Zi1abzd6ekFISXIzZkxqWjdvcGhYQjNSUl94Q0JLNGFZa0hTLUp4Mk5SQ0tWN3U5WlFtU1lRN1hYa0RJQzhBaHVqWGhNMVZjcWhyaVowbkNzVXVrckF4RE96cnBYNkpaYXQ3VnJ2eS1kTXotWEhqX1pXOFE0OFlmazQ5Y0Z6TlB5LTdPSUZndWpjX2hoRmd5dzMyR1dXSE1zY3FROGZKZG9FMTJqT1RKdzdfa0FTNXNhM3FhekNLaXExU01C?oc=5",
+      "title": "Ohio Cities\u2019 Tobacco, Gun Ordinances Imperiled by New Decision - Bloomberg Law News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYkVNakt4dnRWQlZrd2RDd25lTXl0VGFZbnppU2pvZ2JfS0RFZVpiXzZKYmVBTlRhWFNEbDF5c2JOd3JFR0ZncG9MWThocHJoX2VjajZFRVF5UWNtdE1KNmt4LUx6TlR0eVVpcXBZTXhtSXFtYVpJTUNkMWFuVnEzQVFSUFpJQVo0SU10akd6alFySWotN1cxcm1NUlJDeXBCWU9j?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio Supreme Court upholds law denying gender-affirming care to youth: Case not over yet - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYWFZLUx5T3lUZzBONEoxcmpkWWJYWnVSOVBJVGxORDFCM2p4TzhDamowX0RhYlY4MFNPakV3YVFjMWZIWGh0QW1YZWc5OXN3YksxVHNUeDVwYVRBMjZ4SVd6VExSR21zRDJVcWZ6eXFPQlNpaXdyMUhnQ2dqbEdpY0FzR09pUE0tWGxUYXNnejlPc0Fp?oc=5",
+      "title": "Ohio Supreme Court Overturns Nearly 25 Years of Home Rule Precedent in Landmark 4-3 Decision - ashlandcountypictures.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVd1MFh4V3J6X0tVYWs0cnpQR1IxZF9IcFIzWlE5ejZqMDJmcFdKN0JnQWlCSFhFYUw1TkgyM1hOVi1wOFh3RHE0bmJfYWJxUk41anhyRDJ0bUZIczFvb1pUZzRVcWV5S3I2ZUQzQ19QWjY2R3dxSXVaeWJGUUhrOHhrQTJ3aGNyYkh6WVN3VExuSVBQSVZBU182MDlaZDdyZ25KV3hBYk1zbVJLeXhXY29DTFhiVXRtSDNrM2xUdVFWYWNQY0E?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "China threatens measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "DEVELOPING",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
