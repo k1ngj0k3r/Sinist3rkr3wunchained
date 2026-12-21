@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:31:59.299396+00:00",
+  "updated": "2026-12-21T05:35:52.852556+00:00",
   "headlines": [
     {
       "category": "US",
@@ -30,38 +30,10 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
       "category": "OHIO",
       "priority": "GENERAL",
       "title": "Catholic Answers says it will move headquarters from San Diego to Columbus, Ohio - EWTN News",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWmlHYm9acVhwZnR0NjEtNVBhWXFfUWdfakxLZy1DYkxoZWZiZjVUeGZhTks4WDY3MnNoak1WVFFuQjNlTENINUR2eWtIQmV1NE9qdzBMczBBMWs2T3FyVlc4NEpaN0RWczFJVVJsV3BPNmFrVEl6ckRvZW1va0FRT2pxNHAzNXo3cmdhOVFEVXdBeERYSHB1amUwN2NkQmhTVV9pYmpoQ1ZKSERMSVBXdFU2VQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "A look back at Columbus and central Ohio's top stories of 2026 - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORW16em9mLW9nSlpmTTNTVVNPcXcxbkVFWWcxbkMxVmFkSWM2aWtUdktTMGN5a0NERzg0Y2FtWXdCWW1tMUxvTmduWnIwZnBKZ2JfSTVtUk5WXzdFY3hzXy1jTHFWa0tIQktGM29RaWVVOEx1ZzdmWmIxNWhyUFFvNEZDY0RWU3VEVG1FMlN6YUlWRFZEOHh1aS00OVYzVXE1SkNjU1pIcVp6UQ?oc=5",
       "source": "Google News"
     },
     {
@@ -74,8 +46,15 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Columbus Division of Fire battles 2 structure fires on city's northeast side - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLXJWZEd3X1dqckY1UXBfbWl2M2lFTUVjNUhWSlY0SndaalhMYVhVeC1QM1hPeE5NWkFMSFJ6TDhyN0FfUHR1U0FiaDhPUFFjdE81cmc2WDI0VUVwRUM5NGQzUWQ1UWRqcFVxSXA0eXZpdXBwVUh6amJiSkM1eTVmdlRxSURWMFk4NXM2MTlHMGI4R2JZaUFpcXBNZHFsOEVlZnl4Z2QzRGxrSWdOZTYxa00wV19abW9XWVM4S2VXRm9SWkx3Sm5Db3hUaGt3Y01qZzM0R3B2M2J6UTFwV2ZTVw?oc=5",
+      "title": "A look back at Columbus and central Ohio's top stories of 2026 - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORW16em9mLW9nSlpmTTNTVVNPcXcxbkVFWWcxbkMxVmFkSWM2aWtUdktTMGN5a0NERzg0Y2FtWXdCWW1tMUxvTmduWnIwZnBKZ2JfSTVtUk5WXzdFY3hzXy1jTHFWa0tIQktGM29RaWVVOEx1ZzdmWmIxNWhyUFFvNEZDY0RWU3VEVG1FMlN6YUlWRFZEOHh1aS00OVYzVXE1SkNjU1pIcVp6UQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "10TV News at 11:30PM Sunday - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkFfZVpkUkU2ai1DeWNyMUxkTFdqU0pTVzFjWnVhUDJzNHRHWHItM1lZQUF2bWVDWnJGYzRDbmdnbWxjLS1VNUZOenRxekduZVgwc0JMaXExLVJpTXpjVlpmdG1pMWgwRWZqQU1feE9JWEdhRHVHbTZUYktoRVlwU3pUTXBoTmhyTXpXMnJSZGdMeHVzbTIteUpBT0tySEoza19qNXQ1aEtPbDllZkg5Tg?oc=5",
       "source": "Google News"
     },
     {
@@ -83,6 +62,27 @@
       "priority": "DEVELOPING",
       "title": "Central Ohio woman arrested after alleged road rage shooting in Summit County - WKYC",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYXNsUDhzZnNlNmE0N0lwUlRfVGt3Tk5aZERsUzZRd3Q2ZnZPdWx6YVFaR2VNREFTUlNVdnZES0Exc3ROdVBOb2Q0WHcxaWd2SHNfOHd2SmdnN3JOWjFMYXhnWUJtc0RSemJQYzNvQVdaRGZHTmJxZ2x0NDV5aGNqNFVreFFzbEMtaUhsWl9GRWpOZ1A2eTNwS0VRSXozQ2lUMDhFMkM3eldCR3d2SWpKSVMyV29vMmRtWXhwQjlwZGxHamVnMFhDTFA0ZnY5S2dqYWkzZ1R0SQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "East Palestine, Ohio, resident weighs in on fears following train derailment, chemical spill - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRWp4SExST1lBSVNmWTdRc2dpVEl5cjNmRHpxeFpsUVBEbWJCQ05CeUY3b2hPdjNuRHR3dkk3NGoxbzZ0N1h0Nmd5Q1dCM3FVT1d2VDk4LWhkRW1pcEtoT0Y3WE1zdF9JTjIyMlAzWkVrbVAwSWNPeU1ValdtS29xLUR4XzNMUF9pd21KNTVzOHEtbjlnb1hPekdLamlXekg00gGmAUFVX3lxTE9UUTQ4YldkUDc0dlpaUGgyMEVBc1hZWE1Mc2RpS0hGS1lqNElhbC0xZFZoSmhGR1pmdXZEVjZBMm01akNCMlFFWHVJS01pR2NQYm53eUhESW1XMWRIVnBPTThsR1kyTTRHbTV3QnhkRGllbkxRNlotM3VoWm1QXzFwUzNFdGNTMjJhVWNLTzkzdXJxd2hBNHI4eWdpWWN3a0NZUkd6QWc?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "The Reporting Project's 2026 year in review - The Reporting Project - Covering Licking County, Ohio - The Reporting Project",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXA2dm5vbTR3MW9GU2djM0QtNGsxWU1ObHFmakk5dlVTbDJuQU5SS2tkVVd6UzVaUThRanIyUENMWk4yN210VlppeVBxd1FVRVBYdVNVRW9KeXo1NGFNWGF0R3Vaekt2M3RxdHQ3akpTZU9zUTFnZjBRbVZFR1Rqb3hHWm4zUQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Struthers City Council opposes suggested changes to library system - WKBN.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc3VlR0I5aFFKUF9reTRScDFjZGJKYXg0a0hlVktxdXpfVGF4Q1Nuc2VhZFA4anlPS1ZjZzVJSWpKMmNEOTVaUktlbE96MzVHQ1pHcU1KYW9vemVlYTVwUDc5eWtKdWJVTVE4WVJTNnZCTElvanRycWl1TU5uX2R0V3UyVEI3MDBvRmdSckJkbnhMTzRxbWNxLUxZRU5SYXZZMnRBUjBIWnByeEVGREJRN0ZqcURZRXNDY2pJ0gHAAUFVX3lxTFBjSGZ0SzkzdEZDN21paUFQal9DTUl5Z2lPVXBMLWNPSS1SZ2RWVURoRmhYdTNwbGtFdjlRakRWRjNDeTBmZjdHbUxXeUpGajR5b0k0RklDZlJ3T0x6ZUtnMWVWR2p3RE1rSWt6MnRvY1A4ekwwTGlOc21VSEpWQ3Qza19paEg5RGs0TmNaRnZDTlNYZnVnNHd1RGxsTTFfMmZtUk5reFNwcjJsZHNfOEVCdVBjUHQ3SnBrY21vcUp6cA?oc=5",
       "source": "Google News"
     },
     {
@@ -97,13 +97,6 @@
       "priority": "GENERAL",
       "title": "TVC-Ohio Standings: Alexander and Vinton County boys and girls tied atop the conference - WOUB Public Media -",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUNNenR0RWRhRWNzTHpnYmJIQjhkM0lIZUt1cVlkZ3M2dWpPckFXTlN4dGh1S1pNdmsweUdaWUdpbHExNUF5bFVXRC02SzhNTlBUTUcxa3pUNEg0X2pGejF3cl9zWl9GUWMzRkVqSVFEaXByajExUVBhN2VCb3hZSjhqcllLZUpwcWpKQUNQUmR2UWZ4Y2tKRWNCTXZHTkwzaEFyRzhRTnh5WDNJSlJVc3IySTU4UQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio lawmakers\u2019 votes: 12/14-12/18 - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEN4VkFtWDhDNmlETU55RmlldmhuLThuZmltbHZsMW85MHpoTlhJNDEtck5oNWN3d3QxbU1iVDFuemc0cTFOM2RtV1ZPMmhqNHR6M3hnWEROb1BBNkJhYWItUWNNNkJrUW5lMkE5SmoyTGRiS0RUMGQwZTFUSzZKemtxRDVqVGhqQ181U3BMUWR1VmRE?oc=5",
       "source": "Google News"
     },
     {
@@ -123,37 +116,9 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio tenants go months without hot water as landlord loses their building to foreclosure - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM2lYZGFPdnQwdWRjMVpZajk4aGtiWEJYMWVJb3pmZW9SRnFsTVZMQ3N6TW1xQjFIeUJ2WjdzNHMxTVM5ckd3OS1LYXFjR05Md1MyX3VfV2hqcWh4a0g1YU1sQW84Q253UjFld0NqWmw2THY1TFllSy1ueXNCOVVyV2d5UVlnb0gzRlJfM3p3?oc=5",
+      "title": "A look back at Columbus and central Ohio's top stories of 2026 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmRGbVBOY0NCQTEybXFoUnUzQlIxOUNnYjkwQ1VyUlVmWTRsVEZ0NVA0U25YS2VDNTlqYTczSUhnZVdMa2J5QUcwSUozb1ljX3FaSmp6SmwwTENfMm1iNHl3cnFaeThiRkx1NGgzUmh3Q252NlhnX0xvUHR2TFdVcFNucjNlckY4?oc=5",
       "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Winning Powerball numbers for Saturday, Dec. 19: See how many Ohioans won prizes - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb3JJVW1USjJlOTRTWElGQWJHSGJoY3lpYXdKU1plM1JqUVFRQ0hrLTZvVk5VWTgxMldXcE5yaFNNRGVZZ1VlbnJuWHlSYmQtV3hSNi16a2ZzYmJzMWFYZlBzLXUxX1dPdXE4SmpyRG15QWN1YWw0SlhPSF9RX3JfaFpsdlVFUUU2dzNJMnFLZ3hQbVdhY0hnUElQRngwcFRIdUdZN2pOZEZBV1AxRzdER1M4QkVfMURURE1uVTQtcmhFSWlQSWtHWg?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "ODNR welcomes Ohioans to 2027 with its annual First Day Hikes Program - Journal-News.com",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdWdDZWhxTktvaDFRVng4d25iT2JhT0VpaXIxMEkyVjJlNXl3TVl2dElaQnFQOF9ZNFJrXzg5ZC1ac083RGw2bDNwU3l1THhmVXlBWkJEeUZobHFUal9vVXZoUExjdDBHc0NUc29Vam5ReFQ5RXpNMGFVUDExdXo3Z2N1SFNpM0pHVGZ1RWUydHJpLWZJNmF3TGZKVjRDdkN4b0ZOOWJfektES0c3dWxTelB5OWpzOW1uRDg3OHRHZHI5VmE5M0NpalBxMnpsejhMcEs4TjhMMENPek5HNmRHb2hqbjA1cU0zeXc?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Winning Powerball numbers for the $64 million jackpot on Saturday, Dec. 19, 2026: See all the prizes hit in Ohio - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZk5aZnJ4dGFzYmZkMmFMR3lYQ1p1QzAxRjhJblJLT0tjR2ZsSklEZjN0QkwyRi1vNkFaT0drV3F0RWZJMWRrcjNwY21wcmU2bUFVeURrOWVFbTNOeUJTaXVRYVdtSnh0VkdqU29LN0hEZTBKMjVwbzhxYWhCdGVNSl9vQXNZcGlQSFY2ZTZhU1ZEODkxUXM1aVQ1VVFBdHNnekFfMFNLRG92dUx2bk4tSW5sbDZ5VG53aWo5QVVuRUFSQkxyaGtsbXdjZk8yRGV3QkR0dG5YMHU0azZ3SWJrYmU2dGFJYnBxSWdXczdLSzFBdWM1MnBGYUFCSkNMVXAzX3YtZGNGVmkzQ0k?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
     },
     {
       "category": "WORLD",
@@ -165,22 +130,29 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "DEVELOPING",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
