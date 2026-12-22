@@ -1,11 +1,32 @@
 {
-  "updated": "2026-12-22T03:55:14.215185+00:00",
+  "updated": "2026-12-22T11:33:20.475676+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -25,22 +46,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "New York City parents get a free night off just before the holidays",
+      "title": "Laundry, shopping or hit the town - how New York parents are using a night of free childcare",
       "url": "https://www.bbc.co.uk/news/articles/cwlym7jzjx0ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -65,11 +72,11 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
-      "priority": "DEVELOPING",
-      "title": "Many at Stanford want to know why a student charged with rape returned to class",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus - WSYX",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQ0hUMXE0NE9FSjF6c3ItZ1YtT2VKWVBxX2NtZm4wMjY5QWhNdW1wMW93SlpSVl9lWGJidm1JQUhQX0twWEVWZjFaSmhoeGxOWnFhanBTT2didWJ6RmpsR0dMYVhybmZVSGsya1A5eEZKdHNVZHNzQW5XRzVXajFaUmp0TG5VaFJvSDg1MGNrZ2NZaDVucjBjaUpBcHFuVk84c3dLam5sQThfelZCYkR4ZWZSVTIwb092c2MtQlR2dWQzWG5jV25LdFBselBfdzhMUld5WjRpX3JaZ0V2eG9HZE1WanlQVUZadWVpVkZSLXhOaC03bXhicU9zMlZaNXBj?oc=5",
+      "source": "Google News"
     },
     {
       "category": "OHIO",
@@ -95,8 +102,8 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio city selected for $350 million aerospace facility - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbXFKcHVxZnVOa3MxWG8tTW90ejNBZ1ZUOFBuMDFaTkxaYVJHVWExOHktTWw2SlpyWnp3NDJnbnExZUZFcWtIWXdaS0w5NHBsTnVvSHBLSHNzZmRsZzV5ZUNEQzJ4ZDVlaUhqVTc0Y1hpbWlGT1FGaUhPTkpldk0xcUxMM3lBd1phQkpGVHVWeDdVSlRCRlE?oc=5",
+      "title": "Local vs. state rule; Municipalities face new questions over control after Ohio Supreme Court ruling - wtol.com",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPWU5jbkRvV21hU0VrVExJalYyLWZMcFREUENFV3JWSXBMaGg4dVByYng1dEFzNzREQkJoZWJVbkxRb25OUkstaWFDOXFVM3FyTmFickVTNmZnNVF3UzdORndTTXVuNlVvc052VTdWTGUxWUZITEc1RzN1cGsxaWd2bEtDSEZSUUtvTXNqd2NUZDA0aHFBMmMzWjNWakJlSW54ZXRhbGk2Ni1wY3lZcmY1NHloeWxMc1RmM1UzaTZBYm5GRlZMbWVkZjRuWnRBZGhvYnZyRGdIbHBoTDNXejRVQjIzS0JwcG5ndVVWYkVlbkxXemx0YXgwYVVPMGZoZno5NURrcnBRRlBwUlp4N3d2YTMzTzNwbVBVWS1mQ3h3RTZCVzBSUzZ3QjFLOTVuaTA2aGYwUm1tMW1zc2Vh?oc=5",
       "source": "Google News"
     },
     {
@@ -109,6 +116,27 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
+      "title": "Ohio city selected for $350 million aerospace facility - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbXFKcHVxZnVOa3MxWG8tTW90ejNBZ1ZUOFBuMDFaTkxaYVJHVWExOHktTWw2SlpyWnp3NDJnbnExZUZFcWtIWXdaS0w5NHBsTnVvSHBLSHNzZmRsZzV5ZUNEQzJ4ZDVlaUhqVTc0Y1hpbWlGT1FGaUhPTkpldk0xcUxMM3lBd1phQkpGVHVWeDdVSlRCRlE?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio Valley Mall Is Getting Last Minute Shoppers In The Holiday Spirit - The Intelligencer",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNE5adW5oYlVnNVpONkI5UGVyNXNxRENMNHA1cjYwS2lFWThIZWNvTWtNSW1VR2Q5Q2hjLU1vYUppQllWZURfSzNPNmVYdVlHT254RkluNnp0Qy1kN01TR2pnd1R4SkszRloyWnVoSUJOanhyRGhaSkxYVDU2dnRsT3FXOUFHRlBSTnhSTXpBeVpKSFJiTTE2N0NjWlYwUndZNnh0cmRscnZqNTNYc25ZZWlUd1l1TmhBQVJsR0RvOHdjMEFsVEE?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "A new major interstate in Ohio? It\u2019s possible: The Wake Up for Tuesday, Dec. 22, 2026 - Cleveland.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNGpKZDBnV09YVFA1TUJKblJBUW5Hd2lUc0s0U2lBeVNYYVFQSm9LNTR0NkRHRXU3RkY0Q0t4REpOX0VuRHRYcTU3cVA2SVB6MGFjX0FWUDVHNHRGNDYyMGhnaHhiRHYySjNzSHlMRkl2cFFNek5JNEhKMnNuZUhPV0xsZThXYWZDVVRHMkNHb0wwbjNLanlkd2t3aThyODNfZDhWQS1jQ0hGNnR5T1hQN0M0bDdZVFEtQW9UN252QjdsZw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
       "title": "One-on-one with Gov Mike DeWine as he leaves office - FOX 8 News",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1Qk5JeHc5LTlreFUzeGpyQmJHTGVmSEk3Rm5QeGIyVU9zaEstWHJBX0VNcGtCdjAwOU82Z2dnZ1FWQTM5WU5UWW9yVjFyd19IY0JPV0tKcG9TVENENlJQRHhFblpESHFkWDhYdEpVcjVuX2UwVE5MTmVhWEFjWW_SAYQBQVVfeXFMUEZIR0RWVmVVMmhRblBNbGkwMEdPOFd3QkhHOU1oSEotR3dvaEVTemY0YmpDWWpWdXdibDkzaWNveHVyR1owQ0NDbmpxemlZeFY2XzUzYU9jcm9QOG9PUVl3ZWR1b1hjLVUzSm5YV0tNSEZicS1uYVpJSkFuSkpMbFF3ZDJ5?oc=5",
       "source": "Google News"
@@ -116,44 +144,30 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "In sweeping home rule decision, Ohio Supreme Court says cities can't ban flavored tobacco - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPelFsWERTRXV3WFhWTXlkenF1aU5qT25talNaYTR6eEkwcjctM2hBSEZiV2tVZ0dPanFTSjBSY0ZGem00VExiMWswQWlSaGFhcHdpdTY5YUk4QUdsMXEyNVJVUnpFTENNY21JbjlLU0kyNW0zbEVwNVNVU0hvZjBLbGFYaG8xTjlubjNvbjFoeWhLYV9kUDlwcDByUW1pZEVDMnFYZS1pUGdIcDZ0THdNOWV3bVcwcHd0WnRlLTBmei1TdFlSZ3NROHoyRmxjemE0RWNlMG5wbFBMNEpIckN3?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "BREAKING: LSU safeties coach Jake Olsen leaves for Ohio State - On3",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeHpwQzBwWXVXMFpPYVNQcUdIakozTk9KVVpfTkxuRlprTzRodWgyR3pTdHc1eWtzblFyckZNSXdzN25MY1BSNDdyYnJQcWRIVFFQcmdVQTZ0ZFR1NnV1WUVmVVdXb2w4eEJMZXlMMkFYNnVfTG5pT0xIUDVleTl6YXJxQnY5eXhPMDlyTHJPTGxhNmZxbmJIQ2xhSmNYbENhUDQ5V09n?oc=5",
+      "title": "Ohio Supreme Court ruling raises questions about home rule - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVU8wWURRX1FFT0ZCeVlNODN6ZUEzOC0yR0NWT3EycXlpc2liNDdGZGdnT2N4NXRCcXVXOHJkUExpMlQzMVRrNUd5U3p3S2x4NWJ1X1pJY3k3Wkh1b2pHSjh2WURuLWtGd1FhdG5WN1ZLYjVnUlBhLTFiM1drZ0FFYzJQbTFuZ09LSmdyclJYSDFCOU1ybzRTLUdiWVZhZ9IBowFBVV95cUxQSVNZandLZnNxZUk5dzR2cEdkYUVwVTk4YXBTOF9FT1pEaTl0Y0lkRVRsNldabGNWLWNzU1VDbG94a0pWcTNPaXNrVl9UeWtKMUp0QzFyT0tpMGtYa3pmM3Yxdkp3RVF1eGpQQXE1LWRRY3pIWVBGd3l6anpQUjcxYkVpaFV0dW80cm40MGFRY1duOHJXbDdJa0QyZURtdU4xX0RV?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio Supreme Court Overturns Nearly 25 Years of Home Rule Precedent in Landmark 4-3 Decision - Ashland County Pictures",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVd1MFh4V3J6X0tVYWs0cnpQR1IxZF9IcFIzWlE5ejZqMDJmcFdKN0JnQWlCSFhFYUw1TkgyM1hOVi1wOFh3RHE0bmJfYWJxUk41anhyRDJ0bUZIczFvb1pUZzRVcWV5S3I2ZUQzQ19QWjY2R3dxSXVaeWJGUUhrOHhrQTJ3aGNyYkh6WVN3VExuSVBQSVZBU182MDlaZDdyZ25KV3hBYk1zbVJLeXhXY29DTFhiVXRtSDNrM2xUdVFWYWNQY0E?oc=5",
+      "title": "Ohio joins 13-state federal complaint against regional grid operator PJM - 10tv.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNU25qNUZjZkMzaUgwbFVUanlyQ09peE4ySk40dG9pSVRNeTFoOV9KeEpzRkRxNlo0ZGlwQ2hvOFQzVXRoQ1JtQ19VYkphZUFGQ0x2Y0pCb09Yai1CbXFkVnFwcHdfc3YwLW9HWWsyUmxZbVQxVDZ3aWs1Sl9WMmY4U2tDYjRyNkJZWlFRcHAybS1uSXZwa01nVjFfWF9pWlRpUjBhUXJBQ0lkQzluT1dtQWl0S1Z4SGJXTjBpQkZtSmpudDJwcDFwbzd1Z3hxV2RSbDJSeERHNVpFYXo1dV9jbDMyU0lPdlk2Y3Q2MDV2N18?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio Cities\u2019 Tobacco, Gun Ordinances Imperiled by New Decision - Bloomberg Law News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYkVNakt4dnRWQlZrd2RDd25lTXl0VGFZbnppU2pvZ2JfS0RFZVpiXzZKYmVBTlRhWFNEbDF5c2JOd3JFR0ZncG9MWThocHJoX2VjajZFRVF5UWNtdE1KNmt4LUx6TlR0eVVpcXBZTXhtSXFtYVpJTUNkMWFuVnEzQVFSUFpJQVo0SU10akd6alFySWotN1cxcm1NUlJDeXBCWU9j?oc=5",
+      "title": "Home rule vs. state decisions; Ohio Supreme Court Ruling impacts local authority - wtol.com",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObFQxSXVXT3ZVZm9fSVZ4cXlBeURxbGZTN3dicEhwRnpXUmdZaGZpQ1pLZEpKTGhFUnNwbENldy1kVWZ6d01sOTNoZG1UU0gtT190TzFldmpieGhkX3g3elFnZTVwZUVkQlZRZTJXa01sUjlXb0RnNFNmNHJ3d2xfU0tldjdNeU1MZ1VsOERXdjhoQWhJdmhXa1l0VzFIVHZlQUwxalRlX2MxUXZDRWpNZXBZWGJMZC16eTlaSU5Vc29sdGdWWV82ekJ1Y1BicXpramVQVzlueUJ4dkc1b3BESHpQWVhka3JxV28yYVhMQU5KeURz?oc=5",
       "source": "Google News"
     },
     {
-      "category": "OHIO",
+      "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Ohio Supreme Court upholds state ban on gender-affirming care for trans youth, reversing lower court ruling - Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNUHZ0eWQxVHpmQnJLVjJLLXlfcUFaYWEwdVV3akhVZEdOOFR0VElHVUExTjZHaGRfQU1lZ2tVaWROaTRiaWRUZXVJTG1Zd3llMC15MEhGU1Z0WEhuTXhyQnh0NmFkWkk5dzNWWQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Man charged with breaking into Columbus-area cafe appears in court - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOckhSVHJaTEJKN2ZudmdmRTY5ZWpZWGdSY1pWUWpVaUhLbmR3dF80WV9DSHduZHJvZXRrZzZsYV9iaU5qMDNiOHNvRVk2dzNTRXZYdmEyUldCbmF4MGpZaFd5LWFQd3NaSUVKWVdtdTgtaVJ4ZjlfaFVuTjN0Q1Z5cGF2WWs2U25CM3dlZC1hcDBOV1JiM0RncXY0cGVucXdtZFBrT0d2TFA0QmNsZVNHcTRVSEHSAboBQVVfeXFMTkxEUjNFZC01cDlDakRhLUtvWDdBREFsczhvLVlRQ1l3TlNrUlR0YXBqWUJ2V0pCczdCLVp1cDAwdWhueHZwWUZZN1ZqY1k1S25GUVZjOVRnVk1weUVBX3dQTmlDeWtfN1hDOXBIOEFzQ0d1c3FLai01Y282RkppVXlLblJwd1dXMHhtSE4zLTBTS3dpNDNPclBpR2p0aEJjV0FpWFBXMERsNU9NdndlQ21uLTlWeGVpcWF3?oc=5",
-      "source": "Google News"
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
     },
     {
       "category": "WORLD",
@@ -165,8 +179,8 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "title": "India bans foreigners from joining anti-government protests",
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -179,15 +193,8 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
