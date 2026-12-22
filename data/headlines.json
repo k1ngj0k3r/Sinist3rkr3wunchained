@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-21T22:38:00.296672+00:00",
+  "updated": "2026-12-22T03:55:14.215185+00:00",
   "headlines": [
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -18,15 +11,29 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "New York City parents get a free night off just before the holidays",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym7jzjx0ro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -39,15 +46,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Four Seasons frontman Frankie Valli dies aged 92",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -59,31 +59,17 @@
     },
     {
       "category": "US",
-      "priority": "DEVELOPING",
-      "title": "Many at Stanford want to know why a  student charged with rape returned to class",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "priority": "GENERAL",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
-      "priority": "GENERAL",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "priority": "DEVELOPING",
+      "title": "Many at Stanford want to know why a student charged with rape returned to class",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Rally House building \u2018premier location\u2019 near Ohio State - Columbus Business First - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYlhzbkZCcjRtU3JCNkpFUFpJb1Y5UUgtUjdTSnlpMkxuUS1TQjJ3N1R2bVU5QjJERk54STlQUUc2MWY4bWxPOGxrOWF0TFNsRklKUmlRM1FNSDJvQ1ZmaURxV0pFdzlFY2NLUE4ySkZRc1NuZ01BUUt3ZEhUNk9SV1N4dGJoX2pjLS0zYklwemVIWUFrVW1vLXdxRXRzTjc4dnlubGNyZE9WV2s?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "A look back at Columbus and central Ohio's top stories of 2026 - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORW16em9mLW9nSlpmTTNTVVNPcXcxbkVFWWcxbkMxVmFkSWM2aWtUdktTMGN5a0NERzg0Y2FtWXdCWW1tMUxvTmduWnIwZnBKZ2JfSTVtUk5WXzdFY3hzXy1jTHFWa0tIQktGM29RaWVVOEx1ZzdmWmIxNWhyUFFvNEZDY0RWU3VEVG1FMlN6YUlWRFZEOHh1aS00OVYzVXE1SkNjU1pIcVp6UQ?oc=5",
-      "source": "Google News"
     },
     {
       "category": "OHIO",
@@ -95,29 +81,43 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Advocates say landlord protections in last-minute bill hurt Ohio renters - Ideastream",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTVo2TE96S0dyb19icUtGYWNYN3JNdzNSZ3RCV1NtUnF1b1N0NUpvekcxYmo4M2pOcFZzNkZfSWxiLWdqMVF1ZW52TkJmbEFPNGdzSHQySFJkZFE5NTh6eU1qYjZTc2k3OTBKbHhzZjI2TDgwTHdvamQ2aDFmbUh5T3o4MlN2ZmdWZHE0dzZ2M1NFNldrc1NwWUxMM0NaSHFWUnhOVWNLdWprOXFCZUtB?oc=5",
+      "title": "Rally House building \u2018premier location\u2019 near Ohio State - Columbus Business First - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYlhzbkZCcjRtU3JCNkpFUFpJb1Y5UUgtUjdTSnlpMkxuUS1TQjJ3N1R2bVU5QjJERk54STlQUUc2MWY4bWxPOGxrOWF0TFNsRklKUmlRM1FNSDJvQ1ZmaURxV0pFdzlFY2NLUE4ySkZRc1NuZ01BUUt3ZEhUNk9SV1N4dGJoX2pjLS0zYklwemVIWUFrVW1vLXdxRXRzTjc4dnlubGNyZE9WV2s?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio joins 13-state federal complaint against regional grid operator PJM - Ohio Capital Journal",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM1p4Yk5HWHZMY0JacWVPWWZ5M2JiTWdzemg3UVh6RlpzQy1xWDB3QVdfdUlNQ1hwMHExaEpJUzZhYnlSTzEtbnFrZVN1eUQxNUpaRXl4anlES3czeU1GZUY3MkphcGFhSW1zQ1psYWExNVBNNGp2bzRDc1JFZWxNcjFPVUoyM2MyclBjM2pscEw2bUdJb3RMYXhqMGNGVUgzOTdfSVk0UWhwUXU5cnJLcGktbzJDdw?oc=5",
+      "title": "Advocates say landlord protections in last-minute bill hurt Ohio renters - WOSU Public Media",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbmFsaEpYN3BMb3pPS2ZySVREeFJoeUN1YTA0aDFXNXJTRThaNXRhUnVWc0M4c2V1b3BENktsTW1mYUxEZU1SRTIyVklRcjM3eUF1LUtkdEhrTk1JZDR5ZXU2NmxBQU82SjJpUkpZeGozbEJhUEp0aWNkOHNPaXhYNy14ZGtqejc5RS1UZF9RRmVya0hPbHdaVjlSY3hzbnlyYTBQTWZQQ3RCbzZ0bWhFQ1NBOFZ3eGMyOTRzMmRjcEYzZw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio State Fair opens 2027 poster contest with AI ban after last winner drew backlash - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWmk0bGtKT2RsNi1HS2RsbmE4VFlUUTJ3OXUxdmF0M195bzRzTU92STAzaVNtcG5NMm1BRFdKSFI0dVdHU09zSWVfVTBFMUNlNTJxRmxzRVplUmdDTG1ialdZWjhEbmpIRXVRZFdiXzRKOE5xS3djTFl4My1UVUlkOEhuRzc0OW1UdkRrN2Q1VnpBLVNvZWJZRGwxdkV3YkJIV3g5Z1RtWkJDWTFyamx4TkdZaTdwcEdkcFB3WW9EOWVqWVZEX2hoUFZSNFExZw?oc=5",
+      "title": "Ohio city selected for $350 million aerospace facility - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbXFKcHVxZnVOa3MxWG8tTW90ejNBZ1ZUOFBuMDFaTkxaYVJHVWExOHktTWw2SlpyWnp3NDJnbnExZUZFcWtIWXdaS0w5NHBsTnVvSHBLSHNzZmRsZzV5ZUNEQzJ4ZDVlaUhqVTc0Y1hpbWlGT1FGaUhPTkpldk0xcUxMM3lBd1phQkpGVHVWeDdVSlRCRlE?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio Supreme Court rules cities can't ban flavored tobacco, vaping products - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNFhHM3hCV0lLbmMwNDg0T0RoSUJlYU55MUFib2NOM1pxRHRZcEZUV0JQREttVXk4b2FVTVc1c2F3OW5jVFVkSmpDelN3SVF3R3F5ajFaTVNCcDlGYTJDeHdRdE8yUzVuR1ZpQ0tfSXZHNE5nSHpqVXRrQWZ0N0FtQVJwbWhHUmVqM0VTTEJJemtXSURZd1k2bmM5ZkN3djdUS25NVnozN0lDZ1B3aF9JejJid3hFLU83RGZDUmRaNGFkZFJQNlBMTWhsU20?oc=5",
+      "title": "Central Ohioans report rising housing, utility costs make it hard to maintain standard of living - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbm50dWZ1XzdNbjdMUHRmRkVEd3JSU3k0Rld3QkxuSE45ZUVYWk9xSlJWOWlxeTZxa0k1YmtoY09va0tvWUljaVowV3hNT1RtNXUzdWdjQ3Ria05wNjZGM2Vra0Fwd084Nm5FaVF5bk1PSzhLV2RTY3JNeFFBLVpfLXBEUUExSGdOUXA2d0VhTmpYQ1lNbXc3VnZSb0lrdnoxLTZ1SkVTUWYySmRBakNCYkN6SFA1VjluaHozRHRNOTQwcVBzNC1JdkliR1VJc0pkdDEyS3VIcUFVdllmYUZZdV9STV84RDl1TDNfWHhoWXJFVmhIZzJVclhHSQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "One-on-one with Gov Mike DeWine as he leaves office - FOX 8 News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1Qk5JeHc5LTlreFUzeGpyQmJHTGVmSEk3Rm5QeGIyVU9zaEstWHJBX0VNcGtCdjAwOU82Z2dnZ1FWQTM5WU5UWW9yVjFyd19IY0JPV0tKcG9TVENENlJQRHhFblpESHFkWDhYdEpVcjVuX2UwVE5MTmVhWEFjWW_SAYQBQVVfeXFMUEZIR0RWVmVVMmhRblBNbGkwMEdPOFd3QkhHOU1oSEotR3dvaEVTemY0YmpDWWpWdXdibDkzaWNveHVyR1owQ0NDbmpxemlZeFY2XzUzYU9jcm9QOG9PUVl3ZWR1b1hjLVUzSm5YV0tNSEZicS1uYVpJSkFuSkpMbFF3ZDJ5?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "In sweeping home rule decision, Ohio Supreme Court says cities can't ban flavored tobacco - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPelFsWERTRXV3WFhWTXlkenF1aU5qT25talNaYTR6eEkwcjctM2hBSEZiV2tVZ0dPanFTSjBSY0ZGem00VExiMWswQWlSaGFhcHdpdTY5YUk4QUdsMXEyNVJVUnpFTENNY21JbjlLU0kyNW0zbEVwNVNVU0hvZjBLbGFYaG8xTjlubjNvbjFoeWhLYV9kUDlwcDByUW1pZEVDMnFYZS1pUGdIcDZ0THdNOWV3bVcwcHd0WnRlLTBmei1TdFlSZ3NROHoyRmxjemE0RWNlMG5wbFBMNEpIckN3?oc=5",
       "source": "Google News"
     },
     {
@@ -130,22 +130,8 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Three big changes are coming to Ohio schools, Dayton is already seeing results - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmVnR2NSMzh4b3oxcUxxYnJvSkhDNkpXVUlRbUZMcXlHS0luNGpqTW9sUkVqQU1BVm0yRHk3a1pORUxkbVhVanAzR1hHVWxmeWhaczdXXzE5ZFFYcmVReWpEOGNaS0FrSXlPb0dvOUhRUHd3SDdFSENNTE1GWVhISkVfX1p2TmwtSFVKQ0VqTzFIRjBsRE50aXUtTmg5Y183aUpRV0tNd3A?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio Joins Federal Complaint Against Grid Operator PJM - Business Journal Daily",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQampqeVhFVHdQcHdubm9sWDE0dFBLY3dhSnN4ZnNKblhmRjhjMG9zaVl6OXJlejFZN3JTV3g4dUM0UzhJcXQ5V2Z0X2tIbTVBRFRZUEMwZksxd2pqS0N0MXQ5bWlfMnMxeDNkSm1jREhuUjk1a0tlOV9vRTlWMjk4bk56cXEzaTZoeGVneVZreTZVZw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "10TV News at 6PM Saturday - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1FLQm1JYW1tZGNTRjBMdmxseE9vLVFKT2UxbUR5emVDTGp3NUsxYzZVeGt6MVdMRjJJc3A2NmRIUkI2VzNmRXlqdFVSMmtIb0tsV24zemNfNVhOQnlRN0dRb1BTMF9qS2JiUlNDWXB3YU1jY2hSbHR3NjFxNnNWcGZnVk1aWWNJeVlRd1FORFhGcC1CRnpTQ1E3aGRpRXQzRXFoSEI0dUY5Tkh2dDhz?oc=5",
+      "title": "Ohio Supreme Court Overturns Nearly 25 Years of Home Rule Precedent in Landmark 4-3 Decision - Ashland County Pictures",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVd1MFh4V3J6X0tVYWs0cnpQR1IxZF9IcFIzWlE5ejZqMDJmcFdKN0JnQWlCSFhFYUw1TkgyM1hOVi1wOFh3RHE0bmJfYWJxUk41anhyRDJ0bUZIczFvb1pUZzRVcWV5S3I2ZUQzQ19QWjY2R3dxSXVaeWJGUUhrOHhrQTJ3aGNyYkh6WVN3VExuSVBQSVZBU182MDlaZDdyZ25KV3hBYk1zbVJLeXhXY29DTFhiVXRtSDNrM2xUdVFWYWNQY0E?oc=5",
       "source": "Google News"
     },
     {
@@ -158,8 +144,15 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio Supreme Court Overturns Nearly 25 Years of Home Rule Precedent in Landmark 4-3 Decision - ashlandcountypictures.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVd1MFh4V3J6X0tVYWs0cnpQR1IxZF9IcFIzWlE5ejZqMDJmcFdKN0JnQWlCSFhFYUw1TkgyM1hOVi1wOFh3RHE0bmJfYWJxUk41anhyRDJ0bUZIczFvb1pUZzRVcWV5S3I2ZUQzQ19QWjY2R3dxSXVaeWJGUUhrOHhrQTJ3aGNyYkh6WVN3VExuSVBQSVZBU182MDlaZDdyZ25KV3hBYk1zbVJLeXhXY29DTFhiVXRtSDNrM2xUdVFWYWNQY0E?oc=5",
+      "title": "Ohio Supreme Court upholds state ban on gender-affirming care for trans youth, reversing lower court ruling - Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNUHZ0eWQxVHpmQnJLVjJLLXlfcUFaYWEwdVV3akhVZEdOOFR0VElHVUExTjZHaGRfQU1lZ2tVaWROaTRiaWRUZXVJTG1Zd3llMC15MEhGU1Z0WEhuTXhyQnh0NmFkWkk5dzNWWQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Man charged with breaking into Columbus-area cafe appears in court - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOckhSVHJaTEJKN2ZudmdmRTY5ZWpZWGdSY1pWUWpVaUhLbmR3dF80WV9DSHduZHJvZXRrZzZsYV9iaU5qMDNiOHNvRVk2dzNTRXZYdmEyUldCbmF4MGpZaFd5LWFQd3NaSUVKWVdtdTgtaVJ4ZjlfaFVuTjN0Q1Z5cGF2WWs2U25CM3dlZC1hcDBOV1JiM0RncXY0cGVucXdtZFBrT0d2TFA0QmNsZVNHcTRVSEHSAboBQVVfeXFMTkxEUjNFZC01cDlDakRhLUtvWDdBREFsczhvLVlRQ1l3TlNrUlR0YXBqWUJ2V0pCczdCLVp1cDAwdWhueHZwWUZZN1ZqY1k1S25GUVZjOVRnVk1weUVBX3dQTmlDeWtfN1hDOXBIOEFzQ0d1c3FLai01Y282RkppVXlLblJwd1dXMHhtSE4zLTBTS3dpNDNPclBpR2p0aEJjV0FpWFBXMERsNU9NdndlQ21uLTlWeGVpcWF3?oc=5",
       "source": "Google News"
     },
     {
