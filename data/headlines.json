@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:53:01.063956+00:00",
+  "updated": "2026-12-23T20:40:13.065872+00:00",
   "headlines": [
     {
       "category": "US",
@@ -11,7 +11,7 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -74,6 +74,13 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
+      "title": "Ex-Ohio State basketball player accused of driving 140+ mph on I-70 - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTHc3SDRXQTlhTzBuckZKa3FUWm5WVkNNcGVFdWdGc2tnUGtLcmM2VWxKTUFrVC1BT0Jad2VzUVhqdEszRnU5aTFycTItdHhEUDNTenBHaURDbzlXOHROakl6VGQxMU9DVml5NTZXQ2ZobHpzNkZzbWk2ZFAwZk5BQWM3RDlFOFRGUy15N211c1d1ZWcwNlJpT2hlcEstM1gzbFNQQU12U1Z2SEpYWlAyTVZ3al9TMzNEakkweDRFbXTSAcYBQVVfeXFMTUh5di1zYTFnMFJkOF9pSUdIcXFHcWd4UGNrM3dkcjlXOFdiOUd4SXpuNHY3dEs0SnZuNFpUWVlySmNQMnR0NWl1WnV5eVE0TWZISURjQWRhWFlkRGxfWVRySFg4MzlnMEZRcGZGRnpiYXIyUEhCd1M4VmxoU2kwdTJGemxSS3JZSFdHR2syUGdZZEJTX3pQMFFKZ1N1NklrbXlNd3Z4anNvMW9oNlpoWnRCa2lxTmo0SnVHX19SbWZBVlN1Vmh3?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
       "title": "ODOT shares rec\u00adom\u00admen\u00adda\u00adtions for Christmas, New Year's travel in Columbus - Spectrum News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZklWZzFIaWtacUNmUGppb2xtU0Fkcnh6TS1iM01hckU2QVB5STRmNnNXQ1JSWEVHNG9rU281NXZhMDdlOS1KVGxZQThyeG05NThSeENnekY1cWpTZjFWcXYwS1JadmVGVVJFeFdlbnhCU2pYZ05ZdG95VU1rVE9VQzZqTk5CdjNfNGU1YVpBLVh1MV96TTlvMlpfN0cxc0JJbllCMkVXSjV2VE0?oc=5",
       "source": "Google News"
@@ -95,8 +102,15 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -109,22 +123,15 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
       "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
       "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
