@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-23T07:13:09.345013+00:00",
+  "updated": "2026-12-23T14:53:01.063956+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+      "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
       "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -32,6 +39,27 @@
     {
       "category": "US",
       "priority": "GENERAL",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
       "title": "Why are tensions high between the US and Cuba right now?",
       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
@@ -41,34 +69,6 @@
       "priority": "GENERAL",
       "title": "SpaceX makes historic double catch of Starship rocket",
       "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
-      "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Severe weather threatens busy US holiday travel",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -87,44 +87,37 @@
     },
     {
       "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Columbus shooting suspect claims self-defense of her daughter in killing of 2 kids, lawyer says - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbkZlcHVCTGdOeE05RDF0LVZCNS1reHRoX2E4Z0JGOUhDTDlybktsNFRHNDFKYWZEdUJ3RGhYYXpCeS1oQ0Q3UjhvYndNcU5SeVpnMzVMNENxallUTXJZd09VXzBKQXBUSXlhdExSTk5mUHp0WUhocE41aTZCN0ZxWkdSenAzSXdDekdMS0szMTExcS1BTUVIZG5aYmxxM3psMUtz0gGoAUFVX3lxTE9yemphbE1LaldGZlQydWh0dS1JSFVIQ2h0cllsOHZQSnlQOERkUVltWGw4dmRPcDk5b1g2ckQ0VFU1SmJKWEdFT0NucXV4UTU1T3hFRHJ6YkNsUTEybEJCSXYtWEUybG8xTHEzZXF4dVBzbHFaZE1QZTVZajA2WEkzazJzb3l0VHdhbzF0Z0JmQUtNd0VRRUlZZDJDSDk1ZkoxU2pGOEtzdA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
       "priority": "GENERAL",
       "title": "Pizza-centered Italian restaurant expanding with second Central Ohio location - Columbus Business First - The Business Journals",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXVuN1dqMGJtaUY1VTFpNG8tQm9zUXd4SlQyOHdyZGZjTXloelNka2dGc2x1ODZBUEJ1bjdhSUtkZ0k1X2R0SGowdjZabTVVNi1FdC1DTkEwM041eVVhZHQ4ajFteFh3S3gyR19LVFQxd1hwQWlSMGZDWDIxZTN2aWdXWFhPYWhkQ3ZOdXhuTUNobkNxNnBWNlhZbk9vajdtRnVHTGFnSTFFUWth?oc=5",
       "source": "Google News"
     },
     {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Search for gunmen continues after 12 wounded at outdoor Ohio festival - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHZHRU1EN2pqSkFqTHV2SEdyc3BrYXBSOTg2SmwzZ05rWkRhU00yaUNySjlPQjFWSms3eEFHbXZ4aWxDOVZHTElaTDlNVzZCWjFpczNyQjRCUjZIYWF6UW9mbVBSdE5BUUNieWJyZGVtbVlHOWdJcE9BTjJHQ2x5ODhGR3VJOEN6YW1qalB0WU5lekM2ZGfSAZsBQVVfeXFMTmJUbEZ1Q2szeXBOTnFvYnJoS1ZrTXdVSHhjblcxSVZZdjRrYm1uVGlNR2pmcWtuUUxneWtlbkhDZ0ZudzNHR2ZpRDB5WW9TQlhRamJlaTJTV1JIZjUwcVVKM2pzLU80VXI1NkQzVmlkZ0pwYXdPLXBnSDFyNk55QWd4dURELWRPX2VWbktUa2JLQVBBSVdBOXdIYjA?oc=5",
-      "source": "Google News"
-    },
-    {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vu\u010di\u0107",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -132,13 +125,6 @@
       "priority": "GENERAL",
       "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
       "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
