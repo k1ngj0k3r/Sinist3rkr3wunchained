@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-24T16:28:22.708513+00:00",
+  "updated": "2026-12-24T21:58:31.622422+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -13,6 +20,20 @@
       "priority": "GENERAL",
       "title": "US-China trade truce extended by six months",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -51,27 +72,6 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "In pictures: Clint Eastwood's life on screen and off",
-      "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
-      "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
       "category": "OHIO",
       "priority": "DEVELOPING",
       "title": "Police ID 35-year-old man killed in Franklinton shooting, 2 others injured - 10TV",
@@ -81,8 +81,8 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio legislative seat flips after recounts of overlooked ballots - PBS",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMXp4NFR2RFNjd090YTkzTDZtMjhGY0JjamVtd19BLTdoUUJCNkNucHJCYVJuMEJacHhDQWdJWU5hTlNJSFlvNEVBTnprSWdkVUNwUGFBek50UmhvWW5uSFREV2FxTFIwazVtRU5YbERhYUFDd1NWRVBpN01OQUdwbWZyMzc0emxmQnVfSUNiZVI2MTVMNnR4VW5xX1NlUnVRMUswOA?oc=5",
+      "title": "Woman shot dead at work inside Groveport warehouse; suspect in custody - WSYX",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOV2hPc1RJNGRkdGRRSGJNQ0p2TEJDckNPRFBNUGpsTUJDMlhHZDY4bkdtSmtnS2JMaWZQZV8wWnFOZm1WeHV2dXdDSUFXZ3d1bzJ1UGFzRU1HZXJtLWZmVFFLaHVtSzZKejU5eWQ1QXpsSk1qTVJKano5QU1IampKR1dqNURhWE9yS2VaU1FVd1QzVFl5OTRkWXNpMWpCV0JkaXM1THBISmNDdHJpVVF4amx3YWZzQWY1SmhFRi12NjJsZWwxRi1JX3VKbVMwQjh5X3Y5cWRxVm5fRW80WTJkNzYtYWhuWDhyUy1CNWI4SnVuU09fcDNNbnpndTRGXzQ?oc=5",
       "source": "Google News"
     },
     {
@@ -90,13 +90,6 @@
       "priority": "GENERAL",
       "title": "Ex-Ohio State basketball player accused of driving 140+ mph on I-70 - NBC4 WCMH-TV",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTHc3SDRXQTlhTzBuckZKa3FUWm5WVkNNcGVFdWdGc2tnUGtLcmM2VWxKTUFrVC1BT0Jad2VzUVhqdEszRnU5aTFycTItdHhEUDNTenBHaURDbzlXOHROakl6VGQxMU9DVml5NTZXQ2ZobHpzNkZzbWk2ZFAwZk5BQWM3RDlFOFRGUy15N211c1d1ZWcwNlJpT2hlcEstM1gzbFNQQU12U1Z2SEpYWlAyTVZ3al9TMzNEakkweDRFbXTSAcYBQVVfeXFMTUh5di1zYTFnMFJkOF9pSUdIcXFHcWd4UGNrM3dkcjlXOFdiOUd4SXpuNHY3dEs0SnZuNFpUWVlySmNQMnR0NWl1WnV5eVE0TWZISURjQWRhWFlkRGxfWVRySFg4MzlnMEZRcGZGRnpiYXIyUEhCd1M4VmxoU2kwdTJGemxSS3JZSFdHR2syUGdZZEJTX3pQMFFKZ1N1NklrbXlNd3Z4anNvMW9oNlpoWnRCa2lxTmo0SnVHX19SbWZBVlN1Vmh3?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Pizza-centered Italian restaurant expanding with second Central Ohio location - Columbus Business First - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXVuN1dqMGJtaUY1VTFpNG8tQm9zUXd4SlQyOHdyZGZjTXloelNka2dGc2x1ODZBUEJ1bjdhSUtkZ0k1X2R0SGowdjZabTVVNi1FdC1DTkEwM041eVVhZHQ4ajFteFh3S3gyR19LVFQxd1hwQWlSMGZDWDIxZTN2aWdXWFhPYWhkQ3ZOdXhuTUNobkNxNnBWNlhZbk9vajdtRnVHTGFnSTFFUWth?oc=5",
       "source": "Google News"
     },
     {
@@ -115,23 +108,23 @@
     },
     {
       "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Warren man sentenced in break-in, stolen car case - WKBN.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTFdlLTFwSDVSSl9ScC1RR3Z5YThPRkQ5NnpuWXRseTh4c2pYejM3TlFfb3EycXpHbE8zQ0tHMWVMci1vQnVVWFA4WjBzUFBkeUFNY1NOWW1GY0lHRFNleThSbTdieW8xZUZ4d0xVR2U3YnhrRWVFNEUzQzB6SUg5aHBxOVdMa1NqZk5TZ3NPdHdmTm53SjMxQk1wMUl4SDjSAaQBQVVfeXFMTWtGd09Sb2dyWXNaU0o3WTJEUDdvZ1B3RjIwR2taVVlHUEpQQ25RQ0lJc3JmdXRJSktScWNRSTdpcGZZeWp4ZjR2VjZfemxiUGFmMV9JWnZacU8ybEhSMFZmQ0lSNGUtWlJxUC1QbXlaOEJuLUFVSjFCLUJPZnQxYmMxbVl5VEgweUZvMXpBM3VJdHlvSks5c0NRRUNqb0F4YjFUSVM?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Latest transfer portal news is around an elite talent that Ohio State football should undoubtedly be in on - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGtLZ0lCY3hRd09vaGNKNWNwZUpvcnRreVJfNW9jbVY4b2V6bWY3WHo1VGphczNrYk5pUUFFejRLcXo5cEhDM1NyRktWSHNZdmJFY002ajh3S3NxS1ljLS1rZVhTR0xJYUY1MDNNY3pldzJBREMwVVVFOWhLTVZROXFXeXdjUVFUMUZyZnN2MVZKMGJQVzkzM3p0VHN0MHhUWmc?oc=5",
+      "priority": "DEVELOPING",
+      "title": "Police: Man dead, 2 hurt after shooting in Roselawn - WLWT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2o4R3FyUW80U2U4bFpxanFabGpaa21teThUUUNJVkJHZF81OXJUajlvM3hjb29IeDBfY1VZdXo4MExPUWhCc09na2tsY2U4aXNzUndRTmpYZDMwbFJqMDEwNV9qOWg3bHNMRVRkY2lwLUY5WUpObTFfNEc1bFRaSGI2ek1ha2xNd1hacEdVbjY1QQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -151,15 +144,8 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
