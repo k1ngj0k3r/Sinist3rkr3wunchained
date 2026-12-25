@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T02:33:36.006507+00:00",
+  "updated": "2026-12-25T10:27:14.096397+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -60,15 +60,15 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -76,6 +76,13 @@
       "priority": "DEVELOPING",
       "title": "Police ID 35-year-old man killed in Franklinton shooting, 2 others injured - 10TV",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa1JVWEEwQnN1cThWQ0dMZzlCWTFKd1dneC1lLUZtTE5DdndfaDNLdGp3MEVxakkwSjhkNzltWWFGSjNhMDVUck5UVWhFaDFkbXpKTEMtYkpucVlua2ZPWVhIdkxtdExqUmVtR3A3X0RSd1ZGcmtIVE5Pam84RjNrNDNpb2t6WHRiWUFYdTVHTE1UWU1fWFcxdmx1UFFKTHRzem9iM1VfTFhsdVl1NWdJSmpBaFJPbXM?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Columbus-area shopping hours for 2026: What\u2019s open and closed on Christmas - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXR3N3ltUjk2M1lxM3Eza2FVbDFyZVVBSHVTWHhRTVF5NXhkZjU4NXNPdDd3Y3dpMzNHZERBNkZ3dkpqQWhXQjRxNVM5aGRqYlFzSW1IUlJfZGp4emJDbnlUVHl5cFBobUZZVmoxd0xjVEZCQW9VZHo5Rm9zN1dJbGFDWnNuMDRQdkpGQ25iUXLSAZYBQVVfeXFMTkhZejRLWXE4d19CQlZxS2Fkei0zdlBaU0RWSmZnQnFOa3BnNXYtaW9Cd21PbWMtX194LS1LQVlNTmwweDNNRVpDamYyaG5kLWhlZ2h1T1V5bFp6dlM4SmJlUHpzOTBsM2pwcWxuOHMxUGpKVExyYkJjOEFyd1lvZUhMdFpPMFNnclFIU1JyUnFERXdoQV9B?oc=5",
       "source": "Google News"
     },
     {
@@ -95,15 +102,15 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "County-wide call for assistance at local Walmart - WHIO TV",
+      "title": "2 in custody after county-wide call for assistance at local Walmart - WHIO TV",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmtKUEo3UG9TYjZJbVpuOXhCdl9QM0s2OHZ0T3RhRENqeDdTMFhRaTJBNUszTl9hYXBjTWpManYzMFhlbERlVFJ4Y2RLZDJ4a1U4S1ZIMUdIZElVbC1QUEp0cm04YzFqVjAyUExmanU3WEgyRjBRSFdoQ0pTdTZVZUkzQ0lKVTNaX2dETnBma3d0QmttWTdFVWVfWEF0S3dlOTlF0gG3AUFVX3lxTFBKRHRDS1pxR2NRTHlzako5ZjVjNHo5OF8zUlpMbDZvdDlpcEJObDNSZzNOLUFpalNTOE51Y1AtczZVMFlZZjdsN0FKRUdzRGFNT0luNW5IblQ4QVBxdXdkZmRCYzBOMkZJT253UjF4S1UwdzVIaXZhQ1pUZ3FBMklpQVBpdTNJTnQyZy0zOUtNRk1sYzdZRjloRlp4N0prTEJ4MElvbmxCQUo3YklDWnhfVDE0d2E0aw?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -130,8 +137,8 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
