@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T17:43:02.757030+00:00",
+  "updated": "2026-12-25T22:51:27.966390+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -25,8 +25,15 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+      "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -39,8 +46,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
-      "url": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -58,38 +65,17 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "International graduates in US face uncertain futures amid work permit delays",
-      "url": "https://www.bbc.co.uk/news/articles/cw23j3mplzm8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "What we know about the deal to sell a historic property near the White House to Trump's foundation",
-      "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
+      "title": "Columbus weekend events Dec. 25-27, 2026: Christmas edition - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcTBMLWtRcUtzZzVaRkZXMGhiNDJmRlVnMkRVMmdoNlJQRndmbmd2dC0tV2M2UEN4NFhYckFESGpRS1hodlZMZXdnbVlGM0poNWs5OUQ4MExacElRaWg4NURMaWFrS2JLWE1kWkgtcXJkYWk0T1dxa2hIbHBwbllSZFI0WTAzbFRjaVp5NldXbUdwc2xRc1pWdDFR0gGfAUFVX3lxTE5JeFo1Nll1elVOLV9MTHBtdVhnUEd3VElMN09MUGhZd2xnZkNtbkdLQ1V1Y1F5TExqdzYzZWx1aTRtOWhJMl85RVRSTHJ5Q0YzMFZ3aFgyR2NUelRRYU5wd2w2TkdBeXBwT3ZBYl9fVG5EM0tLYkFHWklOTTJxTjFMYnNHa09SRlZ1MUNQbUVxR3l0Z21VOE5qWFl4VEExMA?oc=5",
+      "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
       "title": "Here's what's open and closed in Ohio for Christmas Day - Spectrum News",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTZSeFg0MlZZMV9DOV9iOGpNNGUzeURXYjdDajc2bDJLU0NBZTNrbGxORk0yUFk3MVhJS2FNV2wybHRNZHNlSWt3RGRBVWo0VVdYTjBJNTItYk9pX1d3Y2EyM2ZYOTF3ZjNYRUlLT3Q5YnhrZ3ZIN19Lcmp4RnJwcmRZNVpxNElVanZMTjh6Tkg?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Police ID 35-year-old man killed in Franklinton shooting, 2 others injured - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa1JVWEEwQnN1cThWQ0dMZzlCWTFKd1dneC1lLUZtTE5DdndfaDNLdGp3MEVxakkwSjhkNzltWWFGSjNhMDVUck5UVWhFaDFkbXpKTEMtYkpucVlua2ZPWVhIdkxtdExqUmVtR3A3X0RSd1ZGcmtIVE5Pam84RjNrNDNpb2t6WHRiWUFYdTVHTE1UWU1fWFcxdmx1UFFKTHRzem9iM1VfTFhsdVl1NWdJSmpBaFJPbXM?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Columbus-area shopping hours for 2026: What\u2019s open and closed on Christmas - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXR3N3ltUjk2M1lxM3Eza2FVbDFyZVVBSHVTWHhRTVF5NXhkZjU4NXNPdDd3Y3dpMzNHZERBNkZ3dkpqQWhXQjRxNVM5aGRqYlFzSW1IUlJfZGp4emJDbnlUVHl5cFBobUZZVmoxd0xjVEZCQW9VZHo5Rm9zN1dJbGFDWnNuMDRQdkpGQ25iUXLSAZYBQVVfeXFMTkhZejRLWXE4d19CQlZxS2Fkei0zdlBaU0RWSmZnQnFOa3BnNXYtaW9Cd21PbWMtX194LS1LQVlNTmwweDNNRVpDamYyaG5kLWhlZ2h1T1V5bFp6dlM4SmJlUHpzOTBsM2pwcWxuOHMxUGpKVExyYkJjOEFyd1lvZUhMdFpPMFNnclFIU1JyUnFERXdoQV9B?oc=5",
       "source": "Google News"
     },
     {
@@ -102,22 +88,15 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ex-Ohio State basketball player accused of driving 140+ mph on I-70 - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTHc3SDRXQTlhTzBuckZKa3FUWm5WVkNNcGVFdWdGc2tnUGtLcmM2VWxKTUFrVC1BT0Jad2VzUVhqdEszRnU5aTFycTItdHhEUDNTenBHaURDbzlXOHROakl6VGQxMU9DVml5NTZXQ2ZobHpzNkZzbWk2ZFAwZk5BQWM3RDlFOFRGUy15N211c1d1ZWcwNlJpT2hlcEstM1gzbFNQQU12U1Z2SEpYWlAyTVZ3al9TMzNEakkweDRFbXTSAcYBQVVfeXFMTUh5di1zYTFnMFJkOF9pSUdIcXFHcWd4UGNrM3dkcjlXOFdiOUd4SXpuNHY3dEs0SnZuNFpUWVlySmNQMnR0NWl1WnV5eVE0TWZISURjQWRhWFlkRGxfWVRySFg4MzlnMEZRcGZGRnpiYXIyUEhCd1M4VmxoU2kwdTJGemxSS3JZSFdHR2syUGdZZEJTX3pQMFFKZ1N1NklrbXlNd3Z4anNvMW9oNlpoWnRCa2lxTmo0SnVHX19SbWZBVlN1Vmh3?oc=5",
+      "title": "Columbus-area shopping hours for 2026: What\u2019s open and closed on Christmas - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXR3N3ltUjk2M1lxM3Eza2FVbDFyZVVBSHVTWHhRTVF5NXhkZjU4NXNPdDd3Y3dpMzNHZERBNkZ3dkpqQWhXQjRxNVM5aGRqYlFzSW1IUlJfZGp4emJDbnlUVHl5cFBobUZZVmoxd0xjVEZCQW9VZHo5Rm9zN1dJbGFDWnNuMDRQdkpGQ25iUXLSAZYBQVVfeXFMTkhZejRLWXE4d19CQlZxS2Fkei0zdlBaU0RWSmZnQnFOa3BnNXYtaW9Cd21PbWMtX194LS1LQVlNTmwweDNNRVpDamYyaG5kLWhlZ2h1T1V5bFp6dlM4SmJlUHpzOTBsM2pwcWxuOHMxUGpKVExyYkJjOEFyd1lvZUhMdFpPMFNnclFIU1JyUnFERXdoQV9B?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -139,6 +118,13 @@
       "priority": "GENERAL",
       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
       "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
