@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T09:54:18.367736+00:00",
+  "updated": "2026-12-26T16:21:44.171482+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "title": "US storm continues to disrupt holiday travel",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -13,13 +13,6 @@
       "priority": "GENERAL",
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "US-China trade truce extended by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -58,11 +51,11 @@
       "source": "BBC News"
     },
     {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Columbus shooting suspect claims self-defense of her daughter in killing of 2 kids, lawyer says - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbkZlcHVCTGdOeE05RDF0LVZCNS1reHRoX2E4Z0JGOUhDTDlybktsNFRHNDFKYWZEdUJ3RGhYYXpCeS1oQ0Q3UjhvYndNcU5SeVpnMzVMNENxallUTXJZd09VXzBKQXBUSXlhdExSTk5mUHp0WUhocE41aTZCN0ZxWkdSenAzSXdDekdMS0szMTExcS1BTUVIZG5aYmxxM3psMUtz0gGoAUFVX3lxTE9yemphbE1LaldGZlQydWh0dS1JSFVIQ2h0cllsOHZQSnlQOERkUVltWGw4dmRPcDk5b1g2ckQ0VFU1SmJKWEdFT0NucXV4UTU1T3hFRHJ6YkNsUTEybEJCSXYtWEUybG8xTHEzZXF4dVBzbHFaZE1QZTVZajA2WEkzazJzb3l0VHdhbzF0Z0JmQUtNd0VRRUlZZDJDSDk1ZkoxU2pGOEtzdA?oc=5",
+      "source": "Google News"
     },
     {
       "category": "OHIO",
@@ -88,13 +81,6 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Columbus-area shopping hours for 2026: What\u2019s open and closed on Christmas - NBC4 WCMH-TV",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXR3N3ltUjk2M1lxM3Eza2FVbDFyZVVBSHVTWHhRTVF5NXhkZjU4NXNPdDd3Y3dpMzNHZERBNkZ3dkpqQWhXQjRxNVM5aGRqYlFzSW1IUlJfZGp4emJDbnlUVHl5cFBobUZZVmoxd0xjVEZCQW9VZHo5Rm9zN1dJbGFDWnNuMDRQdkpGQ25iUXLSAZYBQVVfeXFMTkhZejRLWXE4d19CQlZxS2Fkei0zdlBaU0RWSmZnQnFOa3BnNXYtaW9Cd21PbWMtX194LS1LQVlNTmwweDNNRVpDamYyaG5kLWhlZ2h1T1V5bFp6dlM4SmJlUHpzOTBsM2pwcWxuOHMxUGpKVExyYkJjOEFyd1lvZUhMdFpPMFNnclFIU1JyUnFERXdoQV9B?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
       "title": "Ohio State's latest coaching moves bring back memories of embarrassing Buckeyes loss - Sporting News",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd3FCdU1RbkR2Ti0tU2pQa1JqRVVEc3FxTUJ0eWZPN3BLUWRtd0tNTVFfT3o4LUZlb2F0UmhEcW9LOVYzMlB1MDV3bk9NTWNaRHMwcUZhM0wxbEVXa0R1Y2xoOGI4ckFiZmcwMVlzMWJ1RV9kQkpkbEdOME9veDRYaFh1VVBUcURGTlN6aDBNcW9UZjd2TGVZTG5QQzZIRExhSFJmOWgxMDRPVE93U1Vxemt6MGtNZU5rd3JUeFdiQTBQcEtMWXo0Z3BzdGpQOEJBTzBrRDJZNTlGblYyTGVHN1UwdzZ4ZTMycGlYMlowcVBPUDdaWFJpbkZjVQ?oc=5",
       "source": "Google News"
@@ -108,6 +94,13 @@
     },
     {
       "category": "WORLD",
+      "priority": "DEVELOPING",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
       "priority": "GENERAL",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
@@ -116,22 +109,15 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "China warns of global economic chaos over US chip law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
