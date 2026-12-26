@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:58:08.219731+00:00",
+  "updated": "2026-12-26T09:54:18.367736+00:00",
   "headlines": [
     {
       "category": "US",
@@ -93,10 +93,24 @@
       "source": "Google News"
     },
     {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio State's latest coaching moves bring back memories of embarrassing Buckeyes loss - Sporting News",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd3FCdU1RbkR2Ti0tU2pQa1JqRVVEc3FxTUJ0eWZPN3BLUWRtd0tNTVFfT3o4LUZlb2F0UmhEcW9LOVYzMlB1MDV3bk9NTWNaRHMwcUZhM0wxbEVXa0R1Y2xoOGI4ckFiZmcwMVlzMWJ1RV9kQkpkbEdOME9veDRYaFh1VVBUcURGTlN6aDBNcW9UZjd2TGVZTG5QQzZIRExhSFJmOWgxMDRPVE93U1Vxemt6MGtNZU5rd3JUeFdiQTBQcEtMWXo0Z3BzdGpQOEJBTzBrRDJZNTlGblYyTGVHN1UwdzZ4ZTMycGlYMlowcVBPUDdaWFJpbkZjVQ?oc=5",
+      "source": "Google News"
+    },
+    {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -104,13 +118,6 @@
       "priority": "GENERAL",
       "title": "China warns of global economic chaos over US chip law",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
