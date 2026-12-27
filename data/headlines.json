@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-27T19:44:20.050087+00:00",
+  "updated": "2026-12-27T23:50:35.566014+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Trump says he plans to ban US cash transfers to Somalia",
+      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -13,13 +27,6 @@
       "priority": "GENERAL",
       "title": "US northeast braces for another powerful winter storm",
       "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -44,31 +51,17 @@
       "source": "BBC News"
     },
     {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "1 hospitalized, Polaris mall partially locked down following large fight - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcGRjME1VOEMyWF9mcGVWMzdFZmxoSmN0LWNVVWZmYXRmMmVWY3VaVlZmS2c4TnNvV2xndUFhZGNZSjBGTlhCWWNVVVBMa2ZaRERMc2lJU0pDY25QMlhzQnQzWXkyejVVc2txdlpIbDVkeTd4bkVRT2c4TWJvVEtEOHNacTRCa2hVSUk0REV4Um15ZlVOVzJXV01lRXY3MkNyREFmbmpYSXRYUWY0b3ZUd2FhbU8xdW5FejdLdUs0ME1KcnJiR3RGSXp3ZEp2YVFPaU5UQ25rVUw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "3 transported, investigations underway on 3 incidents in west Columbus - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYVZJcGdmWXZmbWVwMjBWOWpybGt2c1J4bUFBZWVJeTdQR19CZWtRS1hRbUtkb3lpSElybl9MTUtnM1ZlanFfSHFvV2hqeTVXd3VCamhDNU0ySjdhbGUxeG9uRDFhMng2Qkpma2ZvcWMzeGQzZDB4YzBLeXcyUUlIUkRKOFJ6V0tvN29GcHl2STRUbmxwOFBONFZ4ejVHTzRwcHNHZFEzZDFzYjN2d2VLanRMM1Y0ZERCU3NlQmFhZ1hNSXdDT3ZJU1ZxVmR4c3E3ZmZPRjdfcVJ4ODByRlQyX2VKUTVxWWlZRUVqVUFhMzJXZw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio State's latest coaching moves bring back memories of embarrassing Buckeyes loss - Sporting News",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd3FCdU1RbkR2Ti0tU2pQa1JqRVVEc3FxTUJ0eWZPN3BLUWRtd0tNTVFfT3o4LUZlb2F0UmhEcW9LOVYzMlB1MDV3bk9NTWNaRHMwcUZhM0wxbEVXa0R1Y2xoOGI4ckFiZmcwMVlzMWJ1RV9kQkpkbEdOME9veDRYaFh1VVBUcURGTlN6aDBNcW9UZjd2TGVZTG5QQzZIRExhSFJmOWgxMDRPVE93U1Vxemt6MGtNZU5rd3JUeFdiQTBQcEtMWXo0Z3BzdGpQOEJBTzBrRDJZNTlGblYyTGVHN1UwdzZ4ZTMycGlYMlowcVBPUDdaWFJpbkZjVQ?oc=5",
-      "source": "Google News"
-    },
-    {
       "category": "WORLD",
       "priority": "GENERAL",
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -90,13 +83,6 @@
       "priority": "GENERAL",
       "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
       "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
