@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-26T20:51:42.896579+00:00",
+  "updated": "2026-12-27T00:43:43.441702+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -18,22 +25,15 @@
     {
       "category": "US",
       "priority": "GENERAL",
+      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
       "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
       "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -67,8 +67,8 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Dennis Gerding Obituary (1955 - 2026) - Columbus Grove, OH - The Lima News - Legacy | Obituary",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVGlUb0ZHbHAwV1g2NUNXakhfZkhHWmFaQjRaLXhrc0tkbHlpWHZybnhXUDhfUHVWbklXWEoyMEJIejVUSFVXOTRwZm5ZN3hpNVlsY3l2U1ZIVXBoVzJQMEJNNXdDcUJsSTJDNGlnRHJSUGVYdmpnbklaaU9KdDdBcWFVVGdpSHlwc1QtWHEtdw?oc=5",
+      "title": "10TV News at 6PM Saturday - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLWNpQXppdkZnbFBrRlZ6azJuYlQ0NVJHTGpITjhfX0lORjJMT2hHU1AxekM4UWZXRlR3S3VnLWo5OGpqR3FiVFNBNVFBVlJRclFaSllLUFRKNzB1RUtXT25Hd3BXLS1jM0stdWs0NkVpalNHYmVZLXRIVGlVTE44aUpuaWhVMV82Uy1Ua0lmU3dRYkY5RnNoT3JLMFJLQkFkYW93OXVTSkk2M1JHeUQ0?oc=5",
       "source": "Google News"
     },
     {
@@ -77,6 +77,13 @@
       "title": "Ohio State's latest coaching moves bring back memories of embarrassing Buckeyes loss - Sporting News",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd3FCdU1RbkR2Ti0tU2pQa1JqRVVEc3FxTUJ0eWZPN3BLUWRtd0tNTVFfT3o4LUZlb2F0UmhEcW9LOVYzMlB1MDV3bk9NTWNaRHMwcUZhM0wxbEVXa0R1Y2xoOGI4ckFiZmcwMVlzMWJ1RV9kQkpkbEdOME9veDRYaFh1VVBUcURGTlN6aDBNcW9UZjd2TGVZTG5QQzZIRExhSFJmOWgxMDRPVE93U1Vxemt6MGtNZU5rd3JUeFdiQTBQcEtMWXo0Z3BzdGpQOEJBTzBrRDJZNTlGblYyTGVHN1UwdzZ4ZTMycGlYMlowcVBPUDdaWFJpbkZjVQ?oc=5",
       "source": "Google News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
     },
     {
       "category": "WORLD",
@@ -102,15 +109,8 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
