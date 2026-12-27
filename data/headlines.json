@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:11:33.668646+00:00",
+  "updated": "2026-12-27T14:32:05.501113+00:00",
   "headlines": [
     {
       "category": "US",
@@ -46,22 +46,15 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "1 hospitalized, Polaris Mall partially locked down following large fight - 10tv.com",
+      "title": "1 hospitalized, Polaris Mall partially locked down following large fight - 10TV",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcGRjME1VOEMyWF9mcGVWMzdFZmxoSmN0LWNVVWZmYXRmMmVWY3VaVlZmS2c4TnNvV2xndUFhZGNZSjBGTlhCWWNVVVBMa2ZaRERMc2lJU0pDY25QMlhzQnQzWXkyejVVc2txdlpIbDVkeTd4bkVRT2c4TWJvVEtEOHNacTRCa2hVSUk0REV4Um15ZlVOVzJXV01lRXY3MkNyREFmbmpYSXRYUWY0b3ZUd2FhbU8xdW5FejdLdUs0ME1KcnJiR3RGSXp3ZEp2YVFPaU5UQ25rVUw?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Columbus shooting suspect claims self-defense of her daughter in killing of 2 kids, lawyer says - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbkZlcHVCTGdOeE05RDF0LVZCNS1reHRoX2E4Z0JGOUhDTDlybktsNFRHNDFKYWZEdUJ3RGhYYXpCeS1oQ0Q3UjhvYndNcU5SeVpnMzVMNENxallUTXJZd09VXzBKQXBUSXlhdExSTk5mUHp0WUhocE41aTZCN0ZxWkdSenAzSXdDekdMS0szMTExcS1BTUVIZG5aYmxxM3psMUtz0gGoAUFVX3lxTE9yemphbE1LaldGZlQydWh0dS1JSFVIQ2h0cllsOHZQSnlQOERkUVltWGw4dmRPcDk5b1g2ckQ0VFU1SmJKWEdFT0NucXV4UTU1T3hFRHJ6YkNsUTEybEJCSXYtWEUybG8xTHEzZXF4dVBzbHFaZE1QZTVZajA2WEkzazJzb3l0VHdhbzF0Z0JmQUtNd0VRRUlZZDJDSDk1ZkoxU2pGOEtzdA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Here's what's open and closed in Ohio for Christmas Day - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTZSeFg0MlZZMV9DOV9iOGpNNGUzeURXYjdDajc2bDJLU0NBZTNrbGxORk0yUFk3MVhJS2FNV2wybHRNZHNlSWt3RGRBVWo0VVdYTjBJNTItYk9pX1d3Y2EyM2ZYOTF3ZjNYRUlLT3Q5YnhrZ3ZIN19Lcmp4RnJwcmRZNVpxNElVanZMTjh6Tkg?oc=5",
+      "title": "3 transported, investigations underway on 3 incidents in west Columbus - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYVZJcGdmWXZmbWVwMjBWOWpybGt2c1J4bUFBZWVJeTdQR19CZWtRS1hRbUtkb3lpSElybl9MTUtnM1ZlanFfSHFvV2hqeTVXd3VCamhDNU0ySjdhbGUxeG9uRDFhMng2Qkpma2ZvcWMzeGQzZDB4YzBLeXcyUUlIUkRKOFJ6V0tvN29GcHl2STRUbmxwOFBONFZ4ejVHTzRwcHNHZFEzZDFzYjN2d2VLanRMM1Y0ZERCU3NlQmFhZ1hNSXdDT3ZJU1ZxVmR4c3E3ZmZPRjdfcVJ4ODByRlQyX2VKUTVxWWlZRUVqVUFhMzJXZw?oc=5",
       "source": "Google News"
     },
     {
@@ -74,35 +67,35 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "DEVELOPING",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Beirut flights to resume after street protests stopped air travel",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
