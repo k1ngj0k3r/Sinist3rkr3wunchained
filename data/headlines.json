@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:50:35.566014+00:00",
+  "updated": "2026-12-28T06:23:39.115950+00:00",
   "headlines": [
     {
       "category": "US",
@@ -32,13 +32,6 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-      "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
       "title": "Why are tensions high between the US and Cuba right now?",
       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
@@ -51,10 +44,59 @@
       "source": "BBC News"
     },
     {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Columbus schools focus on bullying prevention - NY State of Politics",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmV3REFRdTJCR3pWdmZUTmxZYklkaHVCWmpBOHZkM1hLYzI1SnJTQUZhRVFMVm1ET2lueW8zSU5tWVpCa2VSaXNSd2lid2tyNHV0M3NkdENuc1FFUVpTdEtoN3NheGlmRmlzeU9hUmM2ZHdDYmdsVG9OeE9QYUMtS2hqc25sei1CX0tvczB1Zk9kTUNVYV82bVdKdG81OV9pVkN4TEx4QTlTc0daQ1E?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Jeremiah Smith gets blunt message from Columbus radio hosts about his Ohio State future - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWS1oZFAzdnhxMEFLYWU2RFFCYkN3cjNEUG5sdzJ3THcwMFpxLWhSVno1QkxVLXc5LXNZc3ZWYUpRWi0yV2YzbUlsb3JBTllQOGpndk4wUS1jR0hMUkZ2X2l1VFZnamJJN0tGSXpsUUFpUTQ5VVpYeGIzU09aZ1loc3N6OUYweFllMDJfM1VxUlRhUWI4WFVST25pMm1UTkRF?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "1 hospitalized, Polaris mall partially locked down following large fight - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcGRjME1VOEMyWF9mcGVWMzdFZmxoSmN0LWNVVWZmYXRmMmVWY3VaVlZmS2c4TnNvV2xndUFhZGNZSjBGTlhCWWNVVVBMa2ZaRERMc2lJU0pDY25QMlhzQnQzWXkyejVVc2txdlpIbDVkeTd4bkVRT2c4TWJvVEtEOHNacTRCa2hVSUk0REV4Um15ZlVOVzJXV01lRXY3MkNyREFmbmpYSXRYUWY0b3ZUd2FhbU8xdW5FejdLdUs0ME1KcnJiR3RGSXp3ZEp2YVFPaU5UQ25rVUw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Northeast Ohio\u2019s top stories of 2026 - Cleveland 19 News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Rd3VIREFmSElXTm1KdXBIcXhOYWhLeE5nVG4yeHg4UDB6eDRaV1J6UHd0N2dRVTh6WmJXanliYlp2dDRTN0gzNkNvb3ZCQUNlM1RTcVpIN0dCLVRteGFYUFpSNk5JTFozeC1nbHYyZVpzMS1VSXlscGtfTFrSAZABQVVfeXFMT0lDYXZWbW9aTzB2Y2RteEJmc091S280RmtBM0ZSdW0tZlNXcXFlRk8xYnNXR20xeDk2MEQzMEFxWjA1clF0V0ozZ3N3dWZLRFpTSDVDVjkzdnp4YmNkcTNTNjRHYU15aXFVeGk2Q3MyTjdfMmNBS3F5UnJoRDRWLWVVcWQzR0cxUHhXWVFvbElq?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "10TV News at 11:30PM Sunday - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUElURVZJNU9SNUhVTHpPRFpNN2ZyNEotUjI1OWs5d2RXZkpwZmpscE0xMEt2OHhuYjJkM3dVc1JDV1F3WXQ5MElxN1pZck1KbkVybE5mejVjZHBRRmJBZ2NHcVVDS0dfN2F3R3RheEVYMnZtaUpfV0NsYnF1QmZqQXdJWS1jLS1Ga2hEUTRFVXNqVFlkVzE4OUpid05jdERjcGRFb1dTU2hNd3NCOWJyWQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "At least 2 hurt in Ohio River Boulevard crash - WPXI",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa2FtXzBaQ21oS0s5S3ktYnRhRkRqTVBoWkRsMURFTDdrRHp6QWVsbjRHeFFMQWR1U0RsN1dydGdmYlpzMkY3Z2Z6TVNDN08yMGItdThNR3JKdmJBT01tZnF3OXBpQ3F6ZWphYUtqdVBkNGxXNXRoMWFBVmNBX05uZXlnT1hiSTZWNi1QNXN5dHlDdGRBanhzekFGeGx2LVR00gG0AUFVX3lxTE1YZmpzYVpXZzRrSlFCVjZxdUthdnhOcjJaZ2VXbTFNMVVHbDhOWjVfQmpQRVA5c2ROQ0ZiMFVSbThWRFJlV3cwbGRiNmZQQjFmQkZfTko4RWhtUmRlOVdUVXJYN1dqbXNpaklveEwtVklrUHdWQVJBV2htdmtleWVGVGMwQUVVT0llMGZWNE0yN1VjdVVJT0JzeE9FN2RpRll6cHY2OVlwZmdYWkM4b3VYdUVMcw?oc=5",
+      "source": "Google News"
+    },
+    {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -67,22 +109,15 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
