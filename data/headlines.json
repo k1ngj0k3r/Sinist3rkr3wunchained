@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T17:45:51.146795+00:00",
+  "updated": "2026-12-29T01:51:37.621729+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -11,7 +18,7 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -86,10 +93,17 @@
       "source": "Google News"
     },
     {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "2 women hurt in wrong-way crash on Ohio River Blvd - WPXI",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYmRwakNSQjgydjVZU1pFN3EtNlE5eUk5YWxIdnphTkpGVUZEbGlNZlpmcnE4UEFleVBTeFRWNnBrd2Q4aEptbnNYSWtCc3VxMnJYZ2VmdjdLeXY4SGN5V3RLMjhlc250b2hxdy1NYXFXTUNSaGZ0RWk3cmgtRFZhSjljYk95Mm9qQkRkR0xsc1FPSEo5dXluVHBFb29WMG83Uk5LSmdCONIBuwFBVV95cUxNOGNkMlc1TjFVLXJaZTZHLWdoWk5pa0FFSkpHQWszZVNNTjNQWUkzeDBETW94V3dzT2dGSExzdXpsMVZHY2llMkVVb1hmTE05VDN1TjAtZ0hMWmFKTUVCd1FpRXAtSVJick9YM09LcUxtQk5zOXUxMlY0anp3bmI3b3JSR0dIN0NjMmd4anNFMFRKVzJleXZRMERQLVhLWGRZcjVLeTA4YksxV1dWZXlreHlpZEJmLXFocmxZ?oc=5",
+      "source": "Google News"
+    },
+    {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
