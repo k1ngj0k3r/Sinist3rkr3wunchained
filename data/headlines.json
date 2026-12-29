@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T09:30:38.058416+00:00",
+  "updated": "2026-12-29T17:58:16.266416+00:00",
   "headlines": [
     {
       "category": "US",
@@ -11,15 +11,29 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+      "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
-      "url": "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "DEVELOPING",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -51,6 +65,13 @@
       "source": "BBC News"
     },
     {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
       "category": "OHIO",
       "priority": "GENERAL",
       "title": "Thousands of Catholics to gather in San Antonio and Columbus, Ohio, for SEEK 2027 - EWTN News",
@@ -73,9 +94,9 @@
     },
     {
       "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Columbus schools focus on bullying prevention - NY State of Politics",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmV3REFRdTJCR3pWdmZUTmxZYklkaHVCWmpBOHZkM1hLYzI1SnJTQUZhRVFMVm1ET2lueW8zSU5tWVpCa2VSaXNSd2lid2tyNHV0M3NkdENuc1FFUVpTdEtoN3NheGlmRmlzeU9hUmM2ZHdDYmdsVG9OeE9QYUMtS2hqc25sei1CX0tvczB1Zk9kTUNVYV82bVdKdG81OV9pVkN4TEx4QTlTc0daQ1E?oc=5",
+      "priority": "DEVELOPING",
+      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
       "source": "Google News"
     },
     {
@@ -88,6 +109,13 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
+      "title": "At least 2 hurt in Ohio River Boulevard crash - WPXI",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa2FtXzBaQ21oS0s5S3ktYnRhRkRqTVBoWkRsMURFTDdrRHp6QWVsbjRHeFFMQWR1U0RsN1dydGdmYlpzMkY3Z2Z6TVNDN08yMGItdThNR3JKdmJBT01tZnF3OXBpQ3F6ZWphYUtqdVBkNGxXNXRoMWFBVmNBX05uZXlnT1hiSTZWNi1QNXN5dHlDdGRBanhzekFGeGx2LVR00gG0AUFVX3lxTE1YZmpzYVpXZzRrSlFCVjZxdUthdnhOcjJaZ2VXbTFNMVVHbDhOWjVfQmpQRVA5c2ROQ0ZiMFVSbThWRFJlV3cwbGRiNmZQQjFmQkZfTko4RWhtUmRlOVdUVXJYN1dqbXNpaklveEwtVklrUHdWQVJBV2htdmtleWVGVGMwQUVVT0llMGZWNE0yN1VjdVVJT0JzeE9FN2RpRll6cHY2OVlwZmdYWkM4b3VYdUVMcw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
       "title": "2 women hurt in wrong-way crash on Ohio River Blvd - WPXI",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYmRwakNSQjgydjVZU1pFN3EtNlE5eUk5YWxIdnphTkpGVUZEbGlNZlpmcnE4UEFleVBTeFRWNnBrd2Q4aEptbnNYSWtCc3VxMnJYZ2VmdjdLeXY4SGN5V3RLMjhlc250b2hxdy1NYXFXTUNSaGZ0RWk3cmgtRFZhSjljYk95Mm9qQkRkR0xsc1FPSEo5dXluVHBFb29WMG83Uk5LSmdCONIBuwFBVV95cUxNOGNkMlc1TjFVLXJaZTZHLWdoWk5pa0FFSkpHQWszZVNNTjNQWUkzeDBETW94V3dzT2dGSExzdXpsMVZHY2llMkVVb1hmTE05VDN1TjAtZ0hMWmFKTUVCd1FpRXAtSVJick9YM09LcUxtQk5zOXUxMlY0anp3bmI3b3JSR0dIN0NjMmd4anNFMFRKVzJleXZRMERQLVhLWGRZcjVLeTA4YksxV1dWZXlreHlpZEJmLXFocmxZ?oc=5",
       "source": "Google News"
@@ -95,15 +123,22 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "title": "US strike on Havana in maps and images",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -116,15 +151,8 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "DEVELOPING",
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
