@@ -1,24 +1,17 @@
 {
-  "updated": "2026-12-29T17:58:16.266416+00:00",
+  "updated": "2026-12-29T23:34:51.500079+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Watch: People elated and dancing in Miami's Little Havana",
-      "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
+      "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -39,6 +32,13 @@
     {
       "category": "US",
       "priority": "GENERAL",
+      "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
@@ -53,22 +53,22 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Trump says he plans to ban US cash transfers to Somalia",
-      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "US northeast braces for another powerful winter storm",
-      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
       "title": "Hawaii volcano breaks record with 59th eruption since 2024",
       "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "How we got here: 7 moments that explain US-Cuba relations",
+      "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -76,6 +76,13 @@
       "priority": "GENERAL",
       "title": "Thousands of Catholics to gather in San Antonio and Columbus, Ohio, for SEEK 2027 - EWTN News",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUEtQzJOOHRLQk5LbzZFV19ZY0stbjlUNXFlM2NZeVlXSTBDNjZRVVNjbDBwdnUwQmx0TE9oTHZDdVZobzl0MWlzc1dYcVZfT1F5RE5meUZjM3VqM0pKYmg0SEhibHMxUGwtMFJzZmNodVJZeDBtdmdWUEd6OEl1T01vUVJReWl1VV9QQjJVVS1STnpBX2hrYVV1c3NfRDB6a0dpUVZuQ3BSOGtEeU5nQUtScw?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Columbus architect returns to his viral 1975 home for massive remodel - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMkoxVjVxZWdmaTBURm1Bd2pvU1A5TFZESlBwVzM5QVhNa1ZRZkx3Zk5XVHZRQXk0Mkp1OGZ2aHUyNFpCVC1JV3BnSnlNQURHWlpiV3pMS1FSbkYzSVdFVnVGQjVDcHJ5WHhqbXBJaEYzWnRXVlZFUEQ5dDMyUnFDSEZSSVhvVV9mU0Z3NXZ0Uk5Ic21kNmfSAZsBQVVfeXFMTnlMVmJ6MjZqc1lGMXhxaF9NRTBmMlQ0SkZYZV92RjBLZDFxXzd1dVN0djF2c0xiUEl5NVVOYThBZ1d0YlpKZzkxQlR6Wll3UGRtT0lScEE4bXB2U0hlLVVFUFlIYk80YmVQWEpybHhVNXF4LWpUSGJRbWRRZnpsZHVzbDVmWTNlOFIxTkV2b1pERFRubXpONlYyRFE?oc=5",
       "source": "Google News"
     },
     {
@@ -94,13 +101,6 @@
     },
     {
       "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
       "priority": "GENERAL",
       "title": "Northeast Ohio\u2019s top stories of 2026 - Cleveland 19 News",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Rd3VIREFmSElXTm1KdXBIcXhOYWhLeE5nVG4yeHg4UDB6eDRaV1J6UHd0N2dRVTh6WmJXanliYlp2dDRTN0gzNkNvb3ZCQUNlM1RTcVpIN0dCLVRteGFYUFpSNk5JTFozeC1nbHYyZVpzMS1VSXlscGtfTFrSAZABQVVfeXFMT0lDYXZWbW9aTzB2Y2RteEJmc091S280RmtBM0ZSdW0tZlNXcXFlRk8xYnNXR20xeDk2MEQzMEFxWjA1clF0V0ozZ3N3dWZLRFpTSDVDVjkzdnp4YmNkcTNTNjRHYU15aXFVeGk2Q3MyTjdfMmNBS3F5UnJoRDRWLWVVcWQzR0cxUHhXWVFvbElq?oc=5",
@@ -115,16 +115,23 @@
     },
     {
       "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "2 women hurt in wrong-way crash on Ohio River Blvd - WPXI",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYmRwakNSQjgydjVZU1pFN3EtNlE5eUk5YWxIdnphTkpGVUZEbGlNZlpmcnE4UEFleVBTeFRWNnBrd2Q4aEptbnNYSWtCc3VxMnJYZ2VmdjdLeXY4SGN5V3RLMjhlc250b2hxdy1NYXFXTUNSaGZ0RWk3cmgtRFZhSjljYk95Mm9qQkRkR0xsc1FPSEo5dXluVHBFb29WMG83Uk5LSmdCONIBuwFBVV95cUxNOGNkMlc1TjFVLXJaZTZHLWdoWk5pa0FFSkpHQWszZVNNTjNQWUkzeDBETW94V3dzT2dGSExzdXpsMVZHY2llMkVVb1hmTE05VDN1TjAtZ0hMWmFKTUVCd1FpRXAtSVJick9YM09LcUxtQk5zOXUxMlY0anp3bmI3b3JSR0dIN0NjMmd4anNFMFRKVzJleXZRMERQLVhLWGRZcjVLeTA4YksxV1dWZXlreHlpZEJmLXFocmxZ?oc=5",
+      "priority": "GENERAL",
+      "title": "Luke Wafle landing spots: Ohio State, Texas among top options for USC star in transfer portal - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM21FUmZNLThCVURiUUEzR0dWLVJkOVNvNko5OU1FUUVlMHlHTTBVd3dZQUZyT2ZKdHc4WklvZnFnb3h2c3U4TnRab0dQR1dFbzdsYTY2WmdPVExqX19tb1RVckllTTNYN1EydXRteWxpb1lSc1UxZXZydm9lSlU1UDA0dEt1czF4b2NmNFQyU1BVeVNaaEhFbWhvWQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "US strike on Havana in maps and images",
-      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -146,13 +153,6 @@
       "priority": "DEVELOPING",
       "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
       "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
