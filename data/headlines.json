@@ -1,11 +1,18 @@
 {
-  "updated": "2027-01-01T08:14:55.637383+00:00",
+  "updated": "2027-01-01T16:44:16.708416+00:00",
   "headlines": [
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "title": "Ra\u00fal Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Louie P\u00e9rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -18,15 +25,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+      "title": "Board approves four of Trump's controversial DC renovation projects",
       "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -74,6 +74,20 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
+      "title": "Columbus weekend events Jan. 1-3, 2027: New Year\u2019s edition - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOV9uQWRtQWtKYW1kVVZtSjdUVUUwVUV6RGF3djRZU2hIUWR4QTdiOFFuTW4yT0Z2cG9VVTNNZTFmazBmbmVINno5Qy14WGdKRWY3bnVkVEdWc1pDUk4xMVNqVU1GUjRLR2RpTTNCLW5fS2dTczZMRFJILXJDYm9nMTdtMGFla210Y3k1VWM3a3QxYzDSAZgBQVVfeXFMUEpFOXZmdmszRHVETUdNN3J3ZEZ4VlZJbHM1SlJVT0k0UzhDRERSekVxSU9BN1hwckpNcXMxdWlVcW9peDBYZnhBYmp4MzlmamwzUS1Ba0RsYVBUTUlFb0lnX2dQSUtjVm9WeDNvV1BOaUphc3dxenQ5TFl6ZFB5QlZmZEZOUkhPVTJnd1VYWldRS2ViZEpaX1E?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Police identify 12-year-old boy killed in north Columbus shooting - 10tv.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTk82SGI0V2hTVDUxNGZaeUZ4c3ptMHN0ZGhoSjRhVXFyRkUxbG9NNXJuOTlEV1NvYXhZTkhsSEU1MGF0MTFMTmFTcVhMQ1pxdjhwbGFxUmhTUUk5eHVHVGUzY0drU0dJeUotbzRibDM0UER6STJJU3VIZnJSdG9zN1FRc1RKZHVvVlZySnM3MENUOUtlV3lVM0J6eGo0MEJKbWxEcFVvcXl0ZlhCbzdBODVCTm9md1ZVWGhlT0ZhU1BpWUtjdVQ0eHR3d2xUc19uQ0JsR3ZwaU9WMnJyNlNxNm9fNVVQUQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
       "title": "State of Ohio, Columbus, OH - U.S. News Real Estate",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVUVyaFRZNlkzcDVqQ3BtY2FoendrRXFDWlczWlJZR28xbVJuT0ZmRzJ2X2RsMnNsZElPS2VHcV9EU2pVSjB3YkotZHRBWFVESGxRTFlRb1NHUWxObS1MVTZ0NGowTmJPOUhCYW5hSGJoMll6VjExNDJwbkk1ODM4WGRtSFM?oc=5",
       "source": "Google News"
@@ -87,23 +101,16 @@
     },
     {
       "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Child dead after shooting near north Columbus store - NBC4 WCMH-TV",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOG5rNGRMMzJWRWRBY0g3cV8tdy1FQVhiTmQ1M2ZQWmtoUXZXTmRueVR4LTZuWXRuUDlyczhGUWxHb0tjc2dEMEJnQlFyUjJWVUpLY1NtTHRBTGRrWnhueHBIX3h2U2lhR1htQ2ZMVmhsUEFFUEN0WUZsQm1QWllyOWpObEkxYUx3bnV3Q3VSR0daYUthalBDdm5oSmxzTExLcm9qVVl2SjFzQdIBrwFBVV95cUxPZGFsai1OWkJzTllhRV9jbXAxZ1pabmNxbFdTQlVFUXVtbkdOT3BfRUNPU1N6NTVBZnp2NkFGaTl6Q1c4MnVoZmRXckVmajR6blNaVEdJN0YzajBVOS1PMGxWLUxSUUQ0M1JxZjlWeGdkejZaUW0tMkJWOEtyNzhZek1INVRva2NhYkprZVYyTFBvSmQtNVpmVGpvUWZHYXlaVUUyS2NHSkRiaU8zZHdz?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Police ID 61-year-old man found 'severely beaten' to death in northeast Columbus; 2 teens in custody - 10TV",
+      "title": "Police ID 61-year-old man found 'severely beaten' to death in northeast Columbus; 2 teens in custody - 10tv.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUNmWEhaRWdJRWFEbXhrLWR5S3lzaFM1UFBhT1JyQTh1QWdYVHA0S3pIeUpHVFZqTzhMSmR6R1lrTzhvZVVESEcwSXU1RzZmZFhTT0xneklWSGhVdk5RcThXbVo4QW9YaGlGZVJPSzJPdUxTaXJINkloWFM3UVZrbXBLOFhLSi13akxTMFB0d25td1VKVkRlSFlYT3BOOXZ6U0pCWDJRSG1TVGNYTEdEbXkyTTVha1BEbE1LOHJiWWpjcTUyZEhWamFsTGktZURycmhFdnVQRDA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Central Ohio\u2019s top VC deal of 2026 was double the rest combined - Columbus Business First - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXZoN2JoMThVNThTdDU0M25SUmRlcERieklpb2dmekVPNmh5RV9ERlJQbVBhVDFER0tlSkpZM1hUcC0zcEViWUZIOTZPYTZsU29ZcUFuRmFmdXdWT3BxN0ZnWVdGcFNIVmZHaVNqbG9MbkxDTEprbUIyVW5mT0VIM1kxV2FuNnJjVXVMYW9nYUNxM0NDUjJ4MU5PYU95UQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio Gov. Mike DeWine signs Andy Chapman's Law, 20 years after Columbus man vanished - 10tv.com",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbnduZkNhT1pfLWlDeHZtWXZmTk9yRVBVVTlEeGFuelR2SjR3cVFxVTlOLVEyMmdoVUY3VElRclNUX2tneFFMeFpCNDJ5eWpkMFR5VzNZUXYzWHFMaXpzNVJwM1dadHlfOVM3YUJLUlVTQkVMdlFzLVh0NHIxQkk1TFVWN3RfOF9EOXIxMzVxUDgyWDI3Mzl0MzhmS2szbFBFMlRfYUZwSm93dTlPN0trXzQtQWJ5OGJQaElYUkx6RUtZSHRQcFFpU0ZCLVNqTGdrOVRfV1B5RGVpUjhqdGZ0Tg?oc=5",
       "source": "Google News"
     },
     {
@@ -137,15 +144,15 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "East Town Street, Columbus, OH - U.S. News Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ1RIeVhYTWpBRVpmTXR4dDJMZlVOUWctMTJyNGJWZmNsbnZIa2tQSUctMHJOOXplcFg4Sm5QSWJFQ0dvZUFYcEJDRDYwWEJJZm1PYlQwYWFGRk15VnZvejUwYURmYTNjcFV3em1BTjkzbVFveTFMMHFqS2lTd1QtRzFKWEZ6WURp?oc=5",
+      "title": "Ohio's gas tax holiday set to end - 10tv.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWVoRi12VUk5a1FXUldkdTBUT21kOVdUMGRCTGxtZUg5dmtVZVF2dGRZaXlMb29vZl9ZaFJua1FHUHZZNkZiak5BbWJXb3p0T2pYVFNtc09yQzZiTVhvZXpmQ0hkVnBtN2dhQTdicXZjWWV4MlNzZm9JVUNZRDhxS1NhM2Q1dmlIY1FET1NiWk5KemlZYWlseVJ1ZlA3Sy1RODRMZnBJQ3dkXzZNRjhaNQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "List of bills signed, vetoed by Ohio Gov. on Wednesday - WFMJ",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTEVWbkdLd3U1UHF3YUt6MmNJbEdyRGhoc1hqb0hrNWMzN3hRMmN5TDV3UHRRaUVoMjRZcnRBYVdIbTJQWEROUzlRanBIS21IcVF0MDJTLWZ3emFzQ1QzbWIwbnozVXZkdDY2eERlTUtrOFM5b2tqZmo0QVJtYkpnOWRLdUFiMi10UFBnVlN2V0dJWE9PcUxTXzU4aW5tc1dyeDZyanRtOGVtc0NteGx2Ul9lSnJyc1h5ZmJ4RDgwOXE2bGdZYVpkRDA2YVZUSzRzNVFRQnZR?oc=5",
+      "title": "Local workers say Ohio\u2019s minimum wage increase falls short - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcnZINUdpZUtSa19CajJENjF0ZUVENkM3eWliRllPSEtaQVBJakJyQTZOQy1XSTZoT2FUQ0RabjBxakc2OHdRUkhzRldyQU5HMHM0a0FEdEJtZ2hubUdWc01scEdvWnd0YnZrdWhWWEJ2MTQ2Yk1Cd3I0SGpoYnI1SExxWnFPT0xlQW9sa3IweldWcG9xVkRyejJlMlh3cGt2MEJfYUJOSXJaQ0ZrRlgwUUx6dG9ILVk?oc=5",
       "source": "Google News"
     },
     {
@@ -158,43 +165,29 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Cleveland Clinic, Anthem Sign Multi-Year Deal Keeping Ohio Care In Network - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVl9uajdKYU42QTM5R1hNdGszcXZ5Y0xOLURuQ20ySEpwMmdRVVpWbktkaVB6RHJTQXoyeHdlbWxoMUQ1U2tZOFFwZHlPX0tKTkk5SkxwLUVISElLX085RVJXWWJfZkJXM3pxY2pJbVRlU3IyVHZiUUJhNWs3SEhHUkdtRUJmczMzSk1nZlFnTjFDbE1Va3BuSDllOTY1NmdiMFJaZEVGVW9qci04al9SNWZzem4wanFHNkVKS3FvYXdPbGZxS0Q4d0ZxUFJJT1RfekJUcQ?oc=5",
+      "title": "Legally Speaking: Ohio minimum wage increase - WFMJ",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUW9Cdjh2bFViNGdhRlBHcDd1a1VOQVNVTW9laHpSeUQxekVIMHlwRDB0TVNmSnRmS0hyeWVpekxoZjBWM1dxcW9Xb3hfOEYtbE4yLUpQUDJwYzgwYUIyUEQtdFJ5c1FFM29tNkFXWTlVLV9nQU94YW8wQnRPUGJOdnltdHdOLWJFWDRhQzFrTlAwQnVBdkd1NHY3N2EyYmM2UDdUYUtMdGpXLWVSRmUtR19xVHdYRHFTUnBHdzNhMFE?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "DeWine vetoes landlord provisions in Ohio bill that would have limited local renter protections - wtol.com",
+      "title": "DeWine vetoes landlord provisions in Ohio bill that would have limited local renter protections - WTOL",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOU9ud0s0Y2hUWkpnSmp0aV9OTXZQS0NnY1FDUlpzVEhMUXQyREdzTzg3Slc4Qllja2tycUxULWZoSlcxaFRLdU9ZWjJjMXVPbFVoZWJaQUZneTRoeEFmaUdXaFhrVmdBZ0Qxb3JQT3lrMXhSRnNLQm1uUm8tSFk1NTNoVGFfX3ZPNWhYU01TS0FLUWZLTFRQWk9ZdEo0U2FxaHl5R0hJRF9aMURPUTVBYkotNTdhZlNkaTJtcjFiNzFZUXF2U1U3RkJMSFYybmJQQ09pdmRKTllfRVo3eXBJdUkzNXo1NjlBZ3RVQXJYV19sU1FqMWdJSkdVbU9PdE9HWklN?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "DeWine discusses final legislative decisions as Ohio governor in year-end news conference - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLWFaV1pZYXpocjRBT3Z5NVd4b0IyY2EtM29RVTc1dmRKSmo2cHlGclBWWGhOS3BSYlpZUk1seUpGZVlySkVUUFR2Ykw5a2ducXYzYl9JWTRRaTFnMm1pX0twT2h4NlZoeUJmOXBvU0paYUJ5NXpocGJCbzZHQjkwSjduS25Fa0liNVQ0VFJNbzM2WlNyWjR4MkpIa0lIeVF4WUZsRkd3bVgtLWlCMTBldS1KUWZ5cDBXVGE3Vi1ha0dUZEVKX1BRTzJn?oc=5",
+      "title": "Norfolk Southern settles with Ohio and Pennsylvania over 2023 East Palestine train derailment - News4JAX",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUp2X3RGdVVnYVBqb0xHYTk1T3RxLXVWTDVCUG52X2pTdVg3SXhNS3dka2xkUGZhdmwybVQwRi1yaEJRbjhPZEFTS19pZjR0VXQ3MjhPbk1uV1NJWjBMN3A2a0gwbFkxTGxBanVudkJnTERnbm9EYU9KTFBsVlNJQ1pZLWtsSWFpVVJTVGRfSEFLX1V4Rm1MYUlWWnVIT2YxaFpSbHczb0VuSWxualpyUVFTbVhCQlFNaDRSTGpQR2RpX1VMLVE0VnVjSHNCTjV5Tm0xRHR3?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "DeWine signs data center bill as Ohio awaits Democratic governor - Politico",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWXQ5cU91YTZZcTF0bXF1X1BxT2toX0NJaGdWY01SXzdnVDB2bTI2Q2wxTWtWbzJRMG01bThZSDlYZTdBRHI4aUhJT0dua0cwdHhSZUwyLVlGM1BTdllya2dTaGU3M3Rzc1IwclRWRnpSWDhUSnlyMldSeDhhVEtZcU4xSktTNUNiMDJjQ2NkSWdhVEFXQk5mSkp6VGM2ajFNOHhFQmtPbUU1VDFBZWhvZFA0VklMZw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "The top 26 of 2026: It was a banner year for north central Ohio high school athletes - Ashland Source",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX0l5TV9Wa0FWVEpWbERFdkNSY1lranpaVldZcXVEQVdWVUZjU1JURGExM20zUkJieHUxMXY1blk2R3pFT3kxQ25GWlBsSGUzUE5mVkJleDFQMUNmVEh1dFJqbGRtLU5FYjktZlQ2Qmo4ODdQT0ktSVl0S29ZNFYwQ1MzYkJSSUhVVkh0UjhRZWtRS0dEVkdPZWxQUU1DNHU1dVNJNHg0V3JpTkJPdWQ3SXhvUlJOX3NOWC02WFVuWkdaZEU?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Norfolk Southern settles with Ohio and Pennsylvania over 2023 East Palestine train derailment - The Killeen Daily Herald",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUE5XSzBMcWtFQnU5WVJDQTdUMC16M0JsVklkVmczeTFiQlRqYVdFSy1XU1RJVUE4NnJhRC15TDRvcEthRl9ZbEMtZExwOEVoYzNKRGIzaFA1aGtTZjR5cUFtQU5fQTlDT3dBUkZ6Sy1yeDh5SXBwWEhyekhWX084bUF6LXN0M0lMM2RsTEZVOWtYX3B0c3FFNDhFcENRMWdfRHRUeldjYWRpMlF6djlXR3NDOU5lU1g3QlhJT0sySU9raDVXenJEZEl1R0NQazdELTlhNk9vdEEtQTdsMDRHam9VNDhBcmtnWjF3amRWMFZTY2h3VmQ3V1pLX0hpd081VXl6YVJB?oc=5",
+      "title": "Ohio Rep. Jim Jordan prepares to lead a Republican minority that's looking for a fighter - WFMZ.com",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZVRiS1JDSlM5MGo2dFpuampXanhTRUcxQWFTQ2t2R2dCUmRDR2J2aHA1dWk3b2pUc0UwXzNyT1FWYUlSdjhFVVNkV0loVm90QjJiSWNnZzVyQ01pdC1zY1J0M19BdlVVS2VZZ1lXY2xmSzlSSm5vS3E2cHhuVDl3NFdiUy0zcEpkaTBGSnMwcG1sdnI1YTl3bXZOOWhvOFNCYWFGcm9RM3VvZHpNRWUzQlhBZTlZcEZ2Y1lScjVrbmpsaEtnNEtDM0NxTGN2NjhaSlZvYlRVck5qWEMzdGJtdTEtaFBSWkJBU0lOMUpWQ2FUaWxDaDU3Zkp3?oc=5",
       "source": "Google News"
     },
     {
@@ -207,43 +200,50 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "List of bills signed, vetoed by Ohio Gov. on Thursday - WFMJ",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTDJmY0JIUmFfajMxWVhNTWwyYTZITU5qTHVjcmRRRG4zLXd2LVJ5OW5XaGNWSEtkbjNCcklXS1pfRDdfRkh6UUFQT1NQendQbDRaMm1tT1FENGdzdE5Yd2NSZk4yMmZlNVY2R3h2b1NLZTJlVVduSjc5T3BUX0lmOWZOVDlVbk8xRV9lQVNmU2NDdDZ5ZnBod1ByZ2p4MVRLbXhPTUozcXJ3c2ctMDNBbEMxUVJBZkVuRkVnelZsdkJicXJrVDU4Y0Y3SlQ5OEJ0UUYzdw?oc=5",
+      "title": "Northwest Ohio economic developer earns top award from state association - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMTZUX1FMYlpHRlppTVZ2Zm9wZHNuU3M3RU5CX2xaVU5YRmhDaU5TYm84bWpGTXVJczdWQlBZNkNRVmhzaVh0LXF2Nkltelpma2xzS01jZnlEVk4xZUpuckM1eWpLY09OazloTzh0OGV2cW1xN1puMVZrR0QtWkdLSWxJYkdUOUtQTkt6ZWctay1KdS1PZHVhQnY0TktBWHdjcWlGOWJJRW1TbHNpbUlqUjJjMkg4a0tUc094NmpPQklLa09iZVpCcHVR?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Key dates to watch in Ohio Gov.-elect Amy Acton\u2019s first six months - Signal Cleveland",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXBxTFJ6RG04eGdDSzhNUHNHTExrQTl2TVE2Y0RsOFFsbDU0TGp2ZUQzTFNIREU2U29uNDNwVnRGd2tzVlhmTUlHNGRuaVg4UFQ5RWZUWG0zM2FCU19GOGZGX3BQcVJuZGdCWjNpYWQwWldDWmlTeC1HZWJXU2p4eElLZTV2YmVITXBoOXdQSHpRdHBfQ3RHRg?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
-      "priority": "DEVELOPING",
-      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "priority": "GENERAL",
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
