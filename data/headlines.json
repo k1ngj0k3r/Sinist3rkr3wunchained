@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:44:16.708416+00:00",
+  "updated": "2027-01-01T22:44:19.580112+00:00",
   "headlines": [
     {
       "category": "US",
@@ -11,29 +11,36 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Louie P\u00e9rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
       "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
       "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
+      "priority": "DEVELOPING",
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
       "priority": "GENERAL",
-      "title": "Board approves four of Trump's controversial DC renovation projects",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Board advances four of Trump's controversial DC renovation projects",
       "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+      "title": "Louie P\u00e9rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -53,13 +60,6 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
@@ -67,8 +67,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Watch: On the ground in Cuba after US strikes",
-      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "title": "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
+      "url": "https://www.bbc.co.uk/news/videos/crpddqddle68o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -81,8 +81,15 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "Police identify 12-year-old boy killed in north Columbus shooting - 10tv.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTk82SGI0V2hTVDUxNGZaeUZ4c3ptMHN0ZGhoSjRhVXFyRkUxbG9NNXJuOTlEV1NvYXhZTkhsSEU1MGF0MTFMTmFTcVhMQ1pxdjhwbGFxUmhTUUk5eHVHVGUzY0drU0dJeUotbzRibDM0UER6STJJU3VIZnJSdG9zN1FRc1RKZHVvVlZySnM3MENUOUtlV3lVM0J6eGo0MEJKbWxEcFVvcXl0ZlhCbzdBODVCTm9md1ZVWGhlT0ZhU1BpWUtjdVQ0eHR3d2xUc19uQ0JsR3ZwaU9WMnJyNlNxNm9fNVVQUQ?oc=5",
+      "title": "18-year-old woman dead after shooting in north Columbus - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ0wzckwweGx3Y2hROTRfN2ZLckQ5d2x0Q0phNXFTMzFhcUxDWG5GczB0Zk1mMi16c2tyeTBIcXhnR1B0RUpzdnBObHdkXzE2c2JraUZySTUxZkoza1FISUZiRnBrRF92Q0Vwb0NwQW1Fd1Q5VzJmeFJwb09LaUc1MngtY0FmSDBaUHpUV19mSHE5b0o4VHpZOFl1bUJHYmZkMUZBYVI5WHlLOVN0OGVEdFJ6SUlFV2l1ZFJ2bmNIS2xHOUg4MHc?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Columbus shooting suspect claims self-defense of her daughter in killing of 2 kids, lawyer says - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbkZlcHVCTGdOeE05RDF0LVZCNS1reHRoX2E4Z0JGOUhDTDlybktsNFRHNDFKYWZEdUJ3RGhYYXpCeS1oQ0Q3UjhvYndNcU5SeVpnMzVMNENxallUTXJZd09VXzBKQXBUSXlhdExSTk5mUHp0WUhocE41aTZCN0ZxWkdSenAzSXdDekdMS0szMTExcS1BTUVIZG5aYmxxM3psMUtz0gGoAUFVX3lxTE9yemphbE1LaldGZlQydWh0dS1JSFVIQ2h0cllsOHZQSnlQOERkUVltWGw4dmRPcDk5b1g2ckQ0VFU1SmJKWEdFT0NucXV4UTU1T3hFRHJ6YkNsUTEybEJCSXYtWEUybG8xTHEzZXF4dVBzbHFaZE1QZTVZajA2WEkzazJzb3l0VHdhbzF0Z0JmQUtNd0VRRUlZZDJDSDk1ZkoxU2pGOEtzdA?oc=5",
       "source": "Google News"
     },
     {
@@ -94,13 +101,6 @@
     },
     {
       "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio offers discounted rides for New Year\u2019s Eve - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMnVyUDQ0aGo4Qmk3UHpqeWkzNEVoRDlVVDg4N3RvdHp4bXZuOFJtLWNvaUlWeWptQlZ2emhUUklKYW5DZkJWZXEtczNubGtQRTJuNG1TS0NSb2tDNkxBS0YzWnVhbnFaUHF2ZWxtR2w2QXo2ZHFRaUdLTm9fT0g3NzVDRzE5Nmc2cHBTeGNmVQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
       "priority": "DEVELOPING",
       "title": "Child dead after shooting near north Columbus store - NBC4 WCMH-TV",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOG5rNGRMMzJWRWRBY0g3cV8tdy1FQVhiTmQ1M2ZQWmtoUXZXTmRueVR4LTZuWXRuUDlyczhGUWxHb0tjc2dEMEJnQlFyUjJWVUpLY1NtTHRBTGRrWnhueHBIX3h2U2lhR1htQ2ZMVmhsUEFFUEN0WUZsQm1QWllyOWpObEkxYUx3bnV3Q3VSR0daYUthalBDdm5oSmxzTExLcm9qVVl2SjFzQdIBrwFBVV95cUxPZGFsai1OWkJzTllhRV9jbXAxZ1pabmNxbFdTQlVFUXVtbkdOT3BfRUNPU1N6NTVBZnp2NkFGaTl6Q1c4MnVoZmRXckVmajR6blNaVEdJN0YzajBVOS1PMGxWLUxSUUQ0M1JxZjlWeGdkejZaUW0tMkJWOEtyNzhZek1INVRva2NhYkprZVYyTFBvSmQtNVpmVGpvUWZHYXlaVUUyS2NHSkRiaU8zZHdz?oc=5",
@@ -108,16 +108,16 @@
     },
     {
       "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Police ID 61-year-old man found 'severely beaten' to death in northeast Columbus; 2 teens in custody - 10tv.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUNmWEhaRWdJRWFEbXhrLWR5S3lzaFM1UFBhT1JyQTh1QWdYVHA0S3pIeUpHVFZqTzhMSmR6R1lrTzhvZVVESEcwSXU1RzZmZFhTT0xneklWSGhVdk5RcThXbVo4QW9YaGlGZVJPSzJPdUxTaXJINkloWFM3UVZrbXBLOFhLSi13akxTMFB0d25td1VKVkRlSFlYT3BOOXZ6U0pCWDJRSG1TVGNYTEdEbXkyTTVha1BEbE1LOHJiWWpjcTUyZEhWamFsTGktZURycmhFdnVQRDA?oc=5",
+      "priority": "DEVELOPING",
+      "title": "Police identify 12-year-old boy killed in north Columbus shooting - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTk82SGI0V2hTVDUxNGZaeUZ4c3ptMHN0ZGhoSjRhVXFyRkUxbG9NNXJuOTlEV1NvYXhZTkhsSEU1MGF0MTFMTmFTcVhMQ1pxdjhwbGFxUmhTUUk5eHVHVGUzY0drU0dJeUotbzRibDM0UER6STJJU3VIZnJSdG9zN1FRc1RKZHVvVlZySnM3MENUOUtlV3lVM0J6eGo0MEJKbWxEcFVvcXl0ZlhCbzdBODVCTm9md1ZVWGhlT0ZhU1BpWUtjdVQ0eHR3d2xUc19uQ0JsR3ZwaU9WMnJyNlNxNm9fNVVQUQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Columbus, OH Neighborhoods - U.S. News Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hbFN6Ykhrdmplck1QVmsyUWdaOFJMMWdEb1lqQ21DeVJUdzFCcWNBemtIaXN6dlhmbVN4SW1mZG5XN0prMzRqWWRXV1NkTDVzRGxLQklJb2V4dTRWVDRwU3lZRnp6T1ZISzVvenFMcmZOdw?oc=5",
+      "title": "Police ID 61-year-old man found 'severely beaten' to death in northeast Columbus; 2 teens in custody - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUNmWEhaRWdJRWFEbXhrLWR5S3lzaFM1UFBhT1JyQTh1QWdYVHA0S3pIeUpHVFZqTzhMSmR6R1lrTzhvZVVESEcwSXU1RzZmZFhTT0xneklWSGhVdk5RcThXbVo4QW9YaGlGZVJPSzJPdUxTaXJINkloWFM3UVZrbXBLOFhLSi13akxTMFB0d25td1VKVkRlSFlYT3BOOXZ6U0pCWDJRSG1TVGNYTEdEbXkyTTVha1BEbE1LOHJiWWpjcTUyZEhWamFsTGktZURycmhFdnVQRDA?oc=5",
       "source": "Google News"
     },
     {
@@ -130,13 +130,6 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "East Columbus - U.S. News Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTm1kVVA5TWpkRzRUWk1qMkJkeFowbXNIRVBXc00xeGFSU0hRM0RIajE3aGFsME9wRDN2cU8zcE5ULWUtVlJNVHZQTWtYNHV6N3ctWUZUTWNkOE5fNG4zSEpHZG85SDdGSnRENGozMmVsTXo5V2xsOUdBeU9xbDQ2ODRNM2k?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
       "title": "Airport - U.S. News Real Estate",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hWE9KajVGSnhwVkJCUnhrMnVZNG1lWjdPSEsyd3NQYXRCeGNyNzM1OV9xZExYcmFoN0RUakIxc3g5bFlJRk9QSkl6NU5CanhKQTljdGhvWXV4dEczWUoyaFF4V2hzLWd6ZnVSSjZZd3NPMkQ2WlFZWGNHWG0?oc=5",
       "source": "Google News"
@@ -144,8 +137,8 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio's gas tax holiday set to end - 10tv.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWVoRi12VUk5a1FXUldkdTBUT21kOVdUMGRCTGxtZUg5dmtVZVF2dGRZaXlMb29vZl9ZaFJua1FHUHZZNkZiak5BbWJXb3p0T2pYVFNtc09yQzZiTVhvZXpmQ0hkVnBtN2dhQTdicXZjWWV4MlNzZm9JVUNZRDhxS1NhM2Q1dmlIY1FET1NiWk5KemlZYWlseVJ1ZlA3Sy1RODRMZnBJQ3dkXzZNRjhaNQ?oc=5",
+      "title": "East Town Street, Columbus, OH - U.S. News Real Estate",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ1RIeVhYTWpBRVpmTXR4dDJMZlVOUWctMTJyNGJWZmNsbnZIa2tQSUctMHJOOXplcFg4Sm5QSWJFQ0dvZUFYcEJDRDYwWEJJZm1PYlQwYWFGRk15VnZvejUwYURmYTNjcFV3em1BTjkzbVFveTFMMHFqS2lTd1QtRzFKWEZ6WURp?oc=5",
       "source": "Google News"
     },
     {
@@ -158,22 +151,36 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Long-awaited hotel opening + new laws in Ohio & latest developments in road rage case - WSAZ",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPenZ1QVlfaTFKWUtOd0RRdm16dXVtV1k5SFhyek9ZTlFiVndLeWRUcEgzQ2RSOTlYTkFrbU9EdHAwN3RWek04eFZoWmN1eklYa1JJb1BjWl80QlB0ek1vTzJpMWN3LTE1NUJhU1ZlTWZTSFN0UDlKeE1kTVBLSmVNYkFDRTZ3VGFEMG1NVWY4R2QzUGkxWVZTNGdyVEZfX2g5LUtEV3ZSMGlSclk4bWpF?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
       "title": "Legally Speaking: Ohio minimum wage increase - WFMJ",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUW9Cdjh2bFViNGdhRlBHcDd1a1VOQVNVTW9laHpSeUQxekVIMHlwRDB0TVNmSnRmS0hyeWVpekxoZjBWM1dxcW9Xb3hfOEYtbE4yLUpQUDJwYzgwYUIyUEQtdFJ5c1FFM29tNkFXWTlVLV9nQU94YW8wQnRPUGJOdnltdHdOLWJFWDRhQzFrTlAwQnVBdkd1NHY3N2EyYmM2UDdUYUtMdGpXLWVSRmUtR19xVHdYRHFTUnBHdzNhMFE?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Ohio Rep. Jim Jordan prepares to lead a Republican minority that's looking for a fighter - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV2ttenl5OTNpODdfNUp3S0xvcEdiS2Y5UE90T0FReER5TFFCMXBxSW1IMnpiR1pZTVhOMXZEX3ItaldIeTU0dVpFR2ZqNWh2amZSSjk2MzBzR2lqMFJmSVVQQ3FIb2xEY09GYks3b19oN2tPOEdxdGN5VWZHeDhFcXlsODZHVTI4dmNGREIwbjNMU3NYUC1rblUzUml4MHJ4QXZBNdIBqgFBVV95cUxOcUxsWVdtMWpVZFEzc29ISVg4aDFnYTZmNzh3ZzdtT2gza3V0RG1FdFlrM3I2TEJsSWF6cVFsMi00XzFxSkJWT19IU2FGdTdMNnZGMy14RzJMNUVwUmZCQjVCY3RXbTg4V2xCNkhiRFM3emNCdnFiNFdMWVdTYnVZbUJwZmozd1padEZZc2VhMU9BbHo3R2dZMG9oYU44VThVck5nRmJQUzcyUQ?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "Ohio Winter Crashes Reach Five-Year High as Highway Patrol Urges Drivers to Plan Ahead - Ashland County Pictures",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZkMwTkd1ZEw2eFFSblVPZW14VkREcXM2Y2tfOFJIckFMeGZ4ZFV6ZElQNXhPQ0Iwb2E2QzNXazFXS3EyU25wMTUteVc4TjR5TnZpUXVUY2ZzLWRwYXVoMjlJTkJkaURiRGxQdkhSUVMzUjU3RTNSRHpETlZobjh0eUxFdjB0eF9yeDg3dXNHcmJMSEJ4TzMwaU9nLV9lbHpHaFR5dGRDSDJYUVZ1OEZLajVEemtQLVk3T0cwZjNn?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "DEVELOPING",
+      "title": "19-year-old killed in east Toledo shooting that wounded 2 others - wtol.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeS02OXBoczhRX0d4OUo0LTVBVi1zbkN2cjVqbHJxbzlXMmNGUXQ2eFpEMW9xQnpSYXh6ZjE4d1d6dVBzZFNubVpKeDVnX1NxZHdnbGhFVkNTQnluMVgtWWEyRVNsaUNLaHRYdUFmMmk5MEpyOXl0N2tpbHdVZ0FNVlcydWltN3dzclB3YThUR3FReUE2M0RJZXEzb2ZvQ3BTRHBia3c0S3JfYmhQTGp4LWVYRE9kQWRINjlJZXF2UEFQc2EwRzJmV29PYktUX0FPT0ZWZnoyRDZhRUh4WXFRQmNoQ2tZSTZTMXhiNXVSME8?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
       "priority": "GENERAL",
-      "title": "DeWine vetoes landlord provisions in Ohio bill that would have limited local renter protections - WTOL",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOU9ud0s0Y2hUWkpnSmp0aV9OTXZQS0NnY1FDUlpzVEhMUXQyREdzTzg3Slc4Qllja2tycUxULWZoSlcxaFRLdU9ZWjJjMXVPbFVoZWJaQUZneTRoeEFmaUdXaFhrVmdBZ0Qxb3JQT3lrMXhSRnNLQm1uUm8tSFk1NTNoVGFfX3ZPNWhYU01TS0FLUWZLTFRQWk9ZdEo0U2FxaHl5R0hJRF9aMURPUTVBYkotNTdhZlNkaTJtcjFiNzFZUXF2U1U3RkJMSFYybmJQQ09pdmRKTllfRVo3eXBJdUkzNXo1NjlBZ3RVQXJYV19sU1FqMWdJSkdVbU9PdE9HWklN?oc=5",
+      "title": "Ohio's gas tax holiday set to end - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWVoRi12VUk5a1FXUldkdTBUT21kOVdUMGRCTGxtZUg5dmtVZVF2dGRZaXlMb29vZl9ZaFJua1FHUHZZNkZiak5BbWJXb3p0T2pYVFNtc09yQzZiTVhvZXpmQ0hkVnBtN2dhQTdicXZjWWV4MlNzZm9JVUNZRDhxS1NhM2Q1dmlIY1FET1NiWk5KemlZYWlseVJ1ZlA3Sy1RODRMZnBJQ3dkXzZNRjhaNQ?oc=5",
       "source": "Google News"
     },
     {
@@ -186,15 +193,15 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio Rep. Jim Jordan prepares to lead a Republican minority that's looking for a fighter - WFMZ.com",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZVRiS1JDSlM5MGo2dFpuampXanhTRUcxQWFTQ2t2R2dCUmRDR2J2aHA1dWk3b2pUc0UwXzNyT1FWYUlSdjhFVVNkV0loVm90QjJiSWNnZzVyQ01pdC1zY1J0M19BdlVVS2VZZ1lXY2xmSzlSSm5vS3E2cHhuVDl3NFdiUy0zcEpkaTBGSnMwcG1sdnI1YTl3bXZOOWhvOFNCYWFGcm9RM3VvZHpNRWUzQlhBZTlZcEZ2Y1lScjVrbmpsaEtnNEtDM0NxTGN2NjhaSlZvYlRVck5qWEMzdGJtdTEtaFBSWkJBU0lOMUpWQ2FUaWxDaDU3Zkp3?oc=5",
+      "title": "Ohio clears way for Ten Commandments in classrooms as Charlie Kirk\u2019s legacy enters a new chapter - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTW1hRGRGMjRkeTZmbVg2YmthR0dvdy1nRzNmNVlIb3cxYXVyZWtqWURZN0JzM3N4QUh5bENvZTRIYzN5dE90XzY0NXVUbkxBdmFLZE5pbF9YRklxZmFuZnhrUDV2NUdmRGlKRk9KUUJyNWZ4ajhtUndEWVpTcWI0NWJRdWUyd0sxbm52QThQYXVhVG84T05oQlpVVm5pajcxTHhkeVh5aEdKcUc0aXNzc2FjTUpSUdIBuwFBVV95cUxObE1ncC1Rck1VaUViSEphTG51TTFBemcxRmxTX1BlNkRDbHRfZm1nQVFYOEh5ZHdYMVJMa2hETE1MaE9UZ2lYdlc3N21nVGZ5MzBHVEkxc1pKcy1HcC1nRGkzWWZ6eWRCWDlYMl9jSzlzYTRNZDNnYWRPWHF3STlwRjVhNF9Wa1hacDc1elJoQlhueGo2SzhxTnktdGdLZ3JRdTN2WTZkeHlIWjBLdWJQQ2JTU1BJbFE5SUhV?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Gov. DeWine signs data center, driver\u2019s test bills in final flurry of 2026 lawmaking - Springfield News-Sun",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRFp0NmNQQ1hDZXlfamdmUUU5aXpBWm5yeTlJZ3VfdWRlUFUxVjMxeW1ERVN1bUJBYWdERmFWT0JjLWZxa2xCUUNQdHVGNS1YUUZuNnBVclFmV09mc3hqczFBWV9ISWRDNWZ2dU8xWmNmWHYxUHZOSmk4cFJJdWtyeFlubGdqUzRsZWplcndremRxd3IwRWRtWEk4ZnZ1NnJ6SlhROTFoQV81RllaR2pkSTBIUndwM2dzMVZiSDYtREF1VkdiYVJ3ZVJvejhtT0lwbzZOMnFsZ0dMUnBiaWs4UExzMERxSkZSWVRMVEw1SndNTU5YR3pFV2l4bGxCbktfRHFsSFlIcjg3QQ?oc=5",
+      "title": "Gov. DeWine signs data center, driver\u2019s test bills in final flurry of 2026 lawmaking - Dayton Daily News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFFKYk1yR081b1hXd25kSEpGTHhiYU5RbFVDR0RKcUhtQ1Q3ME1hLUloU0xYbmtlQUQ2bEFRR2ZtSURBUlVTaEVvQmhDako0bXZjYTZFbHdwZjBoazhhVUxleXBNQ0dpZWtfZHZaWVV0WkJQUzFiLTFhbnZGcFYyeXlTOFNtdTBnNnBwLVBoeFBmZWdf?oc=5",
       "source": "Google News"
     },
     {
@@ -205,23 +212,30 @@
       "source": "Google News"
     },
     {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Key dates to watch in Ohio Gov.-elect Amy Acton\u2019s first six months - Signal Cleveland",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXBxTFJ6RG04eGdDSzhNUHNHTExrQTl2TVE2Y0RsOFFsbDU0TGp2ZUQzTFNIREU2U29uNDNwVnRGd2tzVlhmTUlHNGRuaVg4UFQ5RWZUWG0zM2FCU19GOGZGX3BQcVJuZGdCWjNpYWQwWldDWmlTeC1HZWJXU2p4eElLZTV2YmVITXBoOXdQSHpRdHBfQ3RHRg?oc=5",
-      "source": "Google News"
-    },
-    {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -230,20 +244,6 @@
       "priority": "GENERAL",
       "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
       "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
