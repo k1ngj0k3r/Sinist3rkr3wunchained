@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-31T18:43:07.878942+00:00",
+  "updated": "2027-01-01T00:31:59.627731+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -18,36 +32,8 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Watch: On the ground in Cuba after US strikes",
-      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -60,156 +46,44 @@
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
-      "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "category": "US",
       "priority": "GENERAL",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "category": "OHIO",
+      "category": "US",
       "priority": "GENERAL",
-      "title": "State of Ohio, Columbus, OH - U.S. News Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVUVyaFRZNlkzcDVqQ3BtY2FoendrRXFDWlczWlJZR28xbVJuT0ZmRzJ2X2RsMnNsZElPS2VHcV9EU2pVSjB3YkotZHRBWFVESGxRTFlRb1NHUWxObS1MVTZ0NGowTmJPOUhCYW5hSGJoMll6VjExNDJwbkk1ODM4WGRtSFM?oc=5",
-      "source": "Google News"
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
     },
     {
-      "category": "OHIO",
+      "category": "US",
       "priority": "GENERAL",
-      "title": "Ohio offers discounted rides for New Year\u2019s Eve - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMnVyUDQ0aGo4Qmk3UHpqeWkzNEVoRDlVVDg4N3RvdHp4bXZuOFJtLWNvaUlWeWptQlZ2emhUUklKYW5DZkJWZXEtczNubGtQRTJuNG1TS0NSb2tDNkxBS0YzWnVhbnFaUHF2ZWxtR2w2QXo2ZHFRaUdLTm9fT0g3NzVDRzE5Nmc2cHBTeGNmVQ?oc=5",
-      "source": "Google News"
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
     },
     {
-      "category": "OHIO",
+      "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Police ID 61-year-old man found 'severely beaten' to death in northeast Columbus; 2 teens in custody - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUNmWEhaRWdJRWFEbXhrLWR5S3lzaFM1UFBhT1JyQTh1QWdYVHA0S3pIeUpHVFZqTzhMSmR6R1lrTzhvZVVESEcwSXU1RzZmZFhTT0xneklWSGhVdk5RcThXbVo4QW9YaGlGZVJPSzJPdUxTaXJINkloWFM3UVZrbXBLOFhLSi13akxTMFB0d25td1VKVkRlSFlYT3BOOXZ6U0pCWDJRSG1TVGNYTEdEbXkyTTVha1BEbE1LOHJiWWpjcTUyZEhWamFsTGktZURycmhFdnVQRDA?oc=5",
-      "source": "Google News"
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
     },
     {
-      "category": "OHIO",
+      "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Columbus, OH Neighborhoods - U.S. News Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hbFN6Ykhrdmplck1QVmsyUWdaOFJMMWdEb1lqQ21DeVJUdzFCcWNBemtIaXN6dlhmbVN4SW1mZG5XN0prMzRqWWRXV1NkTDVzRGxLQklJb2V4dTRWVDRwU3lZRnp6T1ZISzVvenFMcmZOdw?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio Gov. Mike DeWine signs Andy Chapman's Law, 20 years after Columbus man vanished - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbnduZkNhT1pfLWlDeHZtWXZmTk9yRVBVVTlEeGFuelR2SjR3cVFxVTlOLVEyMmdoVUY3VElRclNUX2tneFFMeFpCNDJ5eWpkMFR5VzNZUXYzWHFMaXpzNVJwM1dadHlfOVM3YUJLUlVTQkVMdlFzLVh0NHIxQkk1TFVWN3RfOF9EOXIxMzVxUDgyWDI3Mzl0MzhmS2szbFBFMlRfYUZwSm93dTlPN0trXzQtQWJ5OGJQaElYUkx6RUtZSHRQcFFpU0ZCLVNqTGdrOVRfV1B5RGVpUjhqdGZ0Tg?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "East Town Street, Columbus, OH - U.S. News Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ1RIeVhYTWpBRVpmTXR4dDJMZlVOUWctMTJyNGJWZmNsbnZIa2tQSUctMHJOOXplcFg4Sm5QSWJFQ0dvZUFYcEJDRDYwWEJJZm1PYlQwYWFGRk15VnZvejUwYURmYTNjcFV3em1BTjkzbVFveTFMMHFqS2lTd1QtRzFKWEZ6WURp?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Indianola Forest, Columbus, OH - U.S. News Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXJ5Qm9CQVFWY0RlOUtVYkh4VGJVSTM2dXYyMFFQSllkdVZTRHVyQnRNQ2NyVHFDOVkzMVdEekFjMjVXekNNenk5eGEtZnc2T1YzSXhUVGpDcHFFZ2p3MDVjVGx3Y213RHE3QVBjcnpYRWZJYWY0bTlOLWN6OVVVbDRndm55MHFN?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "North Linden, Columbus, OH - U.S. News Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeE1ESUZfOVAwNVRwZGtnMXhDLUh3SGJ1eXR1QV9oZmtYVWtmM2tiaElxRS0tTXdUa1F4X0hYZXNlQVBzTTZLQUNRVTREZDNaci1yZGt5bjV6MGw1UjRGSVpSRjFlZVhrUjJnYnZ3eWFOYk1scEctVFFlbTI3dkVuMFdnWQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Far East, Columbus, OH - U.S. News Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aWkxPbDZ1UDNmZHF4bUtHWWNtRjdHcU44YTItOW80aDJGbmxyN0Z3eXYyYjVyalJETmxKa21FazdfTXNNNFprNWxCNjFrMWg0cVptRTZ0MnBRNDBpRzc1X2FRb2dPMmRTSlpDZ3ZDYl9fNjZzY2U0blZSZnE2UQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "18th and East Broad, Columbus, OH - U.S. News Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUxJOFhlUkVUREcyQTM5YklCbWhQMkt2NUVUbFRCUTUyVDlydEVJUjVOZ0JEeG9rN3Iwc2JtRlVMTElEZlQxVjgyUngwRkJpeHB3TkpjaXFDU2tRcGtWMjB3dUhqdnhnTDJCbE5VMEFXUjRUcUZVZHoycERlQ1Y4bFJmOW9rRGlUR2FOOQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "New Ohio laws take effect in 2027: When and what to know - Cleveland 19 News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1BSZjlMcWtXSHJKelRYTTMtOHp3NktEcGRBdWlIOEJHT3NidjRTdlFobTdOR2czVDdDX0pLQThmZXFNRm15eHpEWVFHWXFWdlozOEwzSjFDNTJ5WE5McGpUQnpvOTJ0MnBURDZNaUlEcjNuYkU1TzUtbFdVa0tNNktzN18yaXRCT1JGT3VB?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Browns Close Month of Giving With 200 Shoulder Pads for Eight Ohio Schools - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcHdyNDA0N0RsUVNHdzE2Nllxc3RYZkVCbWVqeVVJNlducUljbFpoTkdzUEI2SjFqYWxZcFVmdjRCSzJRU1FaemdPM0cwUXJCY0NTVG1Ec0pTMXlweW9yWS1YcmIwZ0R0YzR2QlZrdXAtX0xsSDVIRGpRbEJmZFA0LW9qN25WTjJ1aHV1Z0xZOXNidGlGdUNPTDRlTGYyVDdLWjJ5LXRveldPRkVqd3ROazlOQWFHY2xWZk1CNGFqSVBLeEstS3ByY01oam9zMTVrdEZFNExB?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "The top 26 of 2026: It was a banner year for north central Ohio high school athletes - Ashland Source",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX0l5TV9Wa0FWVEpWbERFdkNSY1lranpaVldZcXVEQVdWVUZjU1JURGExM20zUkJieHUxMXY1blk2R3pFT3kxQ25GWlBsSGUzUE5mVkJleDFQMUNmVEh1dFJqbGRtLU5FYjktZlQ2Qmo4ODdQT0ktSVl0S29ZNFYwQ1MzYkJSSUhVVkh0UjhRZWtRS0dEVkdPZWxQUU1DNHU1dVNJNHg0V3JpTkJPdWQ3SXhvUlJOX3NOWC02WFVuWkdaZEU?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Ohio flu cases, hospitalizations surge early as doctors warn more illness likely ahead - WKYC",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPZnFEbFRpR2tDTzI0T1lYSllYUTF5MW1veUdWN05WaF9VbFRNMkR6YVpwaGJJMFNjYlU4WXo3ZXZZRFNmOXhDVk5QS213VlAxejVKRXVCNkY3R2hHY3VDejRlRXpMSm1lb3daZG5STmE3aUhTeEotcDVrQVg3Q1VxdWt1RTRtMDFia3V0VTlBbzRPY2dyeWFaX1VjM3UxMVJVR2dHcXl4bUNmWTU0QllFUW9Na2p3cnBmOG5EVWJzcGxaeU1NOVB6VTlhamoyZXBCU0xIeWM4TV85WkF3LTZSenk1a2tQaER1eVgxSlFnQUV1bWp3T1ozV1B3Z1MxVG5YbVBqQVpaMGRXM1U1d2NSeFVvemphd3FhVFREZy10Y0ZoTlNzd293dE1kZC1qVW1mSWNpRkhR?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Gas prices are rising. A bigger increase is just days away in Ohio - Journal-News.com",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTG1PU3I3cnhqY05qR0hRdmRzM3kxNFdYVU04Q3NIMElnNGR6Z1BxV2pCWExhWHJwa0V1dWFaeldVaFhOUmZ6dWdweG9uNjc3dDY2OFBJX0t0bHduTC1PaFB2aUFvWEFCOEZrMUR1TkwyUVNDdHhILXlwanNmeGdEUW9tdGhBVHVKNDM5YlBZZTN0R09wT3VPSWI3YzR5dkx3WTJvNTlUcjJ6VXNsRmVRb2g5dERWWjA0dkdVbVM4d3BwcnZTT3pPRnUxTXhtczZVaUJ3WFdhMXlWNDNfdG1nVThZcW4?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Central Ohio officials discuss increased enforcement during New Year's Eve - 10tv.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTXRJeHR6M21CZTFQLWVrdnI5b25sR0FHa05PRzk3VXlaSl82eEJLM1pycnFUTk0zQ2tQVXIyOWVpa1FWMU9HN1hrZk9qVjQ3MWNkWjc0aW5rTldzNndkdUdjV1hoLXRKM0VwS05LbGVJVUs3cUdlRTViMnZMam5lb3o4SnBXYm5mMW1OSzBHcGg2bERBdzZYY1g4eVlxYmpXN2xJdm9tcXJRbldXUjMxMWZXT21jdjZFOVNCU0l2WTA4S25ZX04wUTQ2Nm9XVkItUGlzWW4xVXJZaDVfclVrRGQ2WThqeDA?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Restaurants open on New Year\u2019s Day across southwest Ohio - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVm5QbUh1M0ZoZGFMcElOMHFIMFpCZENkS1ZqTC05UXJVMEtrNDJGdFc0eU9xZWVXQkRId2RxeExTaGNRR1M1elZha3owQ3pwOWZqVnNhUm1SOEVBd1lzeV8xSHB2Z1hHdU9Ka3RndDRHaFplMFJNdnFnbDZSWnVzVDIwZkYtd0dSZjZqaU90Qng2RjRF?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Child marriage remains legal in Ohio as lawmakers fail to pass bipartisan bill - Weirton Daily Times",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZUU4NVFHZmdBUHNveUNKZ1ZqR2NpY3hON29LV3pONkc5U011bUlfR3FLSHUwUVI4RXdpb3BZUDhldEpZcHJEVE5DcXd5SFBQYWhrWUpiRjFUa2twbkZILXBicjFITU9ET2tDRW1ZY3NNdWRuSHl4NlhMM0xMdXFKVE4xb2FjdGdtVUtybDcxRTA5NFFPNGVBNzFjbERFVGFiYXZKd2o4UVVoeVotdko3bDF1S05WTDVhb3BEdWZRcTNONDNNbDVZMFhmRDRicHhsa0lz?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Effort to address Medicaid \u2018benefits cliff\u2019 stalls in Ohio legislature: The Wake Up for Thursday, Dec. 31, 2026 - Cleveland.com",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMTEzNU1jUENkLUEtQkVkbmQ1Z3B0NWdyTG1vWl9xZXdNTjQtNUN0OVlHbkZDbWdCQ01wcDRDVUFpMEFkY01fM1hHejE3bTd2QU5xbVNNS0FJbVVHbTVQTC1zYzZ0aXIyaUFUVW94YkE4OVVPNEd6eGdzamZUajZrSWJOQXM0RUg0Q1Vmc3M0NklNb3BLbXM4cWd6WEp1TmNtelBxLXJHSWRiYWtDS0F5Q3dmbXlOanBRUWwteEFnYUZDbDBVclRQcUNZaGRWM3VwajBVUG5vTWxoZVd0SVJQV0l1RFg?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "GENERAL",
-      "title": "Key dates to watch in Ohio Gov.-elect Amy Acton\u2019s first six months - Signal Cleveland",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXBxTFJ6RG04eGdDSzhNUHNHTExrQTl2TVE2Y0RsOFFsbDU0TGp2ZUQzTFNIREU2U29uNDNwVnRGd2tzVlhmTUlHNGRuaVg4UFQ5RWZUWG0zM2FCU19GOGZGX3BQcVJuZGdCWjNpYWQwWldDWmlTeC1HZWJXU2p4eElLZTV2YmVITXBoOXdQSHpRdHBfQ3RHRg?oc=5",
-      "source": "Google News"
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
     },
     {
       "category": "WORLD",
@@ -228,22 +102,8 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "DEVELOPING",
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
