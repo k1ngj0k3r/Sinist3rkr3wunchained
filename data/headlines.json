@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-02T03:27:47.782921+00:00",
+  "updated": "2027-01-02T11:27:25.023420+00:00",
   "headlines": [
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "US",
+      "priority": "GENERAL",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "category": "US",
       "priority": "GENERAL",
@@ -17,13 +31,6 @@
     },
     {
       "category": "US",
-      "priority": "DEVELOPING",
-      "title": "Truck explosion in New York City injures eight people",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
       "priority": "GENERAL",
       "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
@@ -31,30 +38,9 @@
     },
     {
       "category": "US",
-      "priority": "GENERAL",
-      "title": "Board advances four of Trump's controversial DC renovation projects",
-      "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Louie P\u00e9rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Why has the US banned Chinese cars?",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "US",
-      "priority": "GENERAL",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "priority": "DEVELOPING",
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -74,7 +60,7 @@
     {
       "category": "OHIO",
       "priority": "DEVELOPING",
-      "title": "18-year-old woman dead after shooting in north Columbus; suspect in custody - 10TV",
+      "title": "Police identify 18-year-old woman killed in north Columbus shooting; suspect is in custody - 10TV",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ0wzckwweGx3Y2hROTRfN2ZLckQ5d2x0Q0phNXFTMzFhcUxDWG5GczB0Zk1mMi16c2tyeTBIcXhnR1B0RUpzdnBObHdkXzE2c2JraUZySTUxZkoza1FISUZiRnBrRF92Q0Vwb0NwQW1Fd1Q5VzJmeFJwb09LaUc1MngtY0FmSDBaUHpUV19mSHE5b0o4VHpZOFl1bUJHYmZkMUZBYVI5WHlLOVN0OGVEdFJ6SUlFV2l1ZFJ2bmNIS2xHOUg4MHc?oc=5",
       "source": "Google News"
     },
@@ -102,15 +88,22 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Central Ohio\u2019s top VC deal of 2026 was double the rest combined - Columbus Business First - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXZoN2JoMThVNThTdDU0M25SUmRlcERieklpb2dmekVPNmh5RV9ERlJQbVBhVDFER0tlSkpZM1hUcC0zcEViWUZIOTZPYTZsU29ZcUFuRmFmdXdWT3BxN0ZnWVdGcFNIVmZHaVNqbG9MbkxDTEprbUIyVW5mT0VIM1kxV2FuNnJjVXVMYW9nYUNxM0NDUjJ4MU5PYU95UQ?oc=5",
+      "title": "Denice Hudson Obituary (1957 - 2026) - Columbus Grove, OH - The Lima News - Legacy | Obituary",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWDhmcVFvR0dzUUs1UHBRVWZpMy1WRE5KODh5SnczZ3JzcmZ5QlBXRFdGVG1vREhKSml0TzJCRDRDbTNpSUZxUC1PeUt4c2xiNUNSNzhPTUdTelZzSUdwSVZIQk1mdFQtUDJjbmw3cklUa1Y0Qk1ld3g5bko1dVVuT0hpTW94LWZER3pHb3N3?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Denice Hudson Obituary (1957 - 2026) - Columbus Grove, OH - The Lima News - Legacy | Obituary",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWDhmcVFvR0dzUUs1UHBRVWZpMy1WRE5KODh5SnczZ3JzcmZ5QlBXRFdGVG1vREhKSml0TzJCRDRDbTNpSUZxUC1PeUt4c2xiNUNSNzhPTUdTelZzSUdwSVZIQk1mdFQtUDJjbmw3cklUa1Y0Qk1ld3g5bko1dVVuT0hpTW94LWZER3pHb3N3?oc=5",
+      "title": "Ohio Designates November 5 as Roy Rogers Day in New State Law for 2027 - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSFRubkdPbUhtME9Fd2JrMzhCaXVIZW9yc0VPRXZwNmtTSDhPaG5zWWZyeUFGYllndjdWa0NHdWpCVWN3WDdmSXJWM2xJQWpHR1U5TXNlTjlrTHotOXFVSzdrd0NPaHVNaDNWNDkyTFVITGd4cE1TUTlKY1gzZURlUlhsNTVBckJhZVJ6dHI1cnlMejBFZmhlYlY5UWhhMmFjWXV3STRKeEpUc1JYVW5YRm1XM0hkcTk2SW9XNHkzLTl4RXdvMS1OMFU3cFZWYThU?oc=5",
+      "source": "Google News"
+    },
+    {
+      "category": "OHIO",
+      "priority": "GENERAL",
+      "title": "Ohio, Pa. settle with railroad over derailment - The Vindicator",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa0FqVlF4R2pweERGbFhaM1laQkMxTnRzVHIzMHNkeFl3QXRJdXd2TVgxcEU5Y0pNa3FqS1c2dDA4V3RlNk5xRHgxYnZJTWxGVGZVVVNtR1JwRVhzckpHdUpOTUFZOFphOU5uTkszMG1PM3FSaEhpOUdPV1hJbnJ4d2JNOFFpYnVtelgyQkFqU1BzbmM?oc=5",
       "source": "Google News"
     },
     {
@@ -123,78 +116,57 @@
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Northwest Ohio economic developer earns top award from state association - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMTZUX1FMYlpHRlppTVZ2Zm9wZHNuU3M3RU5CX2xaVU5YRmhDaU5TYm84bWpGTXVJczdWQlBZNkNRVmhzaVh0LXF2Nkltelpma2xzS01jZnlEVk4xZUpuckM1eWpLY09OazloTzh0OGV2cW1xN1puMVZrR0QtWkdLSWxJYkdUOUtQTkt6ZWctay1KdS1PZHVhQnY0TktBWHdjcWlGOWJJRW1TbHNpbUlqUjJjMkg4a0tUc094NmpPQklLa09iZVpCcHVR?oc=5",
+      "title": "Mercy Health goes out-of-network for Medical Mutual patients in Ohio - wtol.com",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOTXRLWWY2R0hjdXVObVl6MDVWRm05Zl9rODZnT2dTMklMU0QxbF9xZjdlTmYxd2lacVNBZU5pVTNDVkNhenRaTGlTZEo1QmtXYVJXMWlKcEY3LXl5N01BSDRHSHdUVUhkTVNTRFhlbzd4bHdkbDl2YnlUX2RlZGNRdExUaDhpbDlRejBLNDNrTlZRb1pySlhpTWNWXzFnQ2lrMkxtZEExR2xZTklfYWRKZElFZk5xTllQTXlscVRQRGRmdWVXTVZIb2UwMkVNM0YyVFB0d3ZCdTd6QjlLMFJ0ZkU5ZHo1NjJhM1hHaUVvRzYxYUh5LVBWOHRGSzVqS2pQVW1Rdzdqcy1GNjRmQk9jUUpkVnJUX2lSMHB0RUktQkJtUlE3MVNhNTVLd0pBMlF1ZGtZ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio English-Only Driver\u2019s Test Law Signed, Ending Interpreters - immigration-analytics.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVExVZ0x3cXJIbGVUaF9NNV9ZN2drQjJGN2RsSkRnbDQyXzdKN0VxYzVGa1h6bUpqTWx0bU1iZUdhdDVJQzFUSFFlc2JaWmVfdDdHQzhpNnp2YXB2UDllQ2hPQjlCenhPdElHR3NpSGhqZ3MyWmNHdHc3R0RFN1NMam0zQ2x2RUdyMmZyc0V6dUE?oc=5",
+      "title": "Ohio high school football player takes experimental drug to treat Guillain-Barr\u00e9 syndrome - ABC27",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEpybmhsZ0k5d3BISWJBcVVoNV9NaU5qVVhGLVpvcWxSWHBJbnRhRTNiYVNTNWZnNkx6SHhyZkd6bVJHaGlRQnpsMExSMmpZTTR5eVd1bUNUUUxjc1BYYjY3RHVOdjdaaXR5X2hPem5PLVdtZ0I5Zmt0bEJ0LWx0UUo5TkNyX3hSRnFYVkRybDZ4eGNXaDRqU1pzTW5YMzc3LWdXbDBNVXlnM0tCa0pVajdCb2ZGU21w0gG-AUFVX3lxTE0ydFdvWXlVRU1JRXdaZ2JPWlRlZm9YX2hlZjBNcjN1bXVkbWtiSUp0QUlVOTA0YWFrSV9Fd3BuZzM5NmRfcUtkZTBTdDlFMkVCVFVXNm9oaGJ0WXNaUzE3a3ZXZ3RfeU9jTFp3UmpjLXAwVEZjWWoxLWVoQVY1bmw4TUoySV94emk5eHQ2NUlvZ3NKNWJyMVg2X2dnVnRBUFlQQlJpYXlfLUhzM3dQS1BFTlgxczBxeUVSRmlkU1E?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Runners, walkers start 2027 at World Race for Hope in Troy - WHIO TV",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUmpyOXlEQ085bFhPQnRONjdvd0x2SlljWFphYThKY09td2t5X2x3YVl0cUtpWFlCZlFKQkZ5cC11SlhaU255Z2IzUmV4SXBacnpBZWFlOHpicng5NkJFQ0ZjUkN6emM2Nl91Z0xxLU5tX0toR0dxR3BiZW1VNlpGdy1ibFVCRkF6MjhIbW1BN0JtbDhQaHpxQ1pxeFNTWmNuV1RnaTlLRERwV2c1bzBYNw?oc=5",
+      "title": "DeWine Gave Ohio Drivers 90 Days Without a 38.5-Cent Gas Tax \u2014 Now It Comes Back Jan. 3, Even on Fuel Already Sitting in the Tanks - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDVFZVNXN3ktbW1VQWJBT2lKazJ5THV5YldIeTRBZU9EM2VYT1QwRUowY29MRVlQVzlMYWU0RDRDN2xsdEJiWW5WalJXZUZGR1pWY2VxTkRSV21rdGpIZmR4WVphUFBQOEtaRTYxU3JibXdIdS10R2h4VENiby1DbFFidUt6TG01ckhpZlJQYVE?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio State Highway Patrol steps up enforcement through New Year's weekend - wtol.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1NhUWd2WS1rUTYxY2l1VE1hdno2SkJMMDFSQmpBd0ZvTEgxdUVhOVR2aFQyS19qVzlHbk40N3lNenlRbHd3YlBRY3ZtLTA0MmREUWV6UkZXc1pIb3BWdWJyQnE4UEZfZUx4Q2ViLXowRWw4bmwzR01yRnozaUE2OHZxZ0xsMzRCNzUzTndReDFCREhxNFpfa01JZTVSdjNpbXZUWlZzVzBnSWVuWUxpbjdnTXhxYUV3bXNPZDNxMllRTVVVMUhoRzBjdmJ3WUo1MTdNRVZTcGZmeWxaX0VTVkVxTWFDQQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Ohio Rep. Jim Jordan prepares to lead a Republican minority that's looking for a fighter - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV2ttenl5OTNpODdfNUp3S0xvcEdiS2Y5UE90T0FReER5TFFCMXBxSW1IMnpiR1pZTVhOMXZEX3ItaldIeTU0dVpFR2ZqNWh2amZSSjk2MzBzR2lqMFJmSVVQQ3FIb2xEY09GYks3b19oN2tPOEdxdGN5VWZHeDhFcXlsODZHVTI4dmNGREIwbjNMU3NYUC1rblUzUml4MHJ4QXZBNdIBqgFBVV95cUxOcUxsWVdtMWpVZFEzc29ISVg4aDFnYTZmNzh3ZzdtT2gza3V0RG1FdFlrM3I2TEJsSWF6cVFsMi00XzFxSkJWT19IU2FGdTdMNnZGMy14RzJMNUVwUmZCQjVCY3RXbTg4V2xCNkhiRFM3emNCdnFiNFdMWVdTYnVZbUJwZmozd1padEZZc2VhMU9BbHo3R2dZMG9oYU44VThVck5nRmJQUzcyUQ?oc=5",
-      "source": "Google News"
-    },
-    {
-      "category": "OHIO",
-      "priority": "DEVELOPING",
-      "title": "Ohio Winter Crashes Reach Five-Year High as Highway Patrol Urges Drivers to Plan Ahead - Ashland County Pictures",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZkMwTkd1ZEw2eFFSblVPZW14VkREcXM2Y2tfOFJIckFMeGZ4ZFV6ZElQNXhPQ0Iwb2E2QzNXazFXS3EyU25wMTUteVc4TjR5TnZpUXVUY2ZzLWRwYXVoMjlJTkJkaURiRGxQdkhSUVMzUjU3RTNSRHpETlZobjh0eUxFdjB0eF9yeDg3dXNHcmJMSEJ4TzMwaU9nLV9lbHpHaFR5dGRDSDJYUVZ1OEZLajVEemtQLVk3T0cwZjNn?oc=5",
+      "title": "Ohio State Men Travel to Iowa on Saturday Chasing Rare Road Win - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNlJHNzYxUjhxOVlpZDI2VW14Zko3Sk9FS3N2UVdMVVFNYjgxZ2RMeHFabjJsa2pxTm5EOVVCMEdmX1pQclFpcC1QamRDZlpPZW5BVUNyTHlEay1jdFFJSi1Jc2JxeUhzdENPc3FQeDNXZi1qazJfUEh3SkVVdWoxbzQ2QV9DSmNCdFhuUDNtclRBR0xGamdwTks4d0kxUE91R0RVU2VGV3BFVDNSZXQ2bE80dkRzSmtYdEdka0R4T3BjOE13T25r?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio clears way for Ten Commandments in classrooms as Charlie Kirk\u2019s legacy enters a new chapter - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTW1hRGRGMjRkeTZmbVg2YmthR0dvdy1nRzNmNVlIb3cxYXVyZWtqWURZN0JzM3N4QUh5bENvZTRIYzN5dE90XzY0NXVUbkxBdmFLZE5pbF9YRklxZmFuZnhrUDV2NUdmRGlKRk9KUUJyNWZ4ajhtUndEWVpTcWI0NWJRdWUyd0sxbm52QThQYXVhVG84T05oQlpVVm5pajcxTHhkeVh5aEdKcUc0aXNzc2FjTUpSUdIBuwFBVV95cUxObE1ncC1Rck1VaUViSEphTG51TTFBemcxRmxTX1BlNkRDbHRfZm1nQVFYOEh5ZHdYMVJMa2hETE1MaE9UZ2lYdlc3N21nVGZ5MzBHVEkxc1pKcy1HcC1nRGkzWWZ6eWRCWDlYMl9jSzlzYTRNZDNnYWRPWHF3STlwRjVhNF9Wa1hacDc1elJoQlhueGo2SzhxTnktdGdLZ3JRdTN2WTZkeHlIWjBLdWJQQ2JTU1BJbFE5SUhV?oc=5",
+      "title": "Ohio Highway Patrol urges drivers to prepare for winter - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSDF2azJmYURvTXlHaXd5anZNOTNWWXZUNXNIZmdzUThTckwtdDBZaEdHOWpoWHFKV3g3QXZXa2hWMnJjY0g3N09GZWxxOVgtZGI1clN3SXphbEp3S0JJeFdNeC0xMzZOZGExa0JoellBYXlmRWdSUGlxekFRUlNjeFdDTFE3RGpYVi1uRWlERXlsaV9wN3Zta0dPVXFNQQ?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Ohio changes driver's education rules for 15-year-olds, immigrants - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUNFdE55d3d2SWI0ZEl0dld5ZlFhQ3J4QmlCTDlWUWJXZzBRdWVWbzBLdGFqQ3VUbkNvYkc3N2NqcjcxR2V3c2F2LU9kTW5Ld1pqdHZpNmVSQlQ0N3hONE9EUFMtQVlTQmNZWDI0TEVVVVVfYlBnbkRscUN4clN1NTEzY2ZodHNyaVVWUFNFLTZnY1ND?oc=5",
+      "title": "DeWine discusses final legislative decisions as Ohio governor in year-end news conference - 10TV",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLWFaV1pZYXpocjRBT3Z5NVd4b0IyY2EtM29RVTc1dmRKSmo2cHlGclBWWGhOS3BSYlpZUk1seUpGZVlySkVUUFR2Ykw5a2ducXYzYl9JWTRRaTFnMm1pX0twT2h4NlZoeUJmOXBvU0paYUJ5NXpocGJCbzZHQjkwSjduS25Fa0liNVQ0VFJNbzM2WlNyWjR4MkpIa0lIeVF4WUZsRkd3bVgtLWlCMTBldS1KUWZ5cDBXVGE3Vi1ha0dUZEVKX1BRTzJn?oc=5",
       "source": "Google News"
     },
     {
       "category": "OHIO",
       "priority": "GENERAL",
-      "title": "Around Columbus: Featured stories from central Ohio this week - 10TV",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRlNfNWxlWkl1ZXRGVW1vZTh5a3JBWXRIVHRIUExMWWI2YUxPX2hKM21wQmtiS3lDS04tOG5lY0QtV3Z6dFBIcFVZNTE5QW13RU9xMGh0aHVReWRlTTdRYUJuNTRCOThQMVI4ZHdja2RsNjFjdEtFTmxJa1JHY2JtNVRUVVdIeVV0b0ZjNU9EVmxYcG9VRndJdGR2WFNMYW4xSk91QWd4VmJuSk9zbzRJT3hvcklLdEczV0NFdThDX1F3b1ZyUVJ5UWJ3Mk1rYlJKZXJkM19B?oc=5",
+      "title": "DeWine vetoes landlord provisions in Ohio bill that would have limited local renter protections - wtol.com",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOU9ud0s0Y2hUWkpnSmp0aV9OTXZQS0NnY1FDUlpzVEhMUXQyREdzTzg3Slc4Qllja2tycUxULWZoSlcxaFRLdU9ZWjJjMXVPbFVoZWJaQUZneTRoeEFmaUdXaFhrVmdBZ0Qxb3JQT3lrMXhSRnNLQm1uUm8tSFk1NTNoVGFfX3ZPNWhYU01TS0FLUWZLTFRQWk9ZdEo0U2FxaHl5R0hJRF9aMURPUTVBYkotNTdhZlNkaTJtcjFiNzFZUXF2U1U3RkJMSFYybmJQQ09pdmRKTllfRVo3eXBJdUkzNXo1NjlBZ3RVQXJYV19sU1FqMWdJSkdVbU9PdE9HWklN?oc=5",
       "source": "Google News"
     },
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "category": "WORLD",
-      "priority": "GENERAL",
-      "title": "Inside Havana shipyard targeted by US strikes",
-      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -214,8 +186,15 @@
     {
       "category": "WORLD",
       "priority": "GENERAL",
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "category": "WORLD",
+      "priority": "GENERAL",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ]
